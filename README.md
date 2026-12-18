@@ -1,7 +1,7 @@
 # 결제 전에 — 비데 비교 가이드 (GitHub Pages)
 
-공개 주소: https://beforeian.github.io/  
-저장소: https://github.com/beforeian/beforeian.github.io (`main` 브랜치 루트 = 사이트 루트, GitHub Pages로 배포)
+공개 주소: https://beforeian.github.io/Before_buy/  
+저장소: https://github.com/beforeian/Before_buy (`main` 브랜치 루트 = 사이트 루트, GitHub Pages로 배포)
 
 정적 사이트 하나로 바로 배포할 수 있는 **단일 기사 페이지** 프로토타입입니다.
 외부 CDN·폰트·스크립트 요청이 없어 오프라인에서도 그대로 열립니다.
@@ -15,7 +15,7 @@
 | `app.js` | 전기요금 계산기, 스티키 최저가 바, 읽기 진행률, 목차 스크롤스파이, 후기 바 차트, CTA 안내 시트 |
 | `bidet-ambiance.webp` / `bidet-ambiance-800.webp` | AI 연출 이미지 (원본 1344px / 모바일 800px) |
 | `bidet-ambiance.png` | 원본 PNG 폴백 (`downloads/before_buy_sample_image.png` 복사본) |
-| `robots.txt`, `sitemap.xml` | 배포용 메타 파일 (`https://beforeian.github.io/` 주소 반영 완료) |
+| `robots.txt`, `sitemap.xml` | 배포용 메타 파일 (`https://beforeian.github.io/Before_buy/` 주소 반영 완료) |
 | `_headers` | Cloudflare Pages용 응답 헤더 (GitHub Pages에서는 무시됨) |
 | `.nojekyll` | GitHub Pages에서 Jekyll 빌드 없이 정적 파일을 그대로 서빙 |
 
@@ -23,7 +23,7 @@
 
 ### GitHub Pages (현재 사용 중)
 - `main` 브랜치 루트의 정적 파일을 그대로 서빙합니다. Pages 설정: Source = Deploy from a branch, Branch = `main` / `(root)`.
-- `https://beforeian.github.io/` (사용자 사이트 저장소 이름 `beforeian.github.io`).
+- `https://beforeian.github.io/Before_buy/` (프로젝트 저장소 `beforeian/Before_buy` → GitHub Pages 프로젝트 사이트).
 
 ### 다른 호스팅에서 배포하기
 

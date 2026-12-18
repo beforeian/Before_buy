@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beforeian.github.io/sitemap.xml
+Sitemap: https://beforeian.github.io/Before_buy/sitemap.xml
