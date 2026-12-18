@@ -1,9 +1,8 @@
 /* ==========================================================================
-   결제 전에 — 비데 비교 프로토타입 스크립트
+   결제 전에 — 비데 비교 가이드 스크립트
    - 전기요금 계산기 (한전 주택용 저압 누진구간 반영)
    - 스티키 최저가 바 · 읽기 진행률 · 목차 스크롤스파이
    - 후기 불만 바 차트 등장 애니메이션
-   - 쿠팡 파트너스 CTA 자리 안내 시트
    ========================================================================== */
 (function () {
   'use strict';
@@ -183,24 +182,7 @@
   }
 
   /* ------------------------------------------------------------------
-     2) 프로토타입 안내 바
-     ------------------------------------------------------------------ */
-  function initProtoBar() {
-    var bar = $('#protoBar');
-    var close = $('#protoClose');
-    if (!bar || !close) return;
-    if (readStore(sessionStorage, 'beforeBuy.proto.dismissed') === '1') {
-      bar.hidden = true;
-      return;
-    }
-    close.addEventListener('click', function () {
-      bar.hidden = true;
-      writeStore(sessionStorage, 'beforeBuy.proto.dismissed', '1');
-    });
-  }
-
-  /* ------------------------------------------------------------------
-     3) 읽기 진행률 · 스티키 바 · 목차 스크롤스파이
+     2) 읽기 진행률 · 스티키 바 · 목차 스크롤스파이
      ------------------------------------------------------------------ */
   function initScrollUi() {
     var progressBar = $('#progressBar');
@@ -277,104 +259,12 @@
   }
 
   /* ------------------------------------------------------------------
-     5) 쿠팡 파트너스 CTA 자리 안내 시트
-     ------------------------------------------------------------------ */
-  var PARTNER_SLOTS = {
-    S1550AI: {
-      name: 'S1550AI',
-      url: 'https://smartstore.naver.com/home_market1/products/6803960927'
-    },
-    S230A: {
-      name: 'S230A',
-      url: 'https://smartstore.naver.com/home_market1/products/9988749831'
-    }
-  };
-
-  function initCtaSheet() {
-    var sheet = $('#ctaSheet');
-    if (!sheet) return;
-    var panel = $('.sheet__panel', sheet);
-    var desc = $('#sheetDesc', sheet);
-    var link = $('#sheetLink', sheet);
-    var lastOpener = null;
-
-    function openSheet(slotKey) {
-      var slot = PARTNER_SLOTS[slotKey];
-      if (!slot) return;
-      lastOpener = document.activeElement;
-      if (desc) {
-        desc.textContent = slot.name + ' 버튼은 쿠팡 파트너스 추적 링크가 들어갈 자리예요. 아직 쿠팡 파트너스 연동 전이라, 지금은 확인된 판매처(대림바스 비데 전문몰 · 네이버 스마트스토어) 페이지로 연결돼요.';
-      }
-      if (link) {
-        link.href = slot.url;
-        link.setAttribute('aria-label', slot.name + ' 확인된 판매처(네이버 스마트스토어)에서 보기');
-      }
-      sheet.hidden = false;
-      document.body.classList.add('is-sheet-open');
-      window.setTimeout(function () { if (link) link.focus(); }, 30);
-    }
-
-    function closeSheet() {
-      if (sheet.hidden) return;
-      sheet.hidden = true;
-      document.body.classList.remove('is-sheet-open');
-      if (lastOpener && typeof lastOpener.focus === 'function') lastOpener.focus();
-    }
-
-    $$('.js-cta').forEach(function (el) {
-      el.addEventListener('click', function (event) {
-        // 파트너스 링크가 실제로 연결되면 js-cta 클래스를 빼거나 data-partner-live="true"를 주면 기본 이동을 그대로 둡니다.
-        if (el.getAttribute('data-partner-live') === 'true' && el.getAttribute('href') && el.getAttribute('href') !== '#') return;
-        event.preventDefault();
-        openSheet(el.getAttribute('data-slot'));
-      });
-      // <a role="button">도 스페이스 키로 열 수 있게 합니다.
-      if (el.tagName === 'A') {
-        el.addEventListener('keydown', function (event) {
-          if (event.key === ' ' || event.key === 'Spacebar') {
-            event.preventDefault();
-            el.click();
-          }
-        });
-      }
-    });
-
-    $$('[data-close]', sheet).forEach(function (el) {
-      el.addEventListener('click', closeSheet);
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (sheet.hidden) return;
-      if (event.key === 'Escape') {
-        closeSheet();
-        return;
-      }
-      if (event.key !== 'Tab' || !panel) return;
-      var focusables = $$('a[href], button:not([disabled])', panel).filter(function (el) {
-        return el.offsetParent !== null;
-      });
-      if (!focusables.length) return;
-      var first = focusables[0];
-      var last = focusables[focusables.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    });
-  }
-
-  /* ------------------------------------------------------------------
      Init
      ------------------------------------------------------------------ */
   function init() {
     initCalculator();
-    initProtoBar();
     initScrollUi();
     initReviewBars();
-    initCtaSheet();
   }
 
   if (document.readyState === 'loading') {

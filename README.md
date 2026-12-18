@@ -3,7 +3,7 @@
 공개 주소: https://beforeian.github.io/Before_buy/  
 저장소: https://github.com/beforeian/Before_buy (`main` 브랜치 루트 = 사이트 루트, GitHub Pages로 배포)
 
-정적 사이트 하나로 바로 배포할 수 있는 **단일 기사 페이지** 프로토타입입니다.
+정적 사이트 하나로 바로 배포할 수 있는 **단일 기사 페이지**입니다.
 외부 CDN·폰트·스크립트 요청이 없어 오프라인에서도 그대로 열립니다.
 
 ## 파일 구성
@@ -12,7 +12,7 @@
 |---|---|
 | `index.html` | 기사 본문 + 접근성 마크업 + JSON-LD(Article·Product·FAQPage·Breadcrumb) |
 | `style.css` | 디자인 토큰(라이트/다크 모드), 반응형 레이아웃, 애니메이션 |
-| `app.js` | 전기요금 계산기, 스티키 최저가 바, 읽기 진행률, 목차 스크롤스파이, 후기 바 차트, CTA 안내 시트 |
+| `app.js` | 전기요금 계산기, 스티키 최저가 바, 읽기 진행률, 목차 스크롤스파이, 후기 바 차트 |
 | `bidet-ambiance.webp` / `bidet-ambiance-800.webp` | AI 연출 이미지 (원본 1344px / 모바일 800px) |
 | `bidet-ambiance.png` | 원본 PNG 폴백 (`downloads/before_buy_sample_image.png` 복사본) |
 | `robots.txt`, `sitemap.xml` | 배포용 메타 파일 (`https://beforeian.github.io/Before_buy/` 주소 반영 완료) |
@@ -40,25 +40,20 @@
 1. 도메인을 바꾸면 `sitemap.xml`, `robots.txt`, `index.html`의 `og:image`·`twitter:image`·`og:url`·`canonical`·JSON-LD의 `url`/`@id`를 새 절대 URL로 교체
 2. 네이버 서치어드바이저 · 구글 서치 콘솔에 사이트 등록, `sitemap.xml` 제출
 3. 리치 결과 테스트(구글) / 스키마 검증기로 `FAQPage`·`Product` 확인
-4. 쿠팡 파트너스 승인 링크로 CTA 교체 (아래 참고)
+4. 쿠팡 파트너스 CTA 연결 상태 확인 (아래 참고)
 
-## 쿠팡 파트너스 CTA 연결 방법
+## 쿠팡 파트너스 CTA 연결 상태 (연결 완료)
 
-프로토타입의 모든 CTA는 `class="... js-cta"`와 `data-slot="S1550AI|S230A"`를 가진 `<a href="#">` 자리 표시자입니다.
-클릭하면 "쿠팡 파트너스 링크 자리" 안내 시트가 뜨고, 지금 확인된 판매처(네이버 스마트스토어)로 연결됩니다.
+모든 CTA 8곳(3초 결론 카드 2 · 모델별 정리 카드 2 · 우측 목차 2 · 하단 스티키 바 2)에
+쿠팡 파트너스 간편링크가 연결되어 있습니다.
 
-연결할 때는 각 CTA의 `href`를 파트너스 추적 링크로 바꾸고 **`js-cta` 클래스를 빼 주세요** (또는 `data-partner-live="true"` 추가).
-`app.js`는 `js-cta`가 없는 링크를 건드리지 않으므로 그대로 새 탭에서 열립니다.
+| 모델 | 쿠팡 파트너스 링크 | 연결되는 쿠팡 상품 |
+|---|---|---|
+| S1550AI | `https://link.coupang.com/a/jAxwGMkvBs` | 대림바스 DDS-S1550A (상품 7090186330) |
+| S230A | `https://link.coupang.com/a/jAxyRBBxpk` | 대림바스 DDS-S23OA (상품 9579518001) |
 
-```html
-<!-- 연결 전 (프로토타입) -->
-<a class="btn btn--a btn--block js-cta" href="#" role="button" data-slot="S1550AI">S1550AI 쿠팡 최저가 보기 →</a>
-
-<!-- 연결 후 -->
-<a class="btn btn--a btn--block" href="https://link.coupang.com/a/실제링크" target="_blank" rel="sponsored nofollow noopener">S1550AI 쿠팡 최저가 보기 →</a>
-```
-
-CTA 위치: 3초 결론 카드(2) · 모델별 정리 카드(2) · 우측 목차(2) · 하단 스티키 바(2) — 총 8곳입니다.
+CTA는 `js-cta` 없이 일반 링크(`target="_blank" rel="sponsored nofollow noopener noreferrer"`)로 새 탭에서 바로 열립니다.
+링크를 바꿀 때는 모델별 4곳씩 `href`만 교체하면 됩니다. 프로토타입 안내 바와 링크 자리 안내 시트는 제거되었습니다.
 대가성 문구(`쿠팡 파트너스 활동의 일환으로…`)는 제목 바로 아래와 푸터에 들어가 있습니다.
 
 ## 내용을 고칠 때
