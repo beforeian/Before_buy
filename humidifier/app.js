@@ -3,7 +3,6 @@
    - 전기요금 계산기 (한전 주택용 저압 누진구간 반영)
    - 스티키 최저가 바 · 읽기 진행률 · 목차 스크롤스파이
    - 후기 불만 바 차트 등장 애니메이션
-   - 쿠팡 파트너스 링크 연결 전 CTA 안내 시트
    ========================================================================== */
 (function () {
   'use strict';
@@ -275,72 +274,12 @@
   }
 
   /* ------------------------------------------------------------------
-     4) 쿠팡 파트너스 링크 연결 전 CTA 안내
-     - href="#" class="js-cta" 인 버튼은 안내 시트를 띄운다.
-     - 간편링크가 연결되면 href를 실제 링크로 바꾸고 js-cta 클래스만 빼면
-       이 스크립트가 가로채지 않고 새 탭으로 바로 열린다.
-     ------------------------------------------------------------------ */
-  var MODEL_COPY = {
-    'RD210': {
-      name: '홈플래닛 초음파 가습기 4L RD210',
-      price: '23,690원'
-    },
-    'DP-XB40SH': {
-      name: '듀플렉스 간편세척 포트형 가열식 가습기 4.5L DP-XB40SH',
-      price: '94,000원'
-    }
-  };
-
-  function initCtaPlaceholder() {
-    var sheet = $('#ctaSheet');
-    if (!sheet) return;
-    var title = $('#ctaSheetTitle');
-    var body = $('#ctaSheetBody');
-    var backdrop = $('.sheet__backdrop', sheet);
-    var closeBtn = $('.sheet__close', sheet);
-    var lastFocus = null;
-
-    function open(model) {
-      var info = MODEL_COPY[model];
-      if (title) title.textContent = (info ? info.name : '선택한 모델') + ' 쿠팡 링크는 아직 준비 중이에요';
-      if (body) body.textContent = '지금은 쿠팡 파트너스 링크가 연결되기 전이라 쿠팡으로 이동하지 않아요. 링크가 연결되면 이 버튼으로 바로 이동해요.' +
-        (info ? ' (' + info.price + ' · 가격은 실시간으로 바뀔 수 있어요)' : '');
-      lastFocus = document.activeElement;
-      sheet.hidden = false;
-      document.body.classList.add('is-sheet-open');
-      if (closeBtn) closeBtn.focus();
-    }
-
-    function close() {
-      sheet.hidden = true;
-      document.body.classList.remove('is-sheet-open');
-      if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
-    }
-
-    $$('a.js-cta').forEach(function (a) {
-      a.addEventListener('click', function (e) {
-        var href = a.getAttribute('href') || '';
-        if (href.indexOf('http') === 0 && a.classList.contains('js-cta') === false) return;
-        e.preventDefault();
-        open(a.getAttribute('data-model') || '');
-      });
-    });
-
-    if (backdrop) backdrop.addEventListener('click', close);
-    if (closeBtn) closeBtn.addEventListener('click', close);
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !sheet.hidden) close();
-    });
-  }
-
-  /* ------------------------------------------------------------------
      Init
      ------------------------------------------------------------------ */
   function init() {
     initCalculator();
     initScrollUi();
     initReviewBars();
-    initCtaPlaceholder();
   }
 
   if (document.readyState === 'loading') {
