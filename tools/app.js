@@ -179,9 +179,9 @@
   var HEAT_MONTHS = 3;    // 한 겨울 3개월(90일)
 
   function monthsText(months) {
-    if (months < 1) return '약 ' + Math.max(1, Math.round(months * 30)) + '일';
-    if (months >= 12) return '약 ' + (Math.round((months / 12) * 10) / 10) + '년';
-    return '약 ' + (Math.round(months * 10) / 10) + '개월';
+    if (months < 1) return Math.max(1, Math.round(months * 30)) + '일';
+    if (months >= 12) return (Math.round((months / 12) * 10) / 10) + '년';
+    return (Math.round(months * 10) / 10) + '개월';
   }
 
   function renderHeating() {
@@ -231,6 +231,8 @@
     setText('#h-threeB', '약 ' + fmt(round100(threeB)) + '원');
     setText('#h-totalA', '약 ' + fmt(Math.round(totalA)) + '원');
     setText('#h-totalB', '약 ' + fmt(Math.round(totalB)) + '원');
+    setText('#h-priceANote', fmt(Math.round(priceA)) + '원 + 3개월 전기요금');
+    setText('#h-priceBNote', fmt(Math.round(priceB)) + '원 + 3개월 전기요금');
 
     // 제품가 + 전기요금 총비용이 언제 역전되는지: priceA + addA·t = priceB + addB·t
     var denom = addA - addB;
