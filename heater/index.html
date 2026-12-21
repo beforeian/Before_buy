@@ -165,6 +165,25 @@
   ]
 }
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V40B3N7WMP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V40B3N7WMP');
+  // 쿠팡 파트너스 CTA 클릭 추적
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="link.coupang.com"]') : null;
+    if (!a) return;
+    gtag('event', 'coupang_click', {
+      link_url: a.href,
+      model: a.getAttribute('data-model') || a.getAttribute('data-slot') || '',
+      slot: a.getAttribute('data-slot') || '',
+      page_path: location.pathname
+    });
+  }, true);
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">본문으로 바로가기</a>
