@@ -31,12 +31,6 @@
 /* 이 페이지 전용: 비교표 셀 색과 모바일 라벨 (style.css의 1탄 규칙과 같은 방식) */
 .cmp td[data-model="AC-M18-SC"] { background: var(--a-col); }
 .cmp td[data-model="AP70F03102RTD"] { background: var(--b-col); }
-@media (max-width: 680px) {
-  .cmp td[data-model="AC-M18-SC"] { border-color: var(--a-line); }
-  .cmp td[data-model="AP70F03102RTD"] { border-color: var(--b-line); }
-  .cmp td[data-model="AC-M18-SC"]::before { content: "AC-M18-SC"; color: var(--a-ink); }
-  .cmp td[data-model="AP70F03102RTD"]::before { content: "AP70F03102RTD"; color: var(--b-ink); }
-}
 </style>
 <script type="application/ld+json">
 {
@@ -267,17 +261,11 @@
     <header class="hero">
       <p class="hero__eyebrow"><span>생활가전</span><span>겨울 공기청정기 비교</span></p>
       <h1>겨울 공기청정기 추천 샤오미 4 컴팩트 vs 삼성 블루스카이 3100<br class="br-desk"> <span class="h1-sub">표기 48㎡와 33.1㎡, 실제 방 크기는 반대입니다</span></h1>
-      <p class="hero__lead">난방을 켜는 겨울, 환기 횟수가 줄면 먼지와 냄새가 방 안에 그대로 남습니다. 쿠팡에서 10만 원대와 20만 원대를 대표하는 샤오미 스마트 공기청정기4 컴팩트(117,800원)와 삼성 블루스카이 3100(199,000원)을 같은 조건으로 놓았어요. 상품명에 붙은 48㎡와 33.1㎡는 줄자를 댄 기준이 서로 달라서, 실제로 맡을 수 있는 방은 샤오미 16~27㎡, 삼성 22.1㎡로 삼성이 더 넓습니다. 본체값 차이는 81,200원, 필터값과 전기요금은 거의 같아요.</p>
-      <p class="hero__meta">
-        <span>2026년 12월 20일 기준</span>
-        <span>쿠팡 판매 페이지·제조사 공식 스펙·노써치/가격 추적 서비스 확인</span>
-        <span>쿠팡 로켓배송</span>
-      </p>
     </header>
 
     <p class="disclosure" role="note">
       <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v4.5M10 6.2v.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span>
+      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> <span class="disclosure__note">가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span></span>
     </p>
 
     <!-- ============ 3초 결론 ============ -->
@@ -295,11 +283,14 @@
             <span class="pick__tag">모델 A · 소형 원통형 · 11만 원대</span>
           </div>
           <h3 id="pickA">AC-M18-SC <span class="pick__price">117,800원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>적정 청정</span><strong>16~27㎡</strong></li>
+            <li><span>최대 전력 · 취침음</span><strong>27W · 20dB</strong></li>
+            <li><span>무게 · 제어</span><strong>2.2kg · 앱</strong></li>
+          </ul>
           <ul class="pick__list">
-            <li>원룸·침실·서재 <strong>5~8평 한 칸</strong>만 맡기면 돼요 <strong>적정 청정 16~27㎡</strong> <small>표기 48㎡는 시간당 2회 순환 기준</small></li>
+            <li>원룸·침실·서재 <strong>5~8평 한 칸</strong>만 맡기면 돼요 <small>표기 48㎡는 시간당 2회 순환 기준</small></li>
             <li>본체값이 <strong>81,200원 더 싸요</strong> <small>정품 필터값은 39,900원으로 삼성(39,810원)과 비슷해요</small></li>
-            <li><strong>최대 27W</strong> 저전력 · <strong>취침 20dB</strong> · 2.2kg으로 방을 옮겨 쓰기 쉬워요</li>
-            <li>휴대폰 <strong>Mi Home 앱</strong>으로 켜고 끄고 필터 잔량을 봐요 <small>본체엔 풍량 조절 버튼이 없어요</small></li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--a btn--block" href="https://link.coupang.com/a/jDLGBqLnt6" role="button" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AC-M18-SC" data-slot="A">샤오미 4 컴팩트 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -314,11 +305,14 @@
             <span class="pick__tag">모델 B · 사각 스탠드형 · 19만 원대</span>
           </div>
           <h3 id="pickB">AP70F03102RTD <span class="pick__price">199,000원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>표기 면적</span><strong>33.1㎡</strong></li>
+            <li><span>센서 · 인증</span><strong>먼지+가스 · CA</strong></li>
+            <li><span>소비전력</span><strong>26W · 3등급</strong></li>
+          </ul>
           <ul class="pick__list">
             <li>안방·아이방 <strong>10평 안팎(33.1㎡)</strong>을 맡기고 싶어요 <small>노써치 권장 22.1㎡(6.7평)</small></li>
             <li><strong>먼지 + 가스(냄새) 센서</strong> · 4단계 컬러 청정도 · <strong>CA 인증</strong></li>
-            <li><strong>SmartThings 앱</strong> · 자동·취침 모드 · 필터 교체 알림 · 버튼 잠금</li>
-            <li>본체값은 81,200원 더 비싸지만 <strong>3년 총비용 차이는 약 79,000원</strong> <small>필터·전기요금은 거의 같아요</small></li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--b btn--block" href="https://link.coupang.com/a/jDLJg3dJxk" role="button" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AP70F03102RTD" data-slot="B">블루스카이 3100 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -334,6 +328,13 @@
         <li><span>소비전력 (최대)</span><strong>27W vs 26W</strong></li>
       </ul>
     </section>
+
+    <p class="hero__lead intro--lead">난방을 켜는 겨울, 환기 횟수가 줄면 먼지와 냄새가 방 안에 그대로 남습니다. 쿠팡에서 10만 원대와 20만 원대를 대표하는 샤오미 스마트 공기청정기4 컴팩트(117,800원)와 삼성 블루스카이 3100(199,000원)을 같은 조건으로 놓았어요. 상품명에 붙은 48㎡와 33.1㎡는 줄자를 댄 기준이 서로 달라서, 실제로 맡을 수 있는 방은 샤오미 16~27㎡, 삼성 22.1㎡로 삼성이 더 넓습니다. 본체값 차이는 81,200원, 필터값과 전기요금은 거의 같아요.</p>
+    <p class="hero__meta">
+      <span>2026년 12월 20일 기준</span>
+      <span>쿠팡 판매 페이지·제조사 공식 스펙·노써치/가격 추적 서비스 확인</span>
+      <span>쿠팡 로켓배송</span>
+    </p>
 
     <figure class="hero-media">
       <picture>
@@ -416,6 +417,22 @@
               <td data-model="AC-M18-SC">PM2.5 <strong>적외선 센서</strong> <small>먼지 농도 숫자는 앱에서 확인</small></td>
               <td data-model="AP70F03102RTD"><strong>먼지 + 가스(냄새) 센서</strong> <small>4단계 컬러 청정도 · 수치 표시 없음</small></td>
             </tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="cmp-more">
+        <summary>전체 스펙 더보기 <span class="cmp-more__count">나머지 6개 항목</span></summary>
+        <div class="cmp-wrap">
+          <table class="cmp">
+            <caption class="sr-only">샤오미 스마트 공기청정기4 컴팩트 AC-M18-SC와 삼성전자 블루스카이 3100 AP70F03102RTD 스펙 비교표</caption>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col" class="cmp__th cmp__th--a"><span class="dot dot--a" aria-hidden="true"></span>샤오미 4 컴팩트 <small>117,800원</small></th>
+                <th scope="col" class="cmp__th cmp__th--b"><span class="dot dot--b" aria-hidden="true"></span>삼성 블루스카이 3100 <small>199,000원</small></th>
+              </tr>
+            </thead>
+            <tbody>
             <tr>
               <th scope="row">인증</th>
               <td data-model="AC-M18-SC">KC R-R-ZMi-AC-M18-SC <small>CA 인증 없음</small></td>
@@ -446,9 +463,10 @@
               <td data-model="AC-M18-SC"><strong>약 690건</strong> · 별점 4.5 <small>최고 82%·좋음 11% (681건, 12/10)</small></td>
               <td data-model="AP70F03102RTD"><strong>약 1,890건</strong> · 별점 4.8 <small>최고 88%·좋음 8% (1,699건, 10/30)</small></td>
             </tr>
-          </tbody>
-        </table>
-      </div>
+            </tbody>
+          </table>
+        </div>
+      </details>
       <p class="table-note">스펙은 각 판매 페이지의 상품정보 고시, 제조사 공식 스펙(샤오미 대한민국·삼성닷컴), 노써치 스펙 분석, 한국에너지공단 표준사용면적 설명(2026년 12월 20일 확인) 기준이에요. 가격은 쿠팡 판매가와 가격 추적 서비스(로우차트·4UPrice·프라이스토리·굿Buy, 2026년 12월 19~20일) 기록을 교차 확인했어요. 샤오미는 최근 3주 평균보다 2% 비싸고, 삼성은 최근 3주 평균보다 2% 비싼 편이에요.</p>
 
       <div class="onesentence">
@@ -621,14 +639,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">AC-M18-SC</p>
-            <p>판매 제목의 <strong>48㎡</strong>는 &lsquo;한 시간에 공기를 두 번 바꾸는 조건(2ACPH)&rsquo;에서의 최대 면적이에요. 제조사가 함께 적은 <strong>적정 청정 공간은 16~27㎡(약 5~8평)</strong>, 미세먼지 CADR은 230㎥/h예요. 국내 적용면적식(7.7×분당 CADR)에 넣으면 약 29.5㎡가 나옵니다. 14~15평 거실용으로 보고 사면 힘이 부쳐요.</p>
+            <p>판매 제목의 <strong>48㎡</strong>는 시간당 2회 순환(2ACPH) 기준 최대치예요. 제조사가 적은 <strong>적정 청정 공간은 16~27㎡(약 5~8평)</strong>, CADR은 230㎥/h예요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">AP70F03102RTD</p>
-            <p>판매 제목의 <strong>33.1㎡(약 10평)</strong>은 제조사가 적은 최대 청정면적이고, 노써치가 정리한 <strong>권장 사용면적은 22.1㎡(6.7평)</strong>이에요. 한국에너지공단 표준사용면적은 &lsquo;10분 가동해 입자 농도를 처음의 절반으로 낮추는 면적&rsquo; 기준이라, 두 숫자를 나란히 놓고 48이 33보다 크다고 읽으면 안 돼요. 10평 안팎 안방·아이방에 맞는 크기예요.</p>
+            <p>판매 제목의 <strong>33.1㎡(약 10평)</strong>는 최대 청정면적이고, 노써치가 정리한 <strong>권장 사용면적은 22.1㎡(6.7평)</strong>이에요.</p>
           </div>
         </div>
-        <p class="diff__foot"><strong>방 크기부터 재세요.</strong> 문 닫힌 침실·서재 8평 이하라면 샤오미 4 컴팩트, 10평 안팎 방 하나를 맡기려면 블루스카이 3100이 맞아요. 둘 다 CADR·면적 숫자만 보고 20~30평 거실 메인기로 고르기는 어려워요. <a class="inline-link" href="#calculator">3년 총비용 계산기에서 사용 시간을 바꿔 보세요</a></p>
+        <p class="diff__foot"><strong>방 크기부터 재세요.</strong> 문 닫힌 침실·서재 8평 이하라면 샤오미, 10평 안팎 방 하나라면 블루스카이 3100이 맞아요. 둘 다 20평 이상 거실 메인기로는 부족해요. <a class="inline-link" href="#calculator">3년 총비용 계산기에서 사용 시간을 바꿔 보세요</a></p>
       </article>
 
       <article class="diff card">
@@ -636,14 +654,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">AC-M18-SC</p>
-            <p>본체 <strong>117,800원</strong>. 최대 <strong>27W</strong>로 하루 8시간이면 월 약 <strong>1,400원</strong>(6.48kWh 추가)이에요. 정품 필터 AFEP7TFM01은 <strong>39,900원</strong>(샤오미 본사직영, 다나와 최저 21,570원), 호환 필터는 1만 8천 원대이고 6~12개월마다 갈아요.</p>
+            <p>본체 <strong>117,800원</strong>, 최대 <strong>27W</strong>로 하루 8시간이면 월 약 <strong>1,400원</strong>. 정품 필터 AFEP7TFM01은 <strong>39,900원</strong>(6~12개월)이에요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">AP70F03102RTD</p>
-            <p>본체 <strong>199,000원</strong>. <strong>26W</strong>로 하루 8시간이면 월 약 <strong>1,300원</strong>(6.24kWh 추가)으로, 샤오미와 한 달 차이는 약 50원이에요. 정품 필터 CFX-K100D는 <strong>39,810원</strong>(쿠팡 12/20, 삼성S몰 49,000원), 호환 12,250원~이고 6~12개월마다 갈아요.</p>
+            <p>본체 <strong>199,000원</strong>, <strong>26W</strong>로 월 약 <strong>1,300원</strong>(차이 약 50원). 정품 필터 CFX-K100D는 <strong>39,810원</strong>(6~12개월)이에요.</p>
           </div>
         </div>
-        <p class="diff__foot">하루 8시간·정품 필터 연 1회 기준 3년 총비용은 <strong>샤오미 약 287,600원, 삼성 약 366,600원</strong>으로 차이는 약 79,000원이에요. 본체값 차이 81,200원에서 필터·전기요금 차이 2,200원 정도만 줄어든 셈이에요. 호환 필터를 쓰면 3년 필터값이 더 줄지만, 정품 대비 걸러내는 성능 표기는 직접 확인하세요.</p>
+        <p class="diff__foot">하루 8시간·정품 필터 연 1회 기준 3년 총비용은 <strong>샤오미 약 287,600원, 삼성 약 366,600원</strong>으로 차이 약 79,000원이에요.</p>
       </article>
 
       <article class="diff card">
@@ -651,14 +669,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">AC-M18-SC</p>
-            <p>센서는 <strong>PM2.5 적외선</strong> 방식이에요. 본체에는 4단계 색상 표시등만 있고 숫자 농도는 앱에서 봐요. 풍량 버튼이 본체에 없어 선호 풍량은 앱에서 정한다는 후기가 있고, 청소기를 돌려도 표시등이 그대로라는 &lsquo;센서가 둔하다&rsquo;는 지적이 낮은 평점 후기 20건 중 3건 있었어요. <strong>CA 인증은 없어요.</strong></p>
+            <p>PM2.5 <strong>적외선 센서</strong>에 4단계 색상등만 있고 농도 숫자는 앱에서 봐요. 본체에 풍량 버튼이 없고 <strong>CA 인증은 없어요.</strong></p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">AP70F03102RTD</p>
-            <p><strong>먼지 센서와 가스(냄새) 센서</strong>를 함께 넣어 냄새·유해가스까지 감지하고 4단계 컬러 청정도로 보여줘요. <strong>CA 인증</strong>을 받았고, SmartThings 앱으로 원격 제어·자동·취침 모드·필터 교체 알림·버튼 잠금을 써요. 다만 농도 숫자(PM1.0/2.5/10) 표시와 습도·온도 센서, 무풍·UV 살균은 없어요.</p>
+            <p><strong>먼지+가스(냄새) 센서</strong>, 4단계 컬러 청정도, <strong>CA 인증</strong>, SmartThings 원격 제어·필터 알림·버튼 잠금이 있어요.</p>
           </div>
         </div>
-        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> 둘 다 HEPA 등급 문자(H13 등)를 공식 스펙에 적지 않았어요. 샤오미는 0.3μm 99.97% 제거 시험값을 표기했고, 삼성은 &lsquo;극세필터·숯 탈취필터&rsquo; 구성만 적어요. 탈취 성능이 중요하면 가스 센서와 탈취 필터가 있는 삼성 쪽이 유리해요.</p>
+        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> 둘 다 HEPA 등급 문자를 공식 스펙에 적지 않았어요. 탈취가 중요하면 가스 센서와 탈취 필터가 있는 삼성 쪽이 유리해요.</p>
       </article>
 
       <article class="diff card">
@@ -666,14 +684,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">AC-M18-SC</p>
-            <p>지름 220×높이 355mm, <strong>2.2kg</strong>이라 협탁·책상 위에도 올라가요. 소음 표기는 최대 <strong>60dB 이하</strong>, 취침모드 <strong>20dB</strong>예요. 소음 만족 설문은 &lsquo;생각보다 조용해요&rsquo; 62%이고, 바람을 직접 올리면 진동 소리가 난다는 낮은 평점 후기가 있었어요.</p>
+            <p>지름 220×높이 355mm, <strong>2.2kg</strong>. 최대 <strong>60dB 이하</strong>, 취침모드 <strong>20dB</strong>, 소음 만족 설문 62%예요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">AP70F03102RTD</p>
-            <p>349×499×236mm, <strong>6.9kg</strong>이라 바닥에 두는 사각 스탠드형이에요. 소음 dB는 제조사 스펙에 없어요. 쿠팡 설문에서는 &lsquo;생각보다 조용해요&rsquo; <strong>78%</strong>였지만, 네이버 후기 낮은 평점 20건 중 <strong>10건</strong>이 작동 소음을 꼽았어요(바람 소리가 크다 6건). 손잡이·바퀴가 없어 옮길 때 불편하다는 지적이 4건 있었어요.</p>
+            <p>349×499×236mm, <strong>6.9kg</strong> 사각 스탠드형. 소음 dB는 미공개이고, 낮은 평점 20건 중 <strong>10건</strong>이 작동 소음을 꼽았어요.</p>
           </div>
         </div>
-        <p class="diff__foot">침실에서 밤새 켜 둘 거라면 취침모드 소음 표기가 있는 샤오미가 기준을 잡기 쉽고, 낮에 거실·안방에서 돌리다 공기가 나빠지면 자동으로 세지는 삼성은 소리 변화를 감안해야 해요. 어느 쪽이든 잠자리 머리맡보다 1m 이상 떨어뜨려 두세요.</p>
+        <p class="diff__foot">침실에서 밤새 켤 거라면 취침모드 소음 표기가 있는 샤오미가 기준을 잡기 쉬워요. 어느 쪽이든 머리맡보다 1m 이상 떨어뜨려 두세요.</p>
       </article>
     </section>
 
@@ -745,17 +763,17 @@
         <article class="insight">
           <p class="insight__tag insight__tag--a">AC-M18-SC</p>
           <h3>&lsquo;조용하고 작다&rsquo;가 가장 많지만, 센서·풍량 조절은 아쉬워요</h3>
-          <p>쿠팡 상품평 681건 중 최고 82%·좋음 11%로 긍정이 93%예요. 항목별로는 이동 편리 74%, 디자인 72%, 생각보다 조용해요 62%로 설치·소음 만족이 높아요. 반대로 낮은 평점에서는 효과 체감이 모호하다는 말 5건, 센서 반응이 둔하다는 말 3건이 반복됐어요. 넓은 방에서 빠른 정화를 기대하면 실망할 수 있어요.</p>
+          <p>쿠팡 상품평 681건 중 최고 82%·좋음 11%로 긍정이 93%예요. 항목별로는 이동 편리 74%, 디자인 72%, 생각보다 조용해요 62%로 설치·소음 만족이 높아요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--b">AP70F03102RTD</p>
           <h3>조용하다는 설문 78%, 그런데 자동 모드에선 소리가 커진다는 후기도</h3>
-          <p>쿠팡 상품평 1,699건 기준 최고 88%·좋음 8%이고 소음 &lsquo;생각보다 조용해요&rsquo; 78%, 공기청정 효과 &lsquo;빠르고 강력해요&rsquo; 56%예요. 다만 낮은 평점 20건 중 10건이 소리 지적이었고, 새벽에 자동 모드가 세지면 소리가 크게 들린다는 후기가 있어요. 받으면 취침 모드와 자동 모드 소리를 먼저 확인하세요.</p>
+          <p>쿠팡 상품평 1,699건 기준 최고 88%·좋음 8%이고 소음 &lsquo;생각보다 조용해요&rsquo; 78%, 공기청정 효과 &lsquo;빠르고 강력해요&rsquo; 56%예요. 다만 낮은 평점 20건 중 10건이 소리 지적이었고, 새벽에 자동 모드가 세지면 소리가 크게 들린다는 후기가 있어요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--both">둘 다</p>
           <h3>필터 비닐·포장 확인, 별점 낮은 글부터 보세요</h3>
-          <p>둘 다 새 제품은 필터가 포장재에 싸여 있어 커버를 열고 비닐을 제거해야 해요. 삼성은 개봉 후 단순 변심 반품이 안 된다는 안내가 있는 판매처도 있으니 받은 날 외관 자국(검은 자국·코팅 벗겨짐)부터 확인하세요. 체험단·리뷰 이벤트 후기가 섞일 수 있어 별점 낮은 글을 먼저 읽는 게 좋아요.</p>
+          <p>둘 다 새 제품은 필터가 포장재에 싸여 있어 커버를 열고 비닐을 제거해야 해요. 삼성은 개봉 후 단순 변심 반품이 안 된다는 안내가 있는 판매처도 있으니 받은 날 외관 자국(검은 자국·코팅 벗겨짐)부터 확인하세요.</p>
         </article>
       </div>
       <p class="table-note">왼쪽은 네이버 브랜드스토어 구매 후기 129건 중 랭킹순 20건·평점 낮은순 20건(중복 제외 34건, 1~2점 없음)에서 아쉬운 점이 언급된 건수이고, 오른쪽은 네이버 스마트스토어 후기 1,018건 중 낮은 평점 20건(1점 5건·3점 8건·4점 7건)에서 언급된 건수예요. 비율은 각 20건 안에서의 언급 건수 기준이며 전체 후기의 비율이 아니에요. 쿠팡 별점 분포는 샤오미 681건(2026-12-10), 삼성 1,699건(2026-10-30) 공개 집계예요.</p>
@@ -800,7 +818,7 @@
           </ul>
           <div class="product__notes">
             <p class="note"><strong>좋다는 말</strong> 조용하고 작아 침실·원룸 협탁 위에 올려 두기 좋다는 평이 많아요(이동 편리 74%, 디자인 72%, 조용 62%). 취침모드 20dB, 앱으로 예약·필터 잔량 확인이 되고, 27W라 하루 24시간 최대 출력으로 돌려도 하루 0.7kWh 수준이에요.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 표기 48㎡는 2ACPH 기준 최대치로, 실제 적정 공간은 16~27㎡예요. 센서가 둔하다는 후기(낮은 평점 3건)와 본체에 풍량 버튼이 없다는 지적(2건)이 있어요. CA 인증 없음, HEPA 등급 문자 미표기. 최근 3주 평균(114,937원)보다 2% 비싸고, 역대 최저 79,040원 기록이 있어요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 표기 48㎡는 2ACPH 기준 최대치로, 실제 적정 공간은 16~27㎡예요. 센서가 둔하다는 후기(낮은 평점 3건)와 본체에 풍량 버튼이 없다는 지적(2건)이 있어요.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -837,8 +855,8 @@
             <li>349×499×236mm · 6.9kg</li>
           </ul>
           <div class="product__notes">
-            <p class="note"><strong>좋다는 말</strong> 먼지와 냄새(가스)를 함께 감지해 4단계 색상으로 보여주고, SmartThings 원격 제어·자동·취침·필터 교체 알림·버튼 잠금까지 갖췄어요. 쿠팡 설문 78%가 &lsquo;생각보다 조용해요&rsquo;, 효과 &lsquo;빠르고 강력해요&rsquo; 56%예요. CA 인증을 받았고 6.9kg으로 가벼워 10평 안팎 방을 옮겨 가며 쓰기 괜찮아요.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 소음 dB가 공개되지 않았고, 낮은 평점 20건 중 10건이 작동 소리를 꼽았어요. 손잡이·바퀴 없음(4건), 외관 자국(2건) 지적도 있어요. CADR·HEPA 등급 문자 미공개. 최근 3주 평균(194,630원)보다 2% 비싸고, 역대 최저 176,050원까지 내려간 적이 있어요. 옵션 RVD(빅토리 그레이)는 205,000원이에요.</p>
+            <p class="note"><strong>좋다는 말</strong> 먼지와 냄새(가스)를 함께 감지해 4단계 색상으로 보여주고, SmartThings 원격 제어·자동·취침·필터 교체 알림·버튼 잠금까지 갖췄어요. 쿠팡 설문 78%가 &lsquo;생각보다 조용해요&rsquo;, 효과 &lsquo;빠르고 강력해요&rsquo; 56%예요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 소음 dB가 공개되지 않았고, 낮은 평점 20건 중 10건이 작동 소리를 꼽았어요. 손잡이·바퀴 없음(4건), 외관 자국(2건) 지적도 있어요.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -861,7 +879,7 @@
       </div>
 
       <div class="faq">
-        <details class="qa" open>
+        <details class="qa">
           <summary><span class="q-mark" aria-hidden="true">Q</span>판매 페이지에 처음 보이는 가격은 어느 시점 기준인가요?</summary>
           <div class="qa__body"><p>2026년 12월 20일 기준으로 샤오미 스마트 공기청정기4 컴팩트 AC-M18-SC는 117,800원(정가 158,000원, 25% 할인), 삼성 블루스카이 3100 AP70F03102RTD는 199,000원(정가 319,000원, 37% 할인)이에요. 샤오미는 최근 3주 평균 114,937원·역대 최저 79,040원, 삼성은 최근 3주 평균 194,630원·역대 최저 176,050원 기록이 있어요. 겨울철에는 가격이 자주 움직이니 결제 직전에 다시 확인하세요.</p></div>
         </details>

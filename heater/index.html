@@ -28,15 +28,9 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="preload" as="image" href="heater-ambiance.webp" type="image/webp">
 <style>
-/* 이 페이지 전용: 비교표 셀 색과 모바일 라벨 (style.css의 1탄 규칙과 같은 방식) */
+/* 이 페이지 전용: 비교표 셀 색 */
 .cmp td[data-model="DQ2133R"] { background: var(--a-col); }
 .cmp td[data-model="NDFKB2401"] { background: var(--b-col); }
-@media (max-width: 680px) {
-  .cmp td[data-model="DQ2133R"] { border-color: var(--a-line); }
-  .cmp td[data-model="NDFKB2401"] { border-color: var(--b-line); }
-  .cmp td[data-model="DQ2133R"]::before { content: "DQ2133R"; color: var(--a-ink); }
-  .cmp td[data-model="NDFKB2401"]::before { content: "NDFKB2401"; color: var(--b-ink); }
-}
 </style>
 <script type="application/ld+json">
 {
@@ -200,17 +194,11 @@
     <header class="hero">
       <p class="hero__eyebrow"><span>생활가전</span><span>보조난방 히터 비교</span></p>
       <h1>보조난방 히터 추천 홈플래닛 DQ2133R vs NDFKB2401<br class="br-desk"> <span class="h1-sub">전기요금은 NDFKB2401, 넓은 방은 PTC 온풍기 DQ2133R</span></h1>
-      <p class="hero__lead">보일러 켜기 아까운 저녁, 보조 히터 하나 사려고 검색하면 2만 원부터 4만 원까지 다 &lsquo;전기히터&rsquo;라고 적혀 있습니다. 쿠팡 판매순 상위에 나란히 있는 홈플래닛 PTC 타워 온풍기 DQ2133R(39,990원)과 세라믹 전기히터 NDFKB2401(29,990원)을 같은 조건으로 놓았어요. 본체값 차이는 10,000원이지만 표기 소비전력은 2,000W와 1,000W로 2배. 하루 4시간이면 한 달 전기요금 차이가 약 39,800원까지 벌어집니다.</p>
-      <p class="hero__meta">
-        <span>2026년 12월 20일 기준</span>
-        <span>쿠팡 판매 페이지·한국에너지공단·공개 후기 집계 확인</span>
-        <span>쿠팡(주) 판매 로켓배송</span>
-      </p>
     </header>
 
     <p class="disclosure" role="note">
       <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v4.5M10 6.2v.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span>
+      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> <span class="disclosure__note">가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span></span>
     </p>
 
     <!-- ============ 3초 결론 ============ -->
@@ -228,11 +216,14 @@
             <span class="pick__tag">모델 A · PTC 온풍기 · 3만 원대</span>
           </div>
           <h3 id="pickA">DQ2133R <span class="pick__price">39,990원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>소비전력 (강)</span><strong>2,000W</strong></li>
+            <li><span>월 전기요금</span><strong>약 65,500원</strong></li>
+            <li><span>무게</span><strong>1.55kg</strong></li>
+          </ul>
           <ul class="pick__list">
             <li>방 3~4.5평을 바람으로 빠르게 데우고 싶어요 <strong>강 2,000W</strong> <small>하루 4시간 월 약 65,500원</small></li>
-            <li><strong>리모컨</strong>으로 켜고 끄고 <strong>최대 7시간 타이머</strong>로 자동으로 끄고 싶어요</li>
-            <li><strong>좌우 회전</strong>·1.55kg 타워형으로 한자리를 골고루 데우고 싶어요</li>
-            <li>전기요금이 더 나오는 건 감수할 수 있어요</li>
+            <li><strong>리모컨</strong>과 <strong>최대 7시간 타이머</strong>, <strong>좌우 회전</strong>으로 한자리를 골고루 데우고 싶어요</li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--a btn--block" href="https://link.coupang.com/a/jDvFmzP1P2" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="DQ2133R" data-slot="DQ2133R">DQ2133R 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -247,11 +238,14 @@
             <span class="pick__tag">모델 B · 세라믹 히터 · 2만 원대</span>
           </div>
           <h3 id="pickB">NDFKB2401 <span class="pick__price">29,990원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>소비전력 (강)</span><strong>1,000W</strong></li>
+            <li><span>월 전기요금</span><strong>약 25,800원</strong></li>
+            <li><span>사용 면적</span><strong>10㎡ (3평)</strong></li>
+          </ul>
           <ul class="pick__list">
             <li>책상 앞·소파 앞 <strong>내 자리만</strong> 데우면 돼요 <small>10㎡(3평) · 강 1,000W</small></li>
-            <li>전기요금을 아끼고 싶어요 <strong>하루 4시간 월 약 25,800원</strong> <small>DQ2133R의 절반 이하</small></li>
-            <li><strong>약 500W</strong> 모드로 더 아끼고, 높이 71~88cm로 방향을 맞추고 싶어요</li>
-            <li>본체도 <strong>10,000원 더 싸요</strong> <small>리모컨은 없어요</small></li>
+            <li>전기요금을 아끼고 싶어요 <strong>하루 4시간 월 약 25,800원</strong> <small>약 500W 모드 · 본체 10,000원 더 싸요</small></li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--b btn--block" href="https://link.coupang.com/a/jDvJjKdqI8" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="NDFKB2401" data-slot="NDFKB2401">NDFKB2401 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -267,6 +261,13 @@
         <li><span>소비전력 (강)</span><strong>2,000W vs 1,000W</strong></li>
       </ul>
     </section>
+
+    <p class="hero__lead intro--lead">보일러 켜기 아까운 저녁, 보조 히터 하나 사려고 검색하면 2만 원부터 4만 원까지 다 &lsquo;전기히터&rsquo;라고 적혀 있습니다. 쿠팡 판매순 상위에 나란히 있는 홈플래닛 PTC 타워 온풍기 DQ2133R(39,990원)과 세라믹 전기히터 NDFKB2401(29,990원)을 같은 조건으로 놓았어요. 본체값 차이는 10,000원이지만 표기 소비전력은 2,000W와 1,000W로 2배. 하루 4시간이면 한 달 전기요금 차이가 약 39,800원까지 벌어집니다.</p>
+      <p class="hero__meta">
+        <span>2026년 12월 20일 기준</span>
+        <span>쿠팡 판매 페이지·한국에너지공단·공개 후기 집계 확인</span>
+        <span>쿠팡(주) 판매 로켓배송</span>
+      </p>
 
     <figure class="hero-media">
       <picture>
@@ -344,6 +345,22 @@
               <td data-model="DQ2133R"><strong>최대 7시간</strong> <small>1시간 단위</small></td>
               <td data-model="NDFKB2401"><strong>30분~3시간</strong> <small>30분 단위</small></td>
             </tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="cmp-more">
+        <summary>전체 스펙 더보기 <span class="cmp-more__count">나머지 7개 항목</span></summary>
+        <div class="cmp-wrap">
+          <table class="cmp">
+          <caption class="sr-only">홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R과 홈플래닛 전기히터 NDFKB2401 스펙 비교표</caption>
+          <thead>
+            <tr>
+              <th scope="col">항목</th>
+              <th scope="col" class="cmp__th cmp__th--a"><span class="dot dot--a" aria-hidden="true"></span>홈플래닛 DQ2133R <small>39,990원</small></th>
+              <th scope="col" class="cmp__th cmp__th--b"><span class="dot dot--b" aria-hidden="true"></span>홈플래닛 NDFKB2401 <small>29,990원</small></th>
+            </tr>
+          </thead>
+            <tbody>
             <tr>
               <th scope="row">회전 · 각도</th>
               <td data-model="DQ2133R"><strong>좌우 자동 회전</strong></td>
@@ -379,9 +396,10 @@
               <td data-model="DQ2133R"><strong>약 7,280건</strong> · 평점 4.5 · &lsquo;최고&rsquo; 75% · &lsquo;좋음&rsquo; 14%</td>
               <td data-model="NDFKB2401"><strong>약 7,360건</strong> · 평점 4.6 · 4~5점 92% <small>2026년 9월 공개 집계</small></td>
             </tr>
-          </tbody>
-        </table>
-      </div>
+            </tbody>
+          </table>
+        </div>
+      </details>
       <p class="table-note">스펙은 각 판매 페이지의 상품정보 고시, 제조사 표기와 한국에너지공단 효율관리제도 등록 정보(2026년 12월 20일 확인) 기준이에요. 가격은 로우차트·헤이딜·캐시큐브·SEOSA 등 가격 추적 기록과 쿠팡 판매가를 교차 확인했어요. DQ2133R은 최근 3개월 평균(37,182원)보다 조금 비싸고, NDFKB2401은 최근 3개월 최저가예요.</p>
 
       <div class="onesentence">
@@ -541,14 +559,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">DQ2133R</p>
-            <p>PTC 소자로 공기를 데운 뒤 <strong>팬으로 따뜻한 바람</strong>을 내보내요. 켜자마자 따뜻한 바람이 나와 &lsquo;2~3초 만에 따뜻하다&rsquo;는 후기가 많고, <strong>좌우 회전</strong>으로 3~4.5평 공간을 돌려요. 대신 팬 소리가 있고, 끄면 공기가 금방 식는다는 지적이 있어요.</p>
+            <p>PTC 소자로 공기를 데워 팬으로 바람을 내보내요. 켜자마자 따뜻하고 좌우 회전으로 3~4.5평을 데워요. 팬 소리가 있고 끄면 금방 식어요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">NDFKB2401</p>
-            <p>세라믹에 열선을 감아 <strong>앞쪽 반사판으로 복사열</strong>을 보내는 스탠드형이에요. 팬이 없어 바람·작동 소음이 적고 조용하지만, 열이 닿는 <strong>10㎡(3평) 앞쪽</strong>만 데워요. &lsquo;바람으로 데우는 방식이 아니라 앞에서 직접 쬐는 방식&rsquo;이라는 후기가 있어요.</p>
+            <p>세라믹 열선의 복사열을 반사판으로 보내요. 팬이 없어 조용하지만, 열이 닿는 10㎡(3평) 앞쪽만 데워요.</p>
           </div>
         </div>
-        <p class="diff__foot">두 제품 모두 방 전체를 데우는 <strong>메인 난방기가 아니라 보조 난방기</strong>예요. 보일러를 낮게 틀고 특정 자리만 더 따뜻하게 하고 싶을 때 맞아요.</p>
+        <p class="diff__foot">둘 다 방 전체용 메인 난방기가 아닌 보조 난방기예요.</p>
       </article>
 
       <article class="diff card">
@@ -556,14 +574,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">DQ2133R</p>
-            <p>정격 <strong>2,000W</strong>(약 1,400W, 송풍 7W). 하루 4시간씩 30일 쓰면 <strong>240kWh</strong>를 더 써요. 한 달 250kWh를 쓰는 집 기준 월 약 <strong>65,500원</strong>이에요. 에너지공단 측정 소비전력은 2,065W로 정격보다 조금 높아요.</p>
+            <p>정격 <strong>2,000W</strong>(약 1,400W, 송풍 7W). 하루 4시간이면 한 달 약 <strong>65,500원</strong>이에요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">NDFKB2401</p>
-            <p>정격 <strong>1,000W</strong>(약 500W). 같은 조건에서 <strong>120kWh</strong>를 더 써요. 월 약 <strong>25,800원</strong>이에요. 에너지공단 측정 소비전력은 835W로 정격보다 낮아요.</p>
+            <p>정격 <strong>1,000W</strong>(약 500W). 같은 조건에서 한 달 약 <strong>25,800원</strong>이에요.</p>
           </div>
         </div>
-        <p class="diff__foot">소비전력 차이는 <strong>2배</strong>. 하루 4시간이면 한 달에 약 39,800원, 겨울 4개월이면 약 159,200원 차이예요. <a class="inline-link" href="#calculator">전기요금 계산기에서 사용 시간과 모드를 바꿔 보세요</a></p>
+        <p class="diff__foot">하루 4시간이면 한 달 약 <strong>39,800원</strong>, 겨울 4개월이면 약 159,200원 차이예요. 계산기에서 사용 시간과 모드를 바꿔 보세요.</p>
       </article>
 
       <article class="diff card">
@@ -571,14 +589,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">DQ2133R</p>
-            <p>소음 설문 최다 응답은 &lsquo;보통이에요&rsquo; <strong>40%</strong>로 의견이 갈려요. 낮은 별점 60건 중 <strong>17건</strong>이 팬 소리·달그닥거림·웽웽 소리를 꼽았어요. <strong>리모컨</strong>이 포함되고 최대 7시간 타이머, 좌우 회전을 쓸 수 있어요.</p>
+            <p>소음 설문 최다 응답은 ‘보통이에요’ 40%예요. 낮은 별점 60건 중 17건이 팬 소리를 꼽았어요. 리모컨·최대 7시간 타이머·좌우 회전이 있어요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">NDFKB2401</p>
-            <p>팬이 없어 작동 소음은 적지만 회전·타이머 소리와 강 단계에서 빛이 밝다는 지적이 있어요. <strong>리모컨이 없어</strong> 본체 다이얼을 직접 돌려야 하고, 타이머는 30분~3시간, 높이 71~88cm·상하 30°를 조절해요.</p>
+            <p>팬이 없어 작동 소음은 적지만 회전·타이머 소리와 강 단계 빛 지적이 있어요. 리모컨이 없고 타이머는 30분~3시간이에요.</p>
           </div>
         </div>
-        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> DQ2133R은 2,000W 고전력이라 벽 콘센트에 단독으로 꽂아야 해요. 낮은 별점에서 차단기 내림(5건)·플러그 과열·불꽃(4건)·터짐(2건) 언급이 있었어요. NDFKB2401은 가운데 고정부가 매우 뜨거워 화상 위험이 있고, 한 철 쓰고 내부 부품이 깨졌다는 내구성 불만이 낮은 별점에서 눈에 띄어요.</p>
+        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> DQ2133R은 2,000W 고전력이라 벽 콘센트 단독 사용이 필수예요. 낮은 별점에 차단기 내림·플러그 과열·불꽃 언급이 있었어요. NDFKB2401은 가운데 고정부 화상 위험이 있어요.</p>
       </article>
 
       <article class="diff card">
@@ -586,15 +604,16 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">DQ2133R</p>
-            <p>170×165×516mm · 1.55kg 타워형. 바닥 자리를 적게 차지하고 위쪽 손잡이로 옮기기 쉬워요. 전원선 1.6m, 출시 2021년 9월, KC 안전인증 HU07772-21025.</p>
+            <p>170×165×516mm · 1.55kg 타워형. 전원선 1.6m · KC HU07772-21025.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">NDFKB2401</p>
-            <p>360×410×710mm(최대 높이 880mm) · 3kg 스탠드형. <strong>헤드와 스탠드를 나사로 조립</strong>해야 하고(십자 드라이버 필요), 전원선이 약 1.5m로 짧다는 후기가 있어요. 출시 2021년 10월, KC 안전인증 SU07925-9003.</p>
+            <p>360×410×710mm(최대 880mm) · 3kg 스탠드형. 나사 조립 필요, 전원선 약 1.5m · KC SU07925-9003.</p>
           </div>
         </div>
-        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> DQ2133R은 39,990원으로 최근 3개월 평균(37,182원)보다 조금 비싸고 최저 34,740원까지 내려간 적이 있어요. NDFKB2401은 29,990원으로 최근 3개월 최저가예요. 두 제품 모두 가격이 자주 바뀌니 결제 직전에 판매 페이지에서 확인하세요.</p>
+        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> DQ2133R 39,990원(3개월 최저 34,740원), NDFKB2401 29,990원(3개월 최저)이에요. 가격이 자주 바뀌니 결제 직전에 확인하세요.</p>
       </article>
+
     </section>
 
     <!-- ============ 05 후기 분석 ============ -->
@@ -681,17 +700,17 @@
         <article class="insight">
           <p class="insight__tag insight__tag--a">DQ2133R</p>
           <h3>낮은 별점 1위는 소음, 그다음이 전원·플러그</h3>
-          <p>낮은 별점 60건 중 소음 17건, 전원·플러그 이상 11건이었어요. 고출력 전열기라 벽 콘센트 단독 사용이 기본이고, 헐거운 콘센트·낡은 멀티탭은 피하세요. 플러그가 뜨거워지거나 탄내가 나면 바로 사용을 멈춰야 해요.</p>
+          <p>낮은 별점 60건 중 소음 17건, 전원·플러그 이상 11건이었어요. 고출력 전열기라 벽 콘센트 단독 사용하고 헐거운 콘센트·낡은 멀티탭은 피하세요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--b">NDFKB2401</p>
           <h3>조용하지만 &lsquo;내 자리만&rsquo;은 감안하세요</h3>
-          <p>팬이 없어 작동 소음은 적지만 3평(10㎡) 앞쪽 복사열 중심이라 1m만 떨어져도 약하다는 후기가 있어요. 리모컨이 없고 조립이 필요하며, 한 철 지나 부품이 깨졌다는 내구성 불만과 강 단계 빛·회전 소리 지적도 반복돼요.</p>
+          <p>팬이 없어 소음은 적지만 3평(10㎡) 앞쪽만 데워요. 리모컨·조립 불편, 부품 파손 불만과 강 단계 빛·회전 소리 지적이 있어요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--both">둘 다</p>
           <h3>첫 사용 냄새·화상 주의, 별점 낮은 글부터 보세요</h3>
-          <p>둘 다 처음 켤 때 타는 냄새가 날 수 있어 환기하며 3~4회 사용해 보세요. 표면이 뜨거워 아이·반려동물 손이 닿지 않게 하고, 강 단계의 뜨거운 부위는 만지지 마세요. 체험단·보상 후기가 섞일 수 있으니 별점 낮은 글부터 읽는 게 좋아요.</p>
+          <p>둘 다 처음 켤 때 타는 냄새가 날 수 있어 환기하며 3~4회 사용해 보세요. 표면이 뜨거워 아이·반려동물 손이 닿지 않게 하세요.</p>
         </article>
       </div>
       <p class="table-note">왼쪽은 2026년 12월 8일 공개된 낮은 별점 60건 분석을 정리한 것이고, 오른쪽은 2026년 10~12월 공개 후기 정리 7곳(초이스몬·레몬8894·굿바이아이템·올리뷰·살까말까·스타오버·나는 VIP)에서 각 항목을 언급한 곳 수예요. 한 후기에 여러 불만이 겹칠 수 있어 왼쪽 비율 합은 100%를 넘고, 전체 후기 7천여 건의 비율이 아니라 표본 분석이라 그대로 전체 비율로 보면 안 돼요. 오른쪽은 최근 쿠팡 항목별 설문 비율이 공개 자료에서 확인되지 않아 언급 횟수로 정리했어요. 첫 사용 냄새, 뜨거운 중앙부, 강·약 2단계뿐이라는 지적도 반복됐어요.</p>
@@ -735,8 +754,8 @@
             <li>2021.09 출시</li>
           </ul>
           <div class="product__notes">
-            <p class="note"><strong>좋다는 말</strong> &lsquo;켜자마자 2~3초 만에 따뜻한 바람&rsquo;이 반복돼요. 1.55kg에 손잡이가 있어 방 이동이 쉽고(이동 &lsquo;아주 편리해요&rsquo; 73%), 좌우 회전·타이머·리모컨이 편하다는 평이 많아요. 온열 &lsquo;아주 만족스러워요&rsquo; 59%.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 2,000W 고전력이라 벽 콘센트 단독 사용. 낮은 별점에서 소음·전원·플러그 이상·&lsquo;가까운 곳만 따뜻&rsquo; 지적이 있었어요. 최근 3개월 평균(37,182원)보다 조금 비싸고 최저 34,740원까지 내려간 적이 있어요. A/S는 쿠팡 고객센터 1577-7011.</p>
+            <p class="note"><strong>좋다는 말</strong> ‘켜자마자 2~3초 만에 따뜻한 바람’이 반복되고, 1.55kg 손잡이로 이동이 쉬워요. 좌우 회전·타이머·리모컨 평이 좋아요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 2,000W 고전력이라 벽 콘센트 단독 사용이 필요해요. 낮은 별점에 소음·전원·플러그 이상·‘가까운 곳만 따뜻’ 지적이 있었어요.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -773,8 +792,8 @@
             <li>3kg · 2021.10 출시</li>
           </ul>
           <div class="product__notes">
-            <p class="note"><strong>좋다는 말</strong> 켜자마자 바로 따뜻해지고, 높이·각도·회전을 맞춰 무릎·상체에 조준하기 좋다는 평이 많아요. 30분~3시간 타이머와 500W 약 모드로 아낄 수 있고, 3만 원 이하에 후기가 7천 건 넘게 쌓였어요.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 리모컨 없음, 헤드·스탠드 나사 조립 필요, 회전·타이머 소리와 강 단계 빛, 가운데 뜨거운 부위(화상 주의), 첫 사용 냄새, 한 철 지나 부품이 깨졌다는 내구성 불만이 있어요. A/S는 쿠팡 고객센터 1577-7011.</p>
+            <p class="note"><strong>좋다는 말</strong> 켜자마자 따뜻해지고 높이·각도·회전을 맞춰 무릎·상체에 조준하기 좋아요. 30분~3시간 타이머와 500W 약 모드가 있어요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 리모컨 없음, 나사 조립 필요, 회전·타이머 소리와 강 단계 빛, 뜨거운 부위 화상 주의, 내구성 불만이 있어요. A/S는 쿠팡 고객센터 1577-7011.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -797,7 +816,7 @@
       </div>
 
       <div class="faq">
-        <details class="qa" open>
+        <details class="qa">
           <summary><span class="q-mark" aria-hidden="true">Q</span>판매 페이지에 처음 보이는 가격은 어느 시점 기준인가요?</summary>
           <div class="qa__body"><p>2026년 12월 20일 기준으로 홈플래닛 DQ2133R은 39,990원(정가 111,000원, 64% 할인), NDFKB2401은 29,990원(정가 39,990원, 25% 할인)이에요. DQ2133R은 최근 3개월 평균 37,182원·최저 34,740원, NDFKB2401은 최근 3개월 평균 31,867원·최저 29,990원이었어요. 겨울철에는 가격이 자주 움직이니 결제 직전에 다시 확인하세요.</p></div>
         </details>

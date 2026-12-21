@@ -27,6 +27,11 @@
 <meta name="twitter:image" content="https://beforeian.github.io/Before_buy/humidifier/humidifier-ambiance.webp">
 <link rel="stylesheet" href="../style.css">
 <link rel="preload" as="image" href="humidifier-ambiance.webp" type="image/webp">
+<style>
+/* 이 페이지 전용: 비교표 셀 색 */
+.cmp td[data-model="RD210"] { background: var(--a-col); }
+.cmp td[data-model="DP-XB40SH"] { background: var(--b-col); }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -188,17 +193,11 @@
     <header class="hero">
       <p class="hero__eyebrow"><span>생활가전</span><span>가습기 비교</span></p>
       <h1>가습기 추천 홈플래닛 RD210 vs 듀플렉스 DP-XB40SH<br class="br-desk"> <span class="h1-sub">전기요금은 RD210, 세척과 따뜻한 수증기는 DP-XB40SH</span></h1>
-      <p class="hero__lead">난방을 켜면 새벽에 목이 타는 듯 따갑습니다. 그렇다고 아무 가습기나 사면, 물을 끓이는 제품은 한 달 전기요금이 1만 5천 원 가까이 붙고, 초음파 제품은 물때와 싸워야 하죠. 쿠팡에서 가장 많이 팔리는 4L급 초음파 가습기 홈플래닛 RD210(23,690원)과 가열식 상위권 듀플렉스 DP-XB40SH(94,000원)를 같은 항목으로 나란히 놓았어요. 겉보기엔 용량 차이뿐이지만 소비전력은 18W와 300W로 16배 넘게 차이 납니다.</p>
-      <p class="hero__meta">
-        <span>2026년 12월 19일 기준</span>
-        <span>쿠팡 판매 페이지·상품평 공개 집계 확인</span>
-        <span>쿠팡(주) 판매 로켓배송</span>
-      </p>
     </header>
 
     <p class="disclosure" role="note">
       <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v4.5M10 6.2v.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span>
+      <span>이 글에는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> <span class="disclosure__note">가격과 구성은 판매처 사정에 따라 바뀔 수 있어요.</span></span>
     </p>
 
     <!-- ============ 3초 결론 ============ -->
@@ -216,11 +215,14 @@
             <span class="pick__tag">모델 A · 초음파 · 2만 원대</span>
           </div>
           <h3 id="pickA">RD210 <span class="pick__price">23,690원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>소비전력</span><strong>18W</strong></li>
+            <li><span>물통</span><strong>4L · 최대 16시간</strong></li>
+            <li><span>월 전기요금</span><strong>약 900원</strong></li>
+          </ul>
           <ul class="pick__list">
             <li>전기요금 부담 없이 밤새 틀고 싶어요 <strong>18W</strong> <small>하루 8시간 월 약 900원</small></li>
-            <li><strong>타이머 2·4·6시간</strong>으로 꺼지는 시간을 맞추고 싶어요</li>
-            <li><strong>4L·최대 16시간</strong>이라 물 채우는 횟수를 줄이고 싶어요</li>
-            <li>차가운 안개라 <strong>화상 걱정</strong>이 없어요</li>
+            <li><strong>타이머 2·4·6시간</strong>과 <strong>4L·최대 16시간</strong>으로 물 채우는 횟수를 줄이고 싶어요 <small>차가운 안개라 화상 걱정이 없어요</small></li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--a btn--block" href="https://link.coupang.com/a/jBUaOHm9fM" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="RD210" data-slot="RD210">RD210 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -235,10 +237,14 @@
             <span class="pick__tag">모델 B · 가열식 · 9만 원대</span>
           </div>
           <h3 id="pickB">DP-XB40SH <span class="pick__price">94,000원</span></h3>
+          <ul class="pick__specs" aria-label="핵심 스펙">
+            <li><span>소비전력</span><strong>300W</strong></li>
+            <li><span>물통</span><strong>4.5L</strong></li>
+            <li><span>가열 방식</span><strong>SUS316 포트</strong></li>
+          </ul>
           <ul class="pick__list">
-            <li>물을 끓인 수증기라 <strong>세척·위생</strong>이 신경 쓰여요 <small>SUS316 포트·자동세척 15분</small></li>
-            <li><strong>따뜻한 수증기</strong>와 4.5L 대용량을 원해요</li>
-            <li>가열식 중에서는 <strong>300W</strong>로 전기를 덜 써요 <small>조지루시 680W·끌리젠 850W</small></li>
+            <li>물을 끓인 수증기라 <strong>세척·위생</strong>이 신경 쓰여요 <small>SUS316 포트 · 자동세척 15분</small></li>
+            <li><strong>따뜻한 수증기</strong>와 4.5L 대용량을 원해요 <small>가열식 중 300W로 전기를 덜 써요</small></li>
           </ul>
           <div class="pick__actions">
             <a class="btn btn--b btn--block" href="https://link.coupang.com/a/jBUg43W7pd" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="DP-XB40SH" data-slot="DP-XB40SH">DP-XB40SH 쿠팡 최저가 보기 <span aria-hidden="true">→</span></a>
@@ -254,6 +260,13 @@
         <li><span>소비전력</span><strong>18W vs 300W</strong></li>
       </ul>
     </section>
+
+    <p class="hero__lead intro--lead">난방을 켜면 새벽에 목이 타는 듯 따갑습니다. 그렇다고 아무 가습기나 사면, 물을 끓이는 제품은 한 달 전기요금이 1만 5천 원 가까이 붙고, 초음파 제품은 물때와 싸워야 하죠. 쿠팡에서 가장 많이 팔리는 4L급 초음파 가습기 홈플래닛 RD210(23,690원)과 가열식 상위권 듀플렉스 DP-XB40SH(94,000원)를 같은 항목으로 나란히 놓았어요. 겉보기엔 용량 차이뿐이지만 소비전력은 18W와 300W로 16배 넘게 차이 납니다.</p>
+      <p class="hero__meta">
+        <span>2026년 12월 19일 기준</span>
+        <span>쿠팡 판매 페이지·상품평 공개 집계 확인</span>
+        <span>쿠팡(주) 판매 로켓배송</span>
+      </p>
 
     <figure class="hero-media">
       <picture>
@@ -331,6 +344,22 @@
               <td data-model="RD210">다이얼 분무량 조절 · <strong>타이머 2·4·6시간</strong></td>
               <td data-model="DP-XB40SH">상단 터치 3단계 · <strong>타이머 1~12시간</strong></td>
             </tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="cmp-more">
+        <summary>전체 스펙 더보기 <span class="cmp-more__count">나머지 7개 항목</span></summary>
+        <div class="cmp-wrap">
+          <table class="cmp">
+          <caption class="sr-only">홈플래닛 초음파 가습기 4L RD210과 듀플렉스 간편세척 포트형 가열식 가습기 4.5L DP-XB40SH 스펙 비교표</caption>
+          <thead>
+            <tr>
+              <th scope="col">항목</th>
+              <th scope="col" class="cmp__th cmp__th--a"><span class="dot dot--a" aria-hidden="true"></span>홈플래닛 RD210 <small>23,690원</small></th>
+              <th scope="col" class="cmp__th cmp__th--b"><span class="dot dot--b" aria-hidden="true"></span>듀플렉스 DP-XB40SH <small>94,000원</small></th>
+            </tr>
+          </thead>
+            <tbody>
             <tr>
               <th scope="row">세척</th>
               <td data-model="RD210">물통·분무구·진동자를 나눠 직접 세척 <small>물때 주 1~2회</small></td>
@@ -366,9 +395,10 @@
               <td data-model="RD210"><strong>52,258건</strong> · 별점 4.5 · ‘최고’ 81%</td>
               <td data-model="DP-XB40SH"><strong>약 670건</strong> · ‘최고’ 97% · 세척 편리 96%</td>
             </tr>
-          </tbody>
-        </table>
-      </div>
+            </tbody>
+          </table>
+        </div>
+      </details>
       <p class="table-note">스펙은 각 판매 페이지의 상품정보, 제조사 설명서와 공개 자료 기준이에요. 가격은 12월 18~19일 표시가이고, 듀플렉스는 12월 14일 15,000원 올라 지금은 최근 3주 평균(83,285원)보다 12% 비싼 상태예요.</p>
 
       <div class="onesentence">
@@ -517,14 +547,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">RD210</p>
-            <p>진동자로 물을 잘게 쪼개 <strong>차가운 안개</strong>를 내보내요. 뜨거운 증기가 아니라 화상 위험은 없지만, 물속 미네랄이 그대로 날아가 주변에 하얀 가루가 앉는 <strong>백분현상</strong>이 생길 수 있어요. 상품평에서 ‘최고’ 81%, 가습 용량 ‘아주 넉넉해요’ 71%로 물 양에 대한 평가가 좋아요.</p>
+            <p>진동자로 물을 잘게 쪼개 차가운 안개를 내보내요. 화상 위험은 없지만 미네랄이 날아가 하얀 가루가 앉는 백분현상이 생길 수 있어요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">DP-XB40SH</p>
-            <p>아래 물통의 물을 위쪽 <strong>316 스테인리스 포트</strong>로 올려 <strong>필요한 만큼만 끓이는 부분가열</strong> 방식이에요. 물을 끓여 수증기로 내보내니 백분현상이 거의 없어요. 대신 예열에 5~10분 걸리고, 증기가 뜨거워 아이 손이 닿는 낮은 곳에는 두면 안 돼요.</p>
+            <p>물통의 물을 316 스테인리스 포트로 올려 끓여요. 백분현상이 거의 없지만 예열 5~10분, 뜨거운 증기라 낮은 곳에는 두면 안 돼요.</p>
           </div>
         </div>
-        <p class="diff__foot">가열식이라고 다 통째로 헹구는 구조는 아니에요. DP-XB40SH는 물통과 끓이는 포트가 나뉜 <strong>포트형</strong>이에요.</p>
+        <p class="diff__foot">DP-XB40SH는 물통과 끓이는 포트가 나뉜 포트형이에요.</p>
       </article>
 
       <article class="diff card">
@@ -532,14 +562,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">RD210</p>
-            <p>소비전력 <strong>18W</strong>. 하루 8시간씩 30일 쓰면 <strong>4.3kWh</strong>를 더 써요. 한 달 250kWh를 쓰는 집 기준 월 약 <strong>900원</strong>이에요.</p>
+            <p>소비전력 <strong>18W</strong>. 하루 8시간이면 4.3kWh 추가로 한 달 약 <strong>900원</strong>이에요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">DP-XB40SH</p>
-            <p>정격 소비전력 <strong>300W</strong>. 같은 조건에서 <strong>72kWh</strong>를 더 써요. 월 약 <strong>15,500원</strong>. 다만 가열식 중에서는 낮은 편이에요 <small>(조지루시 680W, 브리브 최고 700W, 끌리젠 850W 등)</small>.</p>
+            <p>정격 <strong>300W</strong>. 같은 조건에서 72kWh 추가로 한 달 약 <strong>15,500원</strong>(가열식 중 낮은 편)이에요.</p>
           </div>
         </div>
-        <p class="diff__foot">소비전력 차이는 <strong>16.7배</strong>. 하루 8시간이면 한 달에 약 14,500원, 겨울 4개월이면 약 58,000원 차이예요. <a class="inline-link" href="#calculator">전기요금 계산기에서 사용 시간을 바꿔 보세요</a></p>
+        <p class="diff__foot">하루 8시간이면 한 달 약 <strong>14,500원</strong>, 겨울 4개월이면 약 58,000원 차이예요. 계산기에서 사용 시간을 바꿔 보세요.</p>
       </article>
 
       <article class="diff card">
@@ -547,14 +577,14 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">RD210</p>
-            <p>물통·분무구·진동자를 나눠 직접 씻어요. 상품평에서 세척이 ‘편리해요’가 <strong>59%</strong>로 절반을 조금 넘고, 1~2점 후기 144건 중 <strong>세척·위생 불만이 40%</strong>로 가장 많았어요. 분무구가 양쪽이 막힌 원기둥이라 동봉 솔이 안쪽까지 닿지 않는다는 지적도 있어요. 2~3일에 한 번은 물을 비우고 닦아 말리는 게 좋아요.</p>
+            <p>물통·분무구·진동자를 나눠 직접 씻어요. 1~2점 후기 144건 중 세척·위생 불만이 40%로 가장 많았어요.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">DP-XB40SH</p>
-            <p>물통·뚜껑·고무 패킹은 물로 씻고, 포트 안 석회는 <strong>구연산을 넣고 자동세척 버튼을 누르면 약 15분</strong> 만에 녹아요. 상품평에서 세척이 ‘편리해요’가 <strong>96%</strong>예요. 대신 포트는 물로 씻으면 안 되고(아래 단자 침수 주의) 자동세척으로만 관리해야 해요.</p>
+            <p>물통·뚜껑·패킹은 물로 씻고, 포트 석회는 구연산 자동세척(약 15분)으로 녹여요. 세척 ‘편리해요’ 96%예요.</p>
           </div>
         </div>
-        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> 초음파식은 물때가 끼면 그대로 분무돼요. 가열식은 물을 끓여 위생 부담이 덜하지만 포트에 석회가 눌어붙어 구연산 세척이 필요해요. “가열식은 세척이 필요 없다”는 말은 맞지 않아요.</p>
+        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> 초음파식은 물때가 그대로 분무되고, 가열식도 포트 석회 세척이 필요해요. “가열식은 세척이 필요 없다”는 말은 맞지 않아요.</p>
       </article>
 
       <article class="diff card">
@@ -562,15 +592,16 @@
         <div class="diff__grid">
           <div class="diff__side diff__side--a">
             <p class="diff__model">RD210</p>
-            <p>185×185×320mm · 1.2kg. 상부급수라 위에서 붓고, 다이얼로 1~3단계를 조절해요. 타이머 2·4·6시간, 무드등, 물이 떨어지면 자동 정지. 출시 2023년 10월.</p>
+            <p>185×185×320mm · 1.2kg. 상부급수, 다이얼 1~3단계, 타이머 2·4·6시간, 물 부족 자동 정지.</p>
           </div>
           <div class="diff__side diff__side--b">
             <p class="diff__model">DP-XB40SH</p>
-            <p>198×180×472mm · 3.63kg. 47cm 높이라 협탁보다는 바닥이나 낮은 선반이 어울려요. 상단 터치 3단계, 타이머 1~12시간, 물 부족 알림. <strong>자동 습도 조절은 없어요.</strong> 출시 2025년 11월.</p>
+            <p>198×180×472mm · 3.63kg. 상단 터치 3단계, 타이머 1~12시간, 물 부족 알림. 자동 습도 조절은 없어요.</p>
           </div>
         </div>
-        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> RD210은 상세페이지에 기존형과 리뉴얼형이 섞여 출고될 수 있다고 안내돼요. 어댑터에서 미세한 전류음이 날 수 있다는 점도 판매자가 안내했어요(2026년 12월 10일 답변). DP-XB40SH는 12월 14일 가격이 15,000원 올라 12월 19일 기준 94,000원이에요(최근 3주 평균 83,285원, 최저 79,000원).</p>
+        <p class="callout callout--warn diff__warn"><strong>결제 전 확인:</strong> RD210은 기존형·리뉴얼형이 섞여 출고될 수 있고 어댑터 전류음이 날 수 있어요. DP-XB40SH는 12월 14일 15,000원 올라 94,000원이에요.</p>
       </article>
+
     </section>
 
     <!-- ============ 05 후기 분석 ============ -->
@@ -645,17 +676,17 @@
         <article class="insight">
           <p class="insight__tag insight__tag--a">RD210</p>
           <h3>1~2점 불만의 78%가 세척·누수</h3>
-          <p>1~2점 리뷰 144건 중 세척·위생 40%, 누수·물 흘림 38%였어요. 물통을 든 채 이동하지 말고 평평한 곳에 두세요. 받은 날 물을 채워 한두 시간 두고 누수부터 확인하면 좋아요.</p>
+          <p>1~2점 리뷰 144건 중 세척·위생 40%, 누수·물 흘림 38%였어요. 받은 날 물을 채워 한두 시간 두고 누수부터 확인하세요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--b">DP-XB40SH</p>
           <h3>만족도는 높지만, 소음은 감안하세요</h3>
-          <p>‘최고’ 97%·세척 편리 96%로 만족도가 높아요. 대신 소음 ‘조용해요’는 74%였고, 낮은 별점 후기에서는 끓는 소리·펌프 소리, E8(물통 물 채움) 표시, 물통 결합 관련 말이 반복됐어요. 잠귀가 밝다면 침대 머리맡보다 거실·문 쪽에 두세요.</p>
+          <p>‘최고’ 97%·세척 편리 96%로 만족도가 높지만, 소음 ‘조용해요’는 74%예요. 잠귀가 밝다면 침대 머리맡보다 거실·문 쪽에 두세요.</p>
         </article>
         <article class="insight">
           <p class="insight__tag insight__tag--both">둘 다</p>
           <h3>체험단·개체 편차 글은 걸러 보세요</h3>
-          <p>RD210은 어댑터 미세 전류음과 무드등·타이머 개체 편차 문의가 판매자 답변으로 확인돼요. DP-XB40SH는 상품평 상당수가 체험단 이벤트 글이라는 지적이 있어요. RD210의 기존형·리뉴얼형 랜덤 출고 안내도 결제 전에 확인하세요.</p>
+          <p>RD210은 기존형·리뉴얼형 랜덤 출고와 어댑터 전류음 안내가 있고, DP-XB40SH는 체험단 리뷰 비중이 높아요. 별점 낮은 글부터 보세요.</p>
         </article>
       </div>
       <p class="table-note">상품평 원문 20건을 그대로 나열하는 대신, 공개된 상품평 집계와 낮은 별점 분석 자료를 교차 확인했어요. 한 리뷰에 여러 불만이 겹칠 수 있고, 수치는 확인 시점에 따라 달라질 수 있어요.</p>
@@ -699,8 +730,8 @@
             <li>2023.10 출시</li>
           </ul>
           <div class="product__notes">
-            <p class="note"><strong>좋다는 말</strong> 4L가 커서 밤새 물 보충이 적고, 상부급수와 다이얼 조작이 쉽다는 평이 많아요. 가습 용량 ‘아주 넉넉해요’ 71%, 소음 ‘생각보다 조용해요’ 57%.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 기존형·리뉴얼형 랜덤 출고 안내, 어댑터 미세 전류음(판매자 안내 12/10), 무드등은 타이머 버튼을 길게 눌러 조작해요. A/S는 수입원 (주)디아리오 031-768-4648.</p>
+            <p class="note"><strong>좋다는 말</strong> 4L가 커서 밤새 물 보충이 적고, 상부급수와 다이얼 조작이 쉽다는 평이 많아요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 기존형·리뉴얼형 랜덤 출고, 어댑터 미세 전류음, 무드등은 타이머 버튼 길게 누르기예요. A/S는 (주)디아리오 031-768-4648.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -737,8 +768,8 @@
             <li>2025.11 출시</li>
           </ul>
           <div class="product__notes">
-            <p class="note"><strong>좋다는 말</strong> 세척이 편하다는 응답이 96%로 가장 높고, 포트 구연산 자동세척(약 15분)과 4.5L 대용량, 따뜻한 수증기 만족도가 높아요.</p>
-            <p class="note note--warn"><strong>결제 전 확인</strong> 12월 14일 가격이 15,000원 올라 12월 19일 기준 94,000원이에요(최저 79,000원, 3주 평균 83,285원). 포트는 물세척 불가, 뜨거운 증기 화상 주의, 자동 습도 조절 없음, 체험단 리뷰 비중이 높아요.</p>
+            <p class="note"><strong>좋다는 말</strong> 세척이 편하다는 응답 96%, 포트 구연산 자동세척(약 15분), 4.5L와 따뜻한 수증기 만족도가 높아요.</p>
+            <p class="note note--warn"><strong>결제 전 확인</strong> 12월 14일 15,000원 올라 94,000원이에요(최저 79,000원). 포트 물세척 불가, 화상 주의, 자동 습도 조절 없음, 체험단 비중이 높아요.</p>
           </div>
           <div class="dont">
             <p class="dont__title">이런 경우에는 안 맞아요</p>
@@ -761,7 +792,7 @@
       </div>
 
       <div class="faq">
-        <details class="qa" open>
+        <details class="qa">
           <summary><span class="q-mark" aria-hidden="true">Q</span>판매 페이지에 처음 보이는 가격은 어느 시점 기준인가요?</summary>
           <div class="qa__body"><p>2026년 12월 18~19일 쿠팡 판매 페이지 기준으로 홈플래닛 RD210은 23,690원(정가 38,990원, 39% 할인), 듀플렉스 DP-XB40SH는 94,000원(정가 209,000원)이에요. 듀플렉스는 11월 말~12월 초 79,000원까지 내려간 적이 있고 12월 14일 15,000원 올라 지금은 최근 3주 평균(83,285원)보다 비싼 편이에요.</p></div>
         </details>
