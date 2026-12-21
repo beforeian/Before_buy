@@ -125,8 +125,10 @@
 
     setText('#h-threeA', '약 ' + fmt(round100(threeA)) + '원');
     setText('#h-threeB', '약 ' + fmt(round100(threeB)) + '원');
-    setText('#h-totalA', '약 ' + fmt(Math.round(totalA)) + '원');
-    setText('#h-totalB', '약 ' + fmt(Math.round(totalB)) + '원');
+    var dispTotalA = priceA > 0 ? Math.round(totalA) : round100(totalA);
+    var dispTotalB = priceB > 0 ? Math.round(totalB) : round100(totalB);
+    setText('#h-totalA', '약 ' + fmt(dispTotalA) + '원');
+    setText('#h-totalB', '약 ' + fmt(dispTotalB) + '원');
     setText('#h-priceANote', priceA > 0 ? fmt(Math.round(priceA)) + '원 + 3개월 전기요금' : '제품 가격 미입력 · 3개월 전기요금만');
     setText('#h-priceBNote', priceB > 0 ? fmt(Math.round(priceB)) + '원 + 3개월 전기요금' : '제품 가격 미입력 · 3개월 전기요금만');
 
@@ -162,8 +164,8 @@
     if (hasPrices) {
       setText('#h-summary', '한 겨울(' + HEAT_MONTHS + '개월·' + (HEAT_DAYS * HEAT_MONTHS) +
         '일)을 이 사용량으로 쓰면 전기요금 차이는 약 ' + fmt(round100(absDiff * HEAT_MONTHS)) +
-        '원이에요. 제품가에 3개월 전기요금을 더한 총비용은 제품 A 약 ' + fmt(Math.round(totalA)) +
-        '원, 제품 B 약 ' + fmt(Math.round(totalB)) + '원이에요.');
+        '원이에요. 제품가에 3개월 전기요금을 더한 총비용은 제품 A 약 ' + fmt(dispTotalA) +
+        '원, 제품 B 약 ' + fmt(dispTotalB) + '원이에요.');
     } else {
       setText('#h-summary', '한 겨울(' + HEAT_MONTHS + '개월·' + (HEAT_DAYS * HEAT_MONTHS) +
         '일)을 이 사용량으로 쓰면 전기요금 차이는 약 ' + fmt(round100(absDiff * HEAT_MONTHS)) +
