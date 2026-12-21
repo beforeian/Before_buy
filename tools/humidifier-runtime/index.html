@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="ESsbl0OMPM0ucMj01Uzg4GHp5vgPAs1sWut1u8MKWFg" />
+<meta name="naver-site-verification" content="cb19039d5043e343bb5720a546cba7be336f91a4" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>가습기 물탱크 가동시간·물보충 횟수 계산기 | 결제 전에</title>
+<meta name="description" content="가습기 물탱크 용량(L)과 시간당 분무량(mL/h)을 넣으면 1회 급수 최대 가동시간, 8시간 수면 가동 가능 여부, 하루 물 사용량·물보충 횟수, 한 달 전기요금을 무료로 계산해 보세요.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B2E4F'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="결제 전에">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="가습기 물탱크 가동시간·물보충 횟수 계산기 | 결제 전에">
+<meta property="og:description" content="물탱크 용량(L)과 시간당 분무량(mL/h)으로 1회 급수 가동시간, 수면 8시간 가능 여부, 물보충 횟수, 한 달 전기요금을 계산해 보세요.">
+<meta property="og:image" content="https://beforeian.github.io/Before_buy/bidet-ambiance.webp">
+<meta property="og:url" content="https://beforeian.github.io/Before_buy/tools/humidifier-runtime/">
+<link rel="canonical" href="https://beforeian.github.io/Before_buy/tools/humidifier-runtime/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="가습기 물탱크 가동시간·물보충 횟수 계산기 | 결제 전에">
+<meta name="twitter:description" content="가습기 물탱크 용량과 시간당 분무량으로 최대 가동시간, 8시간 수면 가동 여부, 물보충 횟수와 월 전기요금을 계산해 보세요.">
+<meta name="twitter:image" content="https://beforeian.github.io/Before_buy/bidet-ambiance.webp">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://beforeian.github.io/Before_buy/#website",
+      "name": "결제 전에",
+      "url": "https://beforeian.github.io/Before_buy/",
+      "inLanguage": "ko-KR"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://beforeian.github.io/Before_buy/tools/humidifier-runtime/#app",
+      "name": "가습기 물탱크 가동시간·물보충 횟수 계산기",
+      "url": "https://beforeian.github.io/Before_buy/tools/humidifier-runtime/",
+      "description": "가습기 물탱크 용량(L)과 시간당 분무량(mL/h), 소비전력(W), 하루 가동시간으로 1회 급수 최대 가동시간, 8시간 수면 가동 가능 여부, 하루 물 사용량·물보충 횟수, 한 달 전기요금을 계산하는 무료 계산기.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "모든 최신 웹브라우저",
+      "browserRequirements": "JavaScript 필요",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "featureList": [
+        "1회 급수 최대 가동시간 계산",
+        "8시간 수면 가동 가능 여부 판정",
+        "하루 물 사용량·물보충 횟수, 한 달 전기요금 계산"
+      ],
+      "isPartOf": {"@id": "https://beforeian.github.io/Before_buy/#website"},
+      "publisher": {"@type": "Organization", "name": "결제 전에", "url": "https://beforeian.github.io/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "결제 전에", "item": "https://beforeian.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://beforeian.github.io/Before_buy/"},
+        {"@type": "ListItem", "position": 3, "name": "계산기 모음", "item": "https://beforeian.github.io/Before_buy/tools/"},
+        {"@type": "ListItem", "position": 4, "name": "가습기 물탱크 가동시간·물보충 횟수 계산기", "item": "https://beforeian.github.io/Before_buy/tools/humidifier-runtime/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://beforeian.github.io/Before_buy/tools/humidifier-runtime/#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "가습기 물탱크 가동시간은 어떻게 계산하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "물탱크 용량(L)에 1,000을 곱해 시간당 분무량(mL/h)으로 나눈 값이에요. 예를 들어 4.5L 물통에 시간당 366mL를 뿜는 가열식 가습기는 한 번 급수로 약 12.3시간 가동해요. 실제로는 습도와 단계에 따라 분무량이 달라져 가동시간이 짧아지거나 길어질 수 있어요."}
+        },
+        {
+          "@type": "Question",
+          "name": "물보충 횟수는 어떻게 세나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "하루 가동시간을 1회 급수 최대 가동시간으로 나눈 뒤, 처음 채운 물통을 빼고 추가로 보충해야 하는 횟수를 세요. 예를 들어 12.3시간 가는 물통으로 하루 8시간 쓰면 보충 0회, 하루 24시간 쓰면 보충 1회예요. 6시간 가는 물통으로 8시간 쓰면 1회 보충이 필요해요."}
+        },
+        {
+          "@type": "Question",
+          "name": "판매 페이지에 최대 가동시간만 적혀 있으면 시간당 분무량은 어떻게 구하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "물탱크 용량(mL)을 최대 가동시간(h)으로 나누면 돼요. 예를 들어 4L(4,000mL) 물통이 최대 16시간 가면 4,000 ÷ 16 = 250mL/h예요. 계산기의 ‘홈플래닛 RD210’ 버튼을 누르면 이 값(4L·250mL/h·18W)이 자동으로 채워집니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "가열식 가습기는 왜 전기요금이 큰가요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "가열식은 물을 끓여 수증기를 내보내서 정격 소비전력이 300W로 초음파식(18W)보다 훨씬 커요. 평소 250kWh를 쓰는 집이 하루 8시간씩 30일 쓰면 300W는 72kWh가 더해져 월 약 15,500원, 18W는 4.3kWh가 더해져 월 약 900원이에요. 300W는 정격 기준이라 가열 주기에 따라 실제 사용량은 더 적을 수 있어요."}
+        },
+        {
+          "@type": "Question",
+          "name": "8시간 수면 가동 판정 기준은 무엇인가요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "1회 급수 최대 가동시간이 8시간 이상이면 ‘8시간 수면 가동 가능’으로 보여 주고, 8시간을 채우지 못하면 부족한 물의 양(L)을 알려 줘요. 하루 가동시간이 8시간을 넘으면 물보충 횟수도 함께 확인하세요."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V40B3N7WMP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V40B3N7WMP');
+  // 쿠팡 파트너스 CTA 클릭 추적
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="link.coupang.com"]') : null;
+    if (!a) return;
+    gtag('event', 'coupang_click', {
+      link_url: a.href,
+      model: a.getAttribute('data-model') || a.getAttribute('data-slot') || '',
+      slot: a.getAttribute('data-slot') || '',
+      page_path: location.pathname
+    });
+  }, true);
+</script>
+</head>
+<body class="tools-page">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="https://beforeian.github.io/" aria-label="결제 전에 — 전체 목록으로">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="16" height="16"><path d="M4.5 10.5l3.6 3.6 7.4-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand__name">결제 <em>전에</em></span>
+    </a>
+    <a class="nav-hub" href="../" aria-label="계산기 모음으로 돌아가기">← 계산기 모음</a>
+    <a class="nav-hub nav-hub--ghost" href="https://beforeian.github.io/" aria-label="결제 전에 전체 목록으로">← 전체 목록</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#calculator">가동시간 계산기</a>
+      <a href="#compare">가습기별 비교</a>
+      <a href="#guides">비교 가이드</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout wrap" id="top">
+  <main id="main" class="article">
+
+    <header class="hero">
+      <p class="hero__eyebrow"><span>무료 계산기</span><span>가습기 가동시간 · 물보충</span></p>
+      <h1>가습기 물탱크 가동시간·물보충 횟수 계산기 <span class="h1-sub">한 번 채우면 몇 시간 가고 물은 몇 번 보충하는지</span></h1>
+      <p class="hero__lead">가습기는 물통 용량(L)과 시간당 분무량(mL/h)에 따라 가동시간이 달라집니다. 밤에 틀어 두고 자다가 물이 떨어지는지 궁금할 때, 물탱크 용량과 분무량을 넣으면 1회 급수 최대 가동시간과 8시간 수면 가동 가능 여부, 하루 물 사용량·물보충 횟수, 한 달 전기요금을 바로 계산해 드려요.</p>
+      <p class="hero__meta">
+        <span>2026년 12월 21일 기준</span>
+        <span>무료 · 회원가입 없음</span>
+        <span>입력값은 내 브라우저에서만 계산</span>
+      </p>
+    </header>
+
+    <nav class="toc-chips" aria-label="페이지 바로가기">
+      <a href="#calculator">1. 가동시간 계산기</a>
+      <a href="#compare">2. 가습기별 가동시간·전기요금</a>
+      <a href="#guides">3. 2탄 가습기 비교·쿠팡 최저가</a>
+      <a href="#faq">4. FAQ</a>
+    </nav>
+
+    <!-- ============ 01 가습기 물탱크 가동시간·물보충 계산기 ============ -->
+    <section id="calculator" class="section" aria-labelledby="h-calc">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">01</span>
+        <div>
+          <h2 id="h-calc">가습기 물탱크 가동시간·물보충 횟수 계산기</h2>
+          <p class="sec-desc">물탱크 용량(L)과 시간당 분무량(mL/h)을 넣으면 1회 급수로 얼마나 가는지, 수면 8시간을 버틸 수 있는지, 하루 물 보충 횟수와 한 달 전기요금이 얼마인지 계산해요.</p>
+        </div>
+      </div>
+
+      <div class="calc">
+        <div class="calc__form">
+          <div class="num-grid">
+            <div class="num-field">
+              <label for="m-tank">물탱크 용량</label>
+              <div class="num-wrap"><input id="m-tank" type="number" inputmode="decimal" min="0.1" max="30" step="0.1" value="4.5"><span class="unit">L</span></div>
+            </div>
+            <div class="num-field">
+              <label for="m-rate">시간당 분무량</label>
+              <div class="num-wrap"><input id="m-rate" type="number" inputmode="numeric" min="10" max="3000" step="1" value="366"><span class="unit">mL/h</span></div>
+            </div>
+            <div class="num-field">
+              <label for="m-watt">소비전력</label>
+              <div class="num-wrap"><input id="m-watt" type="number" inputmode="numeric" min="0" max="5000" step="1" value="300"><span class="unit">W</span></div>
+            </div>
+            <div class="num-field">
+              <label for="m-hours">하루 가동 시간</label>
+              <div class="num-wrap"><input id="m-hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="8"><span class="unit">시간</span></div>
+            </div>
+            <div class="num-field">
+              <label for="m-base">기존 가구 월 사용량</label>
+              <div class="num-wrap"><input id="m-base" type="number" inputmode="numeric" min="0" max="2000" step="10" value="250"><span class="unit">kWh</span></div>
+            </div>
+          </div>
+
+          <div class="presets" role="group" aria-label="가습기 예시 채우기">
+            <button type="button" class="preset" data-m-preset="xb40" aria-pressed="true">듀플렉스 DP-XB40SH (4.5L·366mL/h·300W)</button>
+            <button type="button" class="preset" data-m-preset="rd210" aria-pressed="false">홈플래닛 RD210 (4L·250mL/h·18W)</button>
+          </div>
+
+          <p class="hint">판매처에 최대 가동시간만 적혀 있으면 시간당 분무량(mL/h) = 물통 용량(mL) ÷ 최대 가동시간(h)으로 구해요. RD210은 &lsquo;4L·최대 16시간&rsquo;이라 4,000mL ÷ 16시간 = 250mL/h로 예시를 채웠어요.</p>
+          <p class="hint">실제 분무량은 습도와 단계에 따라 달라질 수 있어요. 가열식 가습기의 정격 소비전력은 실제 사용량보다 크게 나올 수 있습니다(가열 주기에 따라 다름).</p>
+        </div>
+
+        <div class="calc__out">
+          <div class="calc-res calc-res--a">
+            <p class="calc-res__model">1회 급수 최대 가동시간</p>
+            <p class="calc-res__value"><strong id="m-run">12.3</strong><span class="calc-res__unit">시간<small>/1회</small></span></p>
+            <p class="calc-res__kwh">물통 <span id="m-tankView">4.5</span>L ÷ 시간당 <span id="m-rateView">366</span>mL</p>
+          </div>
+
+          <p class="sleep-badge" id="m-sleep">8시간 수면 가동 가능 — 8시간 가동 후 물통에 약 1.6L 남아요.</p>
+
+          <div class="result-table" aria-label="가습기 유지비 상세">
+            <div class="result-row"><span>하루 물 사용량<small>하루 <span id="m-hoursView">8</span>시간 가동 기준</small></span><strong id="m-dailyUse">2.9L</strong></div>
+            <div class="result-row"><span>하루 물 보충 횟수<small>1회 급수 가동시간 기준</small></span><strong id="m-refills">0회</strong></div>
+            <div class="result-row result-row--hl"><span>월 추가 전기요금<small>월 30일 기준</small></span><strong id="m-cost">약 15,500원</strong></div>
+            <div class="result-row result-row--hl"><span>한 달 예상 총 전기요금<small>기존 월 사용량에 더한 값</small></span><strong id="m-total">약 51,800원</strong></div>
+          </div>
+
+          <p class="calc__insight" id="m-insight">물통 4.5L에 시간당 366mL를 뿜으면 한 번 급수로 최대 12.3시간 가동할 수 있어요. 하루 8시간, 월 30일 기준 전기요금은 한 달 약 15,500원이에요.</p>
+          <p class="calc__note">한전 주택용 저압 누진제 요금표로 계산했고 부가세와 전력기금은 뺀 값이에요. 가열식 가습기의 정격 소비전력은 실제 사용량보다 크게 나올 수 있어요(단계·가열 주기에 따라 다름).</p>
+          <noscript><p class="calc__note">이 계산기는 JavaScript가 필요해요. 예시(4.5L·366mL/h) 기준 1회 급수 최대 가동시간은 약 12.3시간이에요.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 가습기별 가동시간·전기요금 ============ -->
+    <section id="compare" class="section" aria-labelledby="h-compare">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="h-compare">가습기 종류별 가동시간·한 달 전기요금</h2>
+          <p class="sec-desc">2탄 가습기 비교에서 다룬 두 제품을 하루 8시간·월 30일·기존 250kWh(2구간) 기준으로 정리했어요.</p>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption class="sr-only">가습기 종류별 물탱크 가동시간·하루 물 사용량·한 달 전기요금 비교 (하루 8시간·월 30일·기존 250kWh 기준)</caption>
+          <thead>
+            <tr>
+              <th scope="col">제품</th>
+              <th scope="col">물탱크 · 분무량 · 소비전력</th>
+              <th scope="col">1회 급수 최대 가동시간</th>
+              <th scope="col">하루 물 사용량 (8시간)</th>
+              <th scope="col">한 달 추가 전기요금</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">홈플래닛 RD210<small>초음파식</small></th><td>4L · 250mL/h · 18W</td><td><strong>16.0시간</strong></td><td>2.0L</td><td><strong>약 900원</strong></td></tr>
+            <tr><th scope="row">듀플렉스 DP-XB40SH<small>가열식</small></th><td>4.5L · 366mL/h · 300W</td><td><strong>12.3시간</strong></td><td>2.9L</td><td><strong>약 15,500원</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="calc-tips">
+        <h3>가동시간 계산 공식과 체크 포인트</h3>
+        <ul class="tick-list">
+          <li><strong>1회 급수 최대 가동시간(시간) = 물탱크 용량(L) × 1,000 ÷ 시간당 분무량(mL/h)</strong></li>
+          <li><strong>하루 물 사용량(L) = 시간당 분무량(mL/h) × 하루 가동시간 ÷ 1,000</strong></li>
+          <li>판매처에 최대 가동시간만 있으면 <strong>분무량(mL/h) = 물통 용량(mL) ÷ 최대 가동시간(h)</strong>으로 바꿔 넣으세요. 예: 4L·16시간 → 250mL/h</li>
+          <li>수면 중 물이 떨어지는 게 걱정되면 최대 가동시간이 수면 시간(8시간)보다 넉넉한지 확인하고, 가열식은 전기요금이 초음파식보다 훨씬 크니 함께 따져 보세요.</li>
+        </ul>
+      </div>
+      <p class="calc__note">분무량은 판매 페이지의 최대 분무량을 기준으로 한 값이고, 실제 사용량은 습도·단계·가열 주기에 따라 달라질 수 있어요. 한전 주택용 저압 요금표 기준으로 부가세와 전력기금은 뺀 값입니다.</p>
+    </section>
+
+    <!-- ============ 03 관련 비교 가이드 · 쿠팡 최저가 ============ -->
+    <section id="guides" class="section" aria-labelledby="h-guides">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">03</span>
+        <div>
+          <h2 id="h-guides">2탄 가습기 비교 가이드 · 쿠팡 최저가 확인</h2>
+          <p class="sec-desc">계산기에 들어 있는 두 제품의 세척 방식·화상 위험·후기 불만 분석은 2탄 비교 가이드에서 확인하고, 구매 직전 가격은 아래 쿠팡 최저가 링크로 확인하세요.</p>
+        </div>
+      </div>
+
+      <div class="related-list">
+        <article class="related-card">
+          <div class="related-card__head">
+            <span class="link-card__tag">2탄 · 가습기</span>
+            <h3><a href="../../humidifier/">가습기 비교 — 홈플래닛 RD210 vs 듀플렉스 DP-XB40SH</a></h3>
+            <p>초음파식 4L 홈플래닛 RD210(23,690원·18W)과 가열식 4.5L 듀플렉스 DP-XB40SH(94,000원·300W). 하루 8시간 기준 한 달 전기요금은 약 900원 vs 약 15,500원으로 약 14,500원 차이예요. 세척 방식과 화상 위험도 정리했습니다.</p>
+            <a class="inline-link related-card__more" href="../../humidifier/">2탄 비교 가이드 보기 →</a>
+          </div>
+          <div class="related-card__ctas">
+            <a class="btn btn--a btn--sm" href="https://link.coupang.com/a/jBUaOHm9fM" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="RD210" data-slot="RD210">RD210 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+            <a class="btn btn--b btn--sm" href="https://link.coupang.com/a/jBUg43W7pd" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="DP-XB40SH" data-slot="DP-XB40SH">DP-XB40SH 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+            <p class="slot-note">쿠팡 최저가 · 가격은 실시간으로 바뀔 수 있어요</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="disclosure" role="note">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v4.5M10 6.2v.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>이 페이지의 쿠팡 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> <span class="disclosure__note">가격은 결제 직전 판매 페이지에서 다시 확인하세요.</span></span>
+      </p>
+    </section>
+
+    <!-- ============ 04 FAQ ============ -->
+    <section id="faq" class="section" aria-labelledby="h-faq">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">04</span>
+        <div>
+          <h2 id="h-faq">가습기 가동시간·물보충 자주 묻는 것</h2>
+          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 다섯 가지예요.</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>가습기 물탱크 가동시간은 어떻게 계산하나요?</summary>
+          <div class="qa__body"><p>물탱크 용량(L)에 1,000을 곱해 시간당 분무량(mL/h)으로 나눈 값이에요. 예를 들어 4.5L 물통에 시간당 366mL를 뿜는 가열식 가습기는 한 번 급수로 약 12.3시간 가동해요. 실제로는 습도와 단계에 따라 분무량이 달라져 가동시간이 짧아지거나 길어질 수 있어요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>물보충 횟수는 어떻게 세나요?</summary>
+          <div class="qa__body"><p>하루 가동시간을 1회 급수 최대 가동시간으로 나눈 뒤, 처음 채운 물통을 빼고 추가로 보충해야 하는 횟수를 세요. 예를 들어 12.3시간 가는 물통으로 하루 8시간 쓰면 보충 0회, 하루 24시간 쓰면 보충 1회예요. 6시간 가는 물통으로 8시간 쓰면 1회 보충이 필요해요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>판매 페이지에 최대 가동시간만 적혀 있으면 시간당 분무량은 어떻게 구하나요?</summary>
+          <div class="qa__body"><p>물탱크 용량(mL)을 최대 가동시간(h)으로 나누면 돼요. 예를 들어 4L(4,000mL) 물통이 최대 16시간 가면 4,000 ÷ 16 = 250mL/h예요. 계산기의 &lsquo;홈플래닛 RD210&rsquo; 버튼을 누르면 이 값(4L·250mL/h·18W)이 자동으로 채워집니다.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>가열식 가습기는 왜 전기요금이 큰가요?</summary>
+          <div class="qa__body"><p>가열식은 물을 끓여 수증기를 내보내서 정격 소비전력이 300W로 초음파식(18W)보다 훨씬 커요. 평소 250kWh를 쓰는 집이 하루 8시간씩 30일 쓰면 300W는 72kWh가 더해져 월 약 15,500원, 18W는 4.3kWh가 더해져 월 약 900원이에요. 300W는 정격 기준이라 가열 주기에 따라 실제 사용량은 더 적을 수 있어요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>8시간 수면 가동 판정 기준은 무엇인가요?</summary>
+          <div class="qa__body"><p>1회 급수 최대 가동시간이 8시간 이상이면 &lsquo;8시간 수면 가동 가능&rsquo;으로 보여 주고, 8시간을 채우지 못하면 부족한 물의 양(L)을 알려 줘요. 하루 가동시간이 8시간을 넘으면 물보충 횟수도 함께 확인하세요.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ 05 다른 무료 계산기 ============ -->
+    <section id="more" class="section" aria-labelledby="h-more">
+      <div class="sec-head">
+        <div>
+          <h2 id="h-more">다른 무료 계산기</h2>
+        </div>
+      </div>
+      <div class="more-grid">
+        <a class="more-card" href="../electricity-bill/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>가전 전기요금·누진세 계산기 (한전 주택용 저압)</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../heater-cost/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>겨울 난방기구 전기세 계산기 — 온풍기·전기히터·탄소매트</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../filter-cost/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>공기청정기 필터 교체·연간 유지비 계산기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../">
+          <span class="more-card__kicker">계산기 모음</span>
+          <strong>가전 유지비·전기요금 계산기 4종 한눈에 보기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <p class="site-footer__brand">결제 <em>전에</em></p>
+      <p class="site-footer__tag">사기 전에 꼭 확인해야 할 것만 정리합니다.</p>
+    </div>
+    <p class="site-footer__disc">이 페이지는 무료 정보성 계산기예요. 쿠팡 파트너스 링크는 활동의 일환으로 일정액의 수수료를 제공받을 수 있으며, 가격은 실시간으로 바뀔 수 있습니다.</p>
+    <p class="site-footer__copy">© 2026 결제 전에 · 계산 결과는 한국전력 주택용 저압 요금표(부가세·전력기금 제외) 기준 참고용이며 실제 청구액은 다를 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

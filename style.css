@@ -1123,3 +1123,135 @@ body.is-sheet-open { overflow: hidden; }
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Free calculators (tools) ---------- */
+body.tools-page { padding-bottom: 0; }
+body.tools-page .toc-chips { display: flex; }
+.tools-page [hidden] { display: none !important; }
+.tools-page .hero { padding-top: 28px; }
+.tools-page .section { margin-top: 40px; }
+.tools-page .presets { margin: 8px 0 4px; }
+.nav-hub--ghost { background: var(--surface); border-color: var(--line); color: var(--ink-2); }
+.nav-hub--ghost:hover { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+
+.num-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.num-field { display: grid; gap: 6px; min-width: 0; }
+.num-field > label { font-size: 13.5px; font-weight: 700; color: var(--ink-2); }
+.num-wrap { position: relative; display: flex; align-items: center; }
+.num-wrap input {
+  width: 100%; min-height: 48px; padding: 0 48px 0 13px;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 17px; font-weight: 750; letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.num-wrap input:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; border-color: var(--brand); }
+.num-wrap .unit { position: absolute; right: 13px; font-size: 12.5px; font-weight: 650; color: var(--ink-3); pointer-events: none; }
+
+.compare-toggle {
+  display: inline-flex; align-items: center; gap: 9px; min-height: 44px;
+  margin: 10px 0 6px; padding: 0 15px; border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); font-size: 13.5px; font-weight: 700; color: var(--ink-2); cursor: pointer;
+}
+.compare-toggle input { width: 18px; height: 18px; margin: 0; accent-color: var(--brand); }
+.compare-toggle:has(input:checked) { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
+
+.result-table { margin-top: 12px; border-top: 1px solid var(--line); }
+.result-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  padding: 9px 0; border-bottom: 1px dashed var(--line);
+  font-size: 13.5px; color: var(--ink-2); line-height: 1.5;
+}
+.result-row small { display: block; font-size: 11.5px; font-weight: 500; color: var(--ink-3); }
+.result-row strong { color: var(--ink); font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.result-row--hl strong { color: var(--brand); }
+
+.sleep-badge {
+  margin-top: 10px; padding: 11px 14px; border-radius: 12px;
+  border: 1px solid var(--a-line); background: var(--a-soft); color: var(--a-ink);
+  font-size: 13.5px; font-weight: 700; line-height: 1.55;
+}
+.sleep-badge.is-warn { border-color: var(--warn-line); background: var(--warn-soft); color: var(--warn-ink); }
+
+.guide-link { margin-top: 12px; font-size: 14px; font-weight: 700; }
+
+.link-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.link-card {
+  display: flex; flex-direction: column; gap: 6px; padding: 17px 18px;
+  border-radius: 16px; background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm); text-decoration: none;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.link-card:hover { transform: translateY(-2px); border-color: var(--brand); box-shadow: var(--shadow); }
+.link-card__tag { align-self: flex-start; padding: 3px 9px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); font-size: 11.5px; font-weight: 800; }
+.link-card strong { font-size: 15px; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); }
+.link-card .link-card__desc { font-size: 13px; color: var(--ink-3); line-height: 1.6; }
+.link-card__more { margin-top: auto; padding-top: 6px; font-size: 12.5px; font-weight: 750; color: var(--brand); }
+
+/* Tools hub */
+.tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.tool-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 20px;
+  border-radius: 18px; background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm); text-decoration: none; color: inherit;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.tool-card:hover { transform: translateY(-2px); border-color: var(--brand); box-shadow: var(--shadow); }
+.tool-card__tag { align-self: flex-start; padding: 3px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand); font-size: 11.5px; font-weight: 800; }
+.tool-card h2, .tool-card h3 { font-size: 19px; font-weight: 800; line-height: 1.35; letter-spacing: -0.025em; }
+.tool-card p { font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
+.tool-card__list { display: grid; gap: 5px; margin-top: 2px; }
+.tool-card__list li { position: relative; padding-left: 15px; font-size: 12.5px; color: var(--ink-3); line-height: 1.5; }
+.tool-card__list li::before { content: ""; position: absolute; left: 3px; top: 7px; width: 5px; height: 5px; border-radius: 50%; background: var(--brand); }
+.tool-card__more { margin-top: auto; padding-top: 8px; font-size: 13.5px; font-weight: 750; color: var(--brand); }
+
+/* Related guide + Coupang CTA */
+.related-list { display: grid; gap: 12px; margin-top: 16px; }
+.related-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 260px); gap: 16px;
+  padding: 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+.related-card__head { min-width: 0; }
+.related-card .link-card__tag { display: inline-flex; }
+.related-card h3 { margin-top: 8px; font-size: 17px; font-weight: 800; line-height: 1.4; letter-spacing: -0.02em; }
+.related-card h3 a { text-decoration: none; }
+.related-card h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.related-card p { margin-top: 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
+.related-card__more { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 750; }
+.related-card__ctas { display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.related-card__ctas .btn { justify-content: space-between; padding: 0 14px; font-size: 13.5px; }
+.related-card .slot-note { margin-top: 0; justify-content: center; font-size: 11.5px; line-height: 1.45; color: var(--ink-3); }
+
+/* Progressive rate table */
+.table-scroll { margin-top: 12px; overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.rate-table { width: 100%; border-collapse: collapse; min-width: 520px; font-size: 13.5px; }
+.rate-table th, .rate-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.rate-table thead th { background: var(--surface-2); font-size: 12.5px; font-weight: 750; color: var(--ink-2); }
+.rate-table tbody th { font-weight: 750; color: var(--ink); white-space: nowrap; }
+.rate-table tbody tr:last-child th, .rate-table tbody tr:last-child td { border-bottom: 0; }
+.rate-table td strong { color: var(--ink); font-weight: 750; font-variant-numeric: tabular-nums; }
+
+.preset-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 8px; }
+.preset-row__label { min-width: 76px; font-size: 12px; font-weight: 750; color: var(--ink-3); }
+.preset-row .presets { margin: 0; }
+
+.calc-tips { margin-top: 14px; padding: 16px 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.calc-tips h3 { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+.calc-tips .tick-list li { font-size: 13.5px; }
+
+@media (max-width: 760px) {
+  .link-cards { grid-template-columns: 1fr; }
+  .tool-grid { grid-template-columns: 1fr; }
+  .related-card { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .tools-page .site-nav { display: none; }
+}
+@media (max-width: 520px) {
+  .num-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 380px) {
+  .tools-page .site-header__inner { gap: 6px; }
+  .tools-page .nav-hub { padding: 0 8px; font-size: 12px; letter-spacing: -0.02em; }
+}
