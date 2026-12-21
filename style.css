@@ -250,6 +250,20 @@ s { color: var(--ink-3); }
 }
 .site-nav a:hover { background: var(--surface-2); color: var(--ink); }
 
+/* 메인 허브(전체 목록)로 돌아가는 링크 */
+.nav-hub {
+  flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 40px; padding: 0 12px;
+  border: 1px solid color-mix(in srgb, var(--brand) 26%, var(--line));
+  border-radius: 999px;
+  background: var(--brand-soft); color: var(--brand);
+  text-decoration: none; white-space: nowrap;
+  font-size: 13px; font-weight: 750; letter-spacing: -0.01em;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.nav-hub:hover { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+
 .progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; pointer-events: none; }
 .progress__bar { display: block; height: 100%; width: 0; background: var(--brand); border-radius: 0 3px 3px 0; }
 
@@ -992,6 +1006,7 @@ body.is-sheet-open { overflow: hidden; }
 }
 @media (max-width: 420px) {
   .site-nav a:nth-child(4) { display: none; }
+  .nav-hub { min-height: 38px; padding: 0 9px; font-size: 12.5px; }
 }
 @media (max-width: 380px) {
   .site-nav a { padding: 0 7px; font-size: 12.5px; }
@@ -1002,7 +1017,7 @@ body.is-sheet-open { overflow: hidden; }
 /* ---------- Print ---------- */
 @media print {
   body { padding-bottom: 0; background: #FFFFFF; }
-  .proto-bar, .site-header .site-nav, .progress, .toc-chips, .aside, .sticky-bar, .sheet,
+  .proto-bar, .site-header .site-nav, .nav-hub, .progress, .toc-chips, .aside, .sticky-bar, .sheet,
   .site-nav, .pick__actions, .product > .btn, .product > .slot-note { display: none !important; }
   .site-header { position: static; background: #FFFFFF; }
   .verdict { box-shadow: none; color: #000; background: #FFFFFF; border: 1px solid #999; }
