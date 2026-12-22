@@ -35,4 +35,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://beforeian.github.io/Before_buy/sitemap.xml
+Sitemap: https://gyeoljejeon.com/sitemap.xml
