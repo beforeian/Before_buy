@@ -1257,3 +1257,37 @@ body.tools-page .toc-chips { display: flex; }
   .tools-page .site-header__inner { gap: 6px; }
   .tools-page .nav-hub { padding: 0 8px; font-size: 12px; letter-spacing: -0.02em; }
 }
+
+/* ---------- Footer links & static doc pages (about / privacy / contact) ---------- */
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; }
+.site-footer__links a { color: var(--ink-2); font-weight: 650; text-decoration: none; }
+.site-footer__links a:hover { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+.site-footer__links a[aria-current="page"] { color: var(--brand); }
+
+.doc { padding-top: 22px; }
+.doc__body { margin-top: 18px; max-width: 760px; }
+.doc h2 { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); font-size: clamp(20px, 2.6vw, 24px); font-weight: 800; line-height: 1.35; letter-spacing: -0.03em; scroll-margin-top: 84px; }
+.doc__body > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.doc h3 { margin-top: 22px; font-size: 16.5px; font-weight: 750; line-height: 1.45; letter-spacing: -0.02em; }
+.doc p { margin-top: 10px; font-size: 15.5px; color: var(--ink-2); line-height: 1.8; }
+.doc ul, .doc ol { margin-top: 10px; padding-left: 20px; display: grid; gap: 6px; }
+.doc ul { list-style: disc; }
+.doc ol { list-style: decimal; }
+.doc li { font-size: 15px; color: var(--ink-2); line-height: 1.75; }
+.doc li::marker { color: var(--ink-3); }
+.doc a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.doc strong { color: var(--ink); font-weight: 750; }
+.doc .callout { margin-top: 14px; }
+.doc__mail { display: inline-block; padding: 2px 7px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .93em; color: var(--ink); word-break: break-all; }
+.doc dl { margin-top: 12px; display: grid; gap: 10px; }
+.doc dl > div { padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); }
+.doc dt { font-size: 13px; font-weight: 750; color: var(--ink-3); }
+.doc dd { margin-top: 4px; font-size: 14.5px; color: var(--ink-2); line-height: 1.7; }
+.doc__links { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 8px; }
+.doc__links a { display: inline-flex; align-items: center; gap: 4px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 13.5px; font-weight: 700; color: var(--ink-2); text-decoration: none; }
+.doc__links a:hover { border-color: var(--brand); color: var(--brand); }
+@media (max-width: 640px) {
+  .doc p { font-size: 15px; }
+  .doc li { font-size: 14.5px; }
+}
+.doc code { padding: 1px 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface-2); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92em; color: var(--ink); }
