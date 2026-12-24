@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="ESsbl0OMPM0ucMj01Uzg4GHp5vgPAs1sWut1u8MKWFg" />
+<meta name="naver-site-verification" content="cb19039d5043e343bb5720a546cba7be336f91a4" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에</title>
+<meta name="description" content="방·거실 면적과 천장 높이, 햇빛·결로 조건을 넣으면 공기청정기 적정 CADR, 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 바로 계산합니다. 5~40평 무료 계산기.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B2E4F'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="결제 전에">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에">
+<meta property="og:description" content="방 면적과 천장 높이, 햇빛·결로 조건만 넣으면 공기청정기 적정 CADR, 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 계산합니다.">
+<meta property="og:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
+<meta property="og:url" content="https://gyeoljejeon.com/tools/room-sizing/">
+<link rel="canonical" href="https://gyeoljejeon.com/tools/room-sizing/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에">
+<meta name="twitter:description" content="방 면적·천장 높이·햇빛/결로 조건으로 공기청정기 CADR, 제습기 L/일, 에어컨 kW·BTU·평형을 바로 계산합니다.">
+<meta name="twitter:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://gyeoljejeon.com/#website",
+      "name": "결제 전에",
+      "url": "https://gyeoljejeon.com/",
+      "inLanguage": "ko-KR"
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://gyeoljejeon.com/tools/room-sizing/#app",
+      "name": "우리 집 평수별 가전 용량 판정기",
+      "url": "https://gyeoljejeon.com/tools/room-sizing/",
+      "description": "방·거실 면적(5~40평), 천장 높이, 햇빛·결로 조건, 주 용도를 넣으면 공기청정기 적정 CADR(㎥/h), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 계산하는 무료 계산기.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "모든 최신 웹브라우저",
+      "browserRequirements": "JavaScript 필요",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko-KR",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "featureList": [
+        "평·㎡ 입력과 슬라이더로 방 면적 선택",
+        "천장 높이·햇빛·결로·층수·빨래 건조 보정",
+        "공기청정기 적정 CADR·표준사용면적 계산",
+        "제습기 적정 일일 제습량(L) 계산",
+        "에어컨 적정 냉방능력(kW·BTU·평형) 계산"
+      ],
+      "isPartOf": {"@id": "https://gyeoljejeon.com/#website"},
+      "publisher": {"@type": "Organization", "name": "결제 전에", "url": "https://gyeoljejeon.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "결제 전에", "item": "https://gyeoljejeon.com/"},
+        {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://gyeoljejeon.com/"},
+        {"@type": "ListItem", "position": 3, "name": "계산기 모음", "item": "https://gyeoljejeon.com/tools/"},
+        {"@type": "ListItem", "position": 4, "name": "우리 집 평수별 가전 용량 판정기", "item": "https://gyeoljejeon.com/tools/room-sizing/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gyeoljejeon.com/tools/room-sizing/#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "평수별 공기청정기 적정 CADR은 어떻게 계산하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "표준사용면적(㎡) = 청정화능력(㎥/min) × 7.7(KS C 9314, 천장 2.4m·시간당 1회 환기 기준)을 뒤집어, 권장 CADR(㎥/h) = 방 면적(㎡) × (천장 높이 ÷ 2.4) × (60 ÷ 7.7) × 환경 보정 × 여유 배수로 계산해요. 여유 배수는 한국소비자원 권장 1.3배~공기청정기협회·업계 여유 1.5배를 씁니다. 예를 들어 10평(33.1㎡)·천장 2.4m·일반 조건이면 표준 CADR 258㎥/h, 권장 CADR 335~386㎥/h예요."}
+        },
+        {
+          "@type": "Question",
+          "name": "상품명의 표기 사용면적 48㎡와 실제 권장 면적은 왜 다른가요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "샤오미 4 컴팩트(AC-M18-SC)의 48㎡는 시간당 공기를 두 번 바꾸는 조건(2ACPH)의 최대치이고, 미세먼지 CADR 230㎥/h를 표준사용면적 식으로 바꾸면 약 29.5㎡(8.9평)예요. 여기에 1.3~1.5배 여유를 두면 실제 권장 면적은 약 19.7~22.7㎡(6.0~6.9평)예요. 삼성 블루스카이 3100(AP70F03102RTD)은 표기 33.1㎡, 노써치 권장 사용면적 22.1㎡(6.7평)예요. 둘 다 20평 이상 거실 메인기로는 부족해요."}
+        },
+        {
+          "@type": "Question",
+          "name": "제습기 용량은 평수로 어떻게 고르나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "한국공기청정협회 실내용 제습기 단체표준(서울 기준)의 단위면적당 제습량은 아파트 0.232L/㎡·일, 주택·빌라 0.309L/㎡·일이에요. 10평(33.1㎡) 아파트 일반 조건이면 약 7.7L/일, 결로가 많으면 1.3배(약 10.0L/일), 빨래 건조를 겸하면 1.25배(약 12.5L/일)로 잡아요. 천장이 2.4m보다 높으면 그 비율만큼 늘려요."}
+        },
+        {
+          "@type": "Question",
+          "name": "에어컨 평형과 kW·BTU는 어떻게 환산하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "국내 관행인 평당 400W(121W/㎡)를 기준으로 하고, 1kW는 약 3,412BTU/h예요. 예를 들어 10평·천장 2.4m·일반 조건·일반층이면 4.0kW(13,650BTU/h)로 10평형이에요. 햇빛이 강하면 1.15배, 최상층·옥탑이면 1.15배, 결로가 많으면 1.05배를 곱하고 천장이 2.4m보다 높으면 그 비율을 곱해요. 10평에서 햇빛이 강한 최상층이면 5.3kW(18,050BTU/h)로 14평형급이에요."}
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 면적과 조건은 서버로 보내지 않나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "아니요. 면적·천장 높이·환경 조건은 모두 내 브라우저 안에서만 계산하고 서버로 보내거나 저장하지 않아요. 페이지 방문 통계와 쿠팡 링크 클릭 수만 구글 애널리틱스로 집계합니다."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V40B3N7WMP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V40B3N7WMP');
+  // 쿠팡 파트너스 CTA 클릭 추적
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="link.coupang.com"]') : null;
+    if (!a) return;
+    gtag('event', 'coupang_click', {
+      link_url: a.href,
+      model: a.getAttribute('data-model') || a.getAttribute('data-slot') || '',
+      slot: a.getAttribute('data-slot') || '',
+      page_path: location.pathname
+    });
+  }, true);
+</script>
+</head>
+<body class="tools-page">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="https://gyeoljejeon.com/" aria-label="결제 전에 — 전체 목록으로">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="16" height="16"><path d="M4.5 10.5l3.6 3.6 7.4-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand__name">결제 <em>전에</em></span>
+    </a>
+    <a class="nav-hub" href="../" aria-label="계산기 모음으로 돌아가기">← 계산기 모음</a>
+    <a class="nav-hub nav-hub--ghost" href="https://gyeoljejeon.com/" aria-label="결제 전에 전체 목록으로">← 전체 목록</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="#calculator">평수별 용량 판정기</a>
+      <a href="#formula">계산 공식</a>
+      <a href="#guides">제품 비교</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout wrap" id="top">
+  <main id="main" class="article">
+
+    <header class="hero">
+      <p class="hero__eyebrow"><span>무료 계산기</span><span>평수별 가전 용량</span></p>
+      <h1>우리 집 평수별 가전 용량 판정기 <span class="h1-sub">공기청정기·제습기·에어컨 적정 스펙을 방 면적으로 계산</span></h1>
+      <p class="hero__lead">어떤 공기청정기·제습기·에어컨을 사야 할지 모르겠다면, 상품명의 면적 숫자보다 우리 집 방의 실제 면적부터 넣어 보세요. 방·거실 면적과 천장 높이, 햇빛·결로 조건, 주 용도만 고르면 공기청정기 적정 CADR(㎥/h), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 바로 계산해 드려요.</p>
+      <p class="hero__meta">
+        <span>2026년 12월 24일 기준</span>
+        <span>무료 · 회원가입 없음</span>
+        <span>입력값은 내 브라우저에서만 계산</span>
+      </p>
+    </header>
+
+    <nav class="toc-chips" aria-label="페이지 바로가기">
+      <a href="#calculator">1. 평수별 가전 용량 판정기</a>
+      <a href="#formula">2. 계산 공식과 기준</a>
+      <a href="#guides">3. 4탄 공기청정기 비교·쿠팡 최저가</a>
+      <a href="#faq">4. FAQ</a>
+    </nav>
+
+    <!-- ============ 01 평수별 가전 용량 판정기 ============ -->
+    <section id="calculator" class="section" aria-labelledby="h-calc">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">01</span>
+        <div>
+          <h2 id="h-calc">우리 집 평수별 가전 용량 판정기</h2>
+          <p class="sec-desc">방·거실 면적(5~40평)과 천장 높이, 환경 조건, 주 용도를 고르면 적정 용량을 실시간으로 계산해요. 공기청정기는 적정 CADR과 표준사용면적, 제습기는 일일 제습량(L), 에어컨은 냉방능력(kW·BTU·평형)으로 알려 드려요.</p>
+        </div>
+      </div>
+
+      <div class="calc">
+        <div class="calc__form">
+          <div class="num-grid">
+            <div class="num-field">
+              <label for="rs-area">방·거실 면적</label>
+              <div class="num-wrap"><input id="rs-area" type="number" inputmode="decimal" min="5" max="40" step="0.5" value="10"><span class="unit" id="rs-areaUnit">평</span></div>
+            </div>
+            <div class="num-field">
+              <label for="rs-ceil">천장 높이</label>
+              <div class="num-wrap"><input id="rs-ceil" type="number" inputmode="decimal" min="2" max="4" step="0.1" value="2.4"><span class="unit">m</span></div>
+            </div>
+          </div>
+
+          <div class="calc__field">
+            <div class="calc__label-row">
+              <p class="rs-label">면적 단위</p>
+            </div>
+            <div class="presets" role="group" aria-label="면적 단위">
+              <button type="button" class="preset" data-rs-unit="pyeong" aria-pressed="true">평으로 입력</button>
+              <button type="button" class="preset" data-rs-unit="sqm" aria-pressed="false">㎡로 입력</button>
+            </div>
+          </div>
+
+          <div class="calc__field">
+            <div class="calc__label-row">
+              <label for="rs-areaRange">면적 슬라이더</label>
+              <span class="calc__output calc__output--sm" id="rs-areaView">10평 · 33.1㎡</span>
+            </div>
+            <input id="rs-areaRange" class="range" type="range" min="5" max="40" step="0.5" value="10" aria-label="방 면적 슬라이더">
+            <div class="calc__scale"><span id="rs-scaleMin">5평 · 16.5㎡</span><span id="rs-scaleMax">40평 · 132.2㎡</span></div>
+          </div>
+
+          <div class="calc__field">
+            <div class="calc__label-row">
+              <p class="rs-label">천장 높이 빠른 선택</p>
+            </div>
+            <div class="presets" role="group" aria-label="천장 높이 빠른 선택">
+              <button type="button" class="preset" data-rs-ceil="2.4" aria-pressed="true">일반 아파트 2.4m</button>
+              <button type="button" class="preset" data-rs-ceil="2.8" aria-pressed="false">높은 천장 2.8m</button>
+            </div>
+          </div>
+
+          <div class="calc__field">
+            <div class="calc__label-row">
+              <p class="rs-label">환경 조건 <small>햇빛 · 결로</small></p>
+            </div>
+            <div class="presets" role="group" aria-label="환경 조건">
+              <button type="button" class="preset" data-rs-cond="normal" aria-pressed="true">일반</button>
+              <button type="button" class="preset" data-rs-cond="sun" aria-pressed="false">햇빛 강함</button>
+              <button type="button" class="preset" data-rs-cond="cond" aria-pressed="false">결로 많음</button>
+            </div>
+          </div>
+
+          <div class="calc__field">
+            <div class="calc__label-row">
+              <p class="rs-label">주 용도</p>
+            </div>
+            <div class="presets" role="group" aria-label="주 용도">
+              <button type="button" class="preset" data-rs-purpose="air" aria-pressed="true">공기청정기</button>
+              <button type="button" class="preset" data-rs-purpose="dehum" aria-pressed="false">제습기</button>
+              <button type="button" class="preset" data-rs-purpose="ac" aria-pressed="false">에어컨</button>
+            </div>
+          </div>
+
+          <details class="calc__advanced" id="rs-extra">
+            <summary>추가 조건 <span class="calc__adv-val" id="rs-extraVal">아파트 · 일반층 · 빨래 건조 안 함</span></summary>
+            <div class="calc__field calc__field--sub">
+              <div class="calc__label-row">
+                <p class="rs-label">주거 형태 <small>제습기 보정</small></p>
+              </div>
+              <div class="presets" role="group" aria-label="주거 형태">
+                <button type="button" class="preset" data-rs-home="apt" aria-pressed="true">아파트</button>
+                <button type="button" class="preset" data-rs-home="house" aria-pressed="false">주택·빌라</button>
+              </div>
+            </div>
+            <div class="calc__field calc__field--sub">
+              <div class="calc__label-row">
+                <p class="rs-label">층수 <small>에어컨 보정</small></p>
+              </div>
+              <div class="presets" role="group" aria-label="층수">
+                <button type="button" class="preset" data-rs-floor="normal" aria-pressed="true">일반층</button>
+                <button type="button" class="preset" data-rs-floor="top" aria-pressed="false">최상층·옥탑</button>
+              </div>
+            </div>
+            <div class="calc__field calc__field--sub">
+              <label class="compare-toggle" for="rs-laundry">
+                <input type="checkbox" id="rs-laundry">
+                <span>빨래 건조 겸용 <small>제습기 보정 ×1.25</small></span>
+              </label>
+            </div>
+          </details>
+
+          <p class="hint">면적은 집 전체 평수가 아니라 가전을 둘 방·거실의 실제 바닥 면적을 넣으세요. 거실과 주방이 막힘 없이 이어져 있으면 합쳐서 넣어요.</p>
+          <p class="hint">천장 높이는 2.4m를 기준으로 보정해요. 공기청정기·제습기는 천장이 높을수록 공기 부피가 커서 용량이 늘고, 에어컨은 2.4m보다 낮아도 용량을 줄이지 않아요.</p>
+          <p class="hint">환경 조건은 공기청정기 결로 ×1.1, 제습기 결로 ×1.3, 에어컨 햇빛 ×1.15·결로 ×1.05를 적용해요. 자세한 계수는 <a class="inline-link" href="#formula">계산 공식</a>에서 확인하세요.</p>
+        </div>
+
+        <div class="calc__out">
+          <!-- 공기청정기 결과 -->
+          <div class="rs-panel" id="rs-panel-air">
+            <div class="calc__cards">
+              <div class="calc-res calc-res--a">
+                <p class="calc-res__model">공기청정기 <span id="rs-airHead">10평 · 33.1㎡ · 천장 2.4m</span></p>
+                <p class="calc-res__value"><strong id="rs-airCadr">361</strong><span class="calc-res__unit">㎥/h<small>권장 CADR</small></span></p>
+                <p class="calc-res__kwh">표준 <span id="rs-airBase">258</span>㎥/h × 여유 <span id="rs-airMargin">1.4</span>배</p>
+                <p class="calc-res__kwh">샤오미 4 컴팩트 230㎥/h = 권장의 <span id="rs-airCover">64</span>%</p>
+                <div class="meter" aria-hidden="true"><span class="meter__fill" id="rs-airBar" style="width:64%"></span></div>
+              </div>
+              <div class="calc-res calc-res--b">
+                <p class="calc-res__model">권장 표준사용면적 <span>7.7식 환산</span></p>
+                <p class="calc-res__value"><strong id="rs-airArea">46.3</strong><span class="calc-res__unit">㎡<small>1.4배 기준</small></span></p>
+                <p class="calc-res__kwh">1.3배 <span id="rs-airArea13">43.0</span>㎡ · 1.5배 <span id="rs-airArea15">49.6</span>㎡</p>
+              </div>
+            </div>
+
+            <div class="calc__diff">
+              <p class="calc__diff-label">권장 CADR 범위 (여유 1.3~1.5배)</p>
+              <p class="calc__diff-value"><strong id="rs-airRange">335~386</strong>㎥/h</p>
+              <p class="calc__diff-sub">1.3배(한국소비자원) <span id="rs-airLow">335</span>㎥/h · 1.5배(협회·여유) <span id="rs-airHigh">386</span>㎥/h · 대표 <span id="rs-airMid">361</span>㎥/h</p>
+            </div>
+
+            <div class="result-table" aria-label="공기청정기 적정 용량 상세">
+              <div class="result-row"><span>방 면적<small id="rs-airAreaNote">10평 · 33.1㎡</small></span><strong id="rs-airRowArea">33.1㎡</strong></div>
+              <div class="result-row"><span>천장 포함 부피<small id="rs-airVolNote">천장 2.4m 기준</small></span><strong id="rs-airVol">79.3㎥</strong></div>
+              <div class="result-row"><span>표준 CADR<small>면적 × 60 ÷ 7.7 · 천장 보정</small></span><strong id="rs-airRowBase">258㎥/h</strong></div>
+              <div class="result-row"><span>환경 보정<small id="rs-airCondNote">일반 ×1.00</small></span><strong id="rs-airRowCond">×1.00</strong></div>
+              <div class="result-row result-row--hl"><span>권장 CADR (1.4배)<small>1.3~1.5배 여유</small></span><strong id="rs-airRowRec">361㎥/h</strong></div>
+              <div class="result-row"><span>권장 표준사용면적<small id="rs-airStdNote">우리 집 면적의 1.3~1.5배 · 13.0~15.0평</small></span><strong id="rs-airRowStd">43.0~49.6㎡</strong></div>
+            </div>
+
+            <p class="calc__insight" id="rs-airInsight">10평 · 33.1㎡, 천장 2.4m 기준 표준 CADR은 258㎥/h예요. 한국소비자원 권장(1.3배)~협회 여유(1.5배)를 적용하면 권장 CADR 335~386㎥/h, 표준사용면적 43.0~49.6㎡(13.0~15.0평)예요. 판매 페이지 표기 면적의 절반~1/3을 실제 권장 면적으로 보고 고르세요.</p>
+            <p class="calc__note">표준사용면적 = 미세먼지 제거능력(㎥/min) × 7.7(KS C 9314:2019, 천장 2.4m·시간당 1회 환기 기준)을 천장 높이에 맞게 보정했어요. 여유 배수 1.3배는 한국소비자원 권장, 1.5배는 공기청정기협회·업계에서 쓰는 여유값이에요. 판매 페이지의 표기 면적(2ACPH 최대)과는 기준이 달라요.</p>
+            <noscript><p class="calc__note">이 계산기는 JavaScript가 필요해요. 기본값(10평·천장 2.4m·일반) 기준 권장 CADR은 335~386㎥/h, 권장 표준사용면적은 43.0~49.6㎡예요.</p></noscript>
+          </div>
+
+          <!-- 제습기 결과 -->
+          <div class="rs-panel" id="rs-panel-dehum" hidden>
+            <div class="calc__cards">
+              <div class="calc-res calc-res--a">
+                <p class="calc-res__model">제습기 <span id="rs-dehumHead">10평 · 33.1㎡ · 아파트</span></p>
+                <p class="calc-res__value"><strong id="rs-dehumL">7.7</strong><span class="calc-res__unit">L/일<small>적정 제습량</small></span></p>
+                <p class="calc-res__kwh">기본 <span id="rs-dehumBase">7.7</span>L/일 × 보정 <span id="rs-dehumFactor">1.00</span></p>
+              </div>
+              <div class="calc-res calc-res--b">
+                <p class="calc-res__model">권장 표기 용량 <span>제품 라벨 기준</span></p>
+                <p class="calc-res__value"><strong id="rs-dehumSize">8</strong><span class="calc-res__unit">L/일<small>이상</small></span></p>
+                <p class="calc-res__kwh">시중 10·12·16·20L급 제품과 비교</p>
+              </div>
+            </div>
+
+            <div class="calc__diff">
+              <p class="calc__diff-label">우리 집에 맞는 일일 제습량</p>
+              <p class="calc__diff-value">약 <strong id="rs-dehumMain">7.7</strong>L/일</p>
+              <p class="calc__diff-sub" id="rs-dehumDiffSub">33.1㎡ × 0.232 × 천장 ×1.00 × 결로 ×1.00 × 빨래 ×1.00 = 7.7L/일</p>
+            </div>
+
+            <div class="result-table" aria-label="제습기 적정 용량 상세">
+              <div class="result-row"><span>방 면적<small id="rs-dehumAreaNote">10평 · 33.1㎡ · 아파트</small></span><strong id="rs-dehumRowArea">33.1㎡</strong></div>
+              <div class="result-row"><span>기본 제습량<small id="rs-dehumBaseNote">면적 × 0.232(아파트) × 천장 ×1.00</small></span><strong id="rs-dehumRowBase">7.7L/일</strong></div>
+              <div class="result-row"><span>결로 보정<small id="rs-dehumCondNote">일반 ×1.00</small></span><strong id="rs-dehumRowCond">×1.00</strong></div>
+              <div class="result-row"><span>빨래 건조 겸용<small id="rs-dehumLaundryNote">빨래 건조 안 함</small></span><strong id="rs-dehumRowLaundry">×1.00</strong></div>
+              <div class="result-row result-row--hl"><span>적정 일일 제습량<small>기본 × 결로 × 빨래</small></span><strong id="rs-dehumRowFinal">7.7L/일</strong></div>
+              <div class="result-row"><span>권장 표기 용량<small>제품 라벨의 1일 제습량</small></span><strong id="rs-dehumRowSize">8L/일 이상</strong></div>
+            </div>
+
+            <p class="calc__insight" id="rs-dehumInsight">10평 · 33.1㎡ 아파트, 천장 2.4m 기준 적정 일일 제습량은 약 7.7L/일이에요. 표기 용량 8L/일급 이상 제품을 고르면 돼요.</p>
+            <p class="calc__note">한국공기청정협회 실내용 제습기 단체표준(서울 기준)의 단위면적당 필요 제습량 아파트 0.232L/㎡·일·주택 0.309L/㎡·일을 썼어요. 제품 표기 제습량은 27℃·상대습도 60% 시험 조건 기준이라 실제 실내에서는 더 적게 나올 수 있어요. 빨래 건조는 ×1.25, 결로 많음은 ×1.3으로 보정했어요.</p>
+            <noscript><p class="calc__note">이 계산기는 JavaScript가 필요해요. 기본값(10평·아파트·천장 2.4m·일반) 기준 적정 일일 제습량은 약 7.7L/일이에요.</p></noscript>
+          </div>
+
+          <!-- 에어컨 결과 -->
+          <div class="rs-panel" id="rs-panel-ac" hidden>
+            <div class="calc__cards">
+              <div class="calc-res calc-res--a">
+                <p class="calc-res__model">에어컨 <span id="rs-acHead">10평 · 33.1㎡ · 일반층</span></p>
+                <p class="calc-res__value"><strong id="rs-acKw">4.0</strong><span class="calc-res__unit">kW<small>적정 냉방능력</small></span></p>
+                <p class="calc-res__kwh"><span id="rs-acBtu">13,650</span>BTU/h · 약 <span id="rs-acPyeong">10.0</span>평형</p>
+              </div>
+              <div class="calc-res calc-res--b">
+                <p class="calc-res__model">권장 제품 평형 <span>400W/평 환산</span></p>
+                <p class="calc-res__value"><strong id="rs-acClass">10</strong><span class="calc-res__unit">평형<small>이상</small></span></p>
+                <p class="calc-res__kwh">냉방능력 <span id="rs-acClassKw">4.0</span>kW 이상 제품</p>
+              </div>
+            </div>
+
+            <div class="calc__diff">
+              <p class="calc__diff-label">적정 냉방능력</p>
+              <p class="calc__diff-value"><strong id="rs-acMain">4.0</strong>kW</p>
+              <p class="calc__diff-sub" id="rs-acDiffSub">10평 × 400W × 천장 ×1.00 × 환경 ×1.00 × 층수 ×1.00 = 4.0kW (13,650BTU/h · 10.0평형)</p>
+            </div>
+
+            <div class="result-table" aria-label="에어컨 적정 용량 상세">
+              <div class="result-row"><span>방 면적<small id="rs-acAreaNote">10평 · 33.1㎡ · 일반층</small></span><strong id="rs-acRowArea">33.1㎡</strong></div>
+              <div class="result-row"><span>표준 냉방부하<small id="rs-acBaseNote">10평 × 400W · 13,650BTU/h</small></span><strong id="rs-acRowBase">4.0kW</strong></div>
+              <div class="result-row"><span>천장 높이 보정<small id="rs-acCeilNote">천장 2.4m 기준</small></span><strong id="rs-acRowCeil">×1.00</strong></div>
+              <div class="result-row"><span>환경 보정<small id="rs-acCondNote">일반 ×1.00</small></span><strong id="rs-acRowCond">×1.00</strong></div>
+              <div class="result-row"><span>층수 보정<small id="rs-acFloorNote">일반층</small></span><strong id="rs-acRowFloor">×1.00</strong></div>
+              <div class="result-row result-row--hl"><span>적정 냉방능력<small>표준 × 천장 × 환경 × 층수</small></span><strong id="rs-acRowFinal">4.0kW</strong></div>
+              <div class="result-row"><span>적정 평형<small id="rs-acClassNote">약 10.0평형 · 4.0kW</small></span><strong id="rs-acRowClass">10평형 이상</strong></div>
+            </div>
+
+            <p class="calc__insight" id="rs-acInsight">10평 · 33.1㎡ · 일반층 · 일반 조건이면 적정 냉방능력은 4.0kW(13,650BTU/h), 400W/평 기준 10.0평형이에요. 냉방능력 4.0kW 이상(10평형급) 제품을 고르면 돼요.</p>
+            <p class="calc__note">평당 400W(121W/㎡)는 국내에서 에어컨 평형을 환산할 때 널리 쓰는 관행값이에요. 천장이 2.4m보다 낮아도 용량을 줄이지 않고, 2.4m보다 높을 때만 그 비율을 곱해요. 제조사 표기 평형과 1~2평 차이가 날 수 있으니 결제 전 정격 냉방능력(kW)을 확인하세요.</p>
+            <noscript><p class="calc__note">이 계산기는 JavaScript가 필요해요. 기본값(10평·천장 2.4m·일반·일반층) 기준 적정 냉방능력은 4.0kW(13,650BTU/h), 10평형이에요.</p></noscript>
+          </div>
+        </div>
+      </div>
+
+      <!-- 결과 바로 아래 추천 카드 -->
+      <div class="rs-reco" id="rs-reco">
+        <p class="rs-reco__label" id="rs-recoLabel">방금 계산한 면적에 맞는 공기청정기 제품</p>
+
+        <div class="related-list" id="rs-recoAir">
+          <article class="related-card">
+            <div class="related-card__head">
+              <span class="link-card__tag">4탄 · 겨울 공기청정기</span>
+              <h3><a href="../../airpurifier/">겨울 공기청정기 비교 — 샤오미 4 컴팩트 vs 삼성 블루스카이 3100</a></h3>
+              <p id="rs-recoAirText">10평(33.1㎡)에는 삼성 블루스카이 3100(표기 33.1㎡·권장 22.1㎡)이 표기 면적 안에 들어요. 다만 1.3~1.5배 여유 기준에는 부족해요.</p>
+              <a class="inline-link related-card__more" href="../../airpurifier/">4탄 공기청정기 비교 가이드 보기 →</a>
+            </div>
+            <div class="related-card__ctas">
+              <a class="btn btn--brand btn--sm" href="../../airpurifier/">4탄 공기청정기 비교 보기 <span aria-hidden="true">→</span></a>
+              <a class="btn btn--a btn--sm" href="https://link.coupang.com/a/jDLGBqLnt6" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AC-M18-SC" data-slot="AC-M18-SC">AC-M18-SC 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+              <a class="btn btn--b btn--sm" href="https://link.coupang.com/a/jDLJg3dJxk" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AP70F03102RTD" data-slot="AP70F03102RTD">AP70F03102RTD 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+              <p class="slot-note">쿠팡 최저가 · 가격은 실시간으로 바뀔 수 있어요</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="related-list" id="rs-recoDehum" hidden>
+          <article class="related-card">
+            <div class="related-card__head">
+              <span class="link-card__tag">제습기 · 비교 가이드 준비 중</span>
+              <h3>제습기 비교 가이드 — 준비 중(곧 발행)</h3>
+              <p id="rs-recoDehumText">10평 · 33.1㎡ 아파트 기준 적정 일일 제습량은 약 7.7L/일이에요. 표기 제습량 8L/일급 이상 제품이 맞아요. 제품별 1일 제습량·소비전력·소음을 비교한 가이드는 준비 중(곧 발행)이에요.</p>
+              <a class="inline-link related-card__more" href="../electricity-bill/">제습기 한 달 전기요금 계산하기 →</a>
+            </div>
+            <div class="related-card__ctas">
+              <a class="btn btn--ghost btn--sm" href="../electricity-bill/">전기요금 계산기 <span aria-hidden="true">→</span></a>
+              <a class="btn btn--ghost btn--sm" href="../">계산기 모음 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="related-list" id="rs-recoAc" hidden>
+          <article class="related-card">
+            <div class="related-card__head">
+              <span class="link-card__tag">에어컨 · 비교 가이드 준비 중</span>
+              <h3>에어컨 비교 가이드 — 준비 중(곧 발행)</h3>
+              <p id="rs-recoAcText">10평 · 33.1㎡ 기준 적정 냉방능력은 4.0kW(13,650BTU/h), 400W/평 환산으로 10평형급 이상이에요. 제품별 냉방능력·소비전력·소음을 비교한 가이드는 준비 중(곧 발행)이에요.</p>
+              <a class="inline-link related-card__more" href="../electricity-bill/">에어컨 한 달 전기요금 계산하기 →</a>
+            </div>
+            <div class="related-card__ctas">
+              <a class="btn btn--ghost btn--sm" href="../electricity-bill/">전기요금 계산기 <span aria-hidden="true">→</span></a>
+              <a class="btn btn--ghost btn--sm" href="../">계산기 모음 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 계산 공식과 기준 ============ -->
+    <section id="formula" class="section" aria-labelledby="h-formula">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="h-formula">계산 공식과 기준</h2>
+          <p class="sec-desc">계산기에 쓰는 공식과 보정 계수를 그대로 공개해요. 모든 값은 천장 2.4m·일반 조건을 기본으로 하고, 천장 높이와 환경 조건에 따라 보정합니다.</p>
+        </div>
+      </div>
+
+      <div class="calc-tips">
+        <h3>1) 공기청정기 — 적정 CADR과 표준사용면적</h3>
+        <ul class="tick-list">
+          <li><strong>표준사용면적(㎡) = 청정화능력(㎥/min) × 7.7</strong> · KS C 9314:2019 기준으로, 천장 2.4m·시간당 1회 환기 조건이에요. CADR(㎥/h)을 60으로 나누면 분당 청정화능력이 돼요.</li>
+          <li><strong>표준 CADR(㎥/h) = 방 면적(㎡) × (천장 높이 ÷ 2.4) × (60 ÷ 7.7) × 환경 보정</strong> · 10평(33.1㎡)·천장 2.4m·일반 조건이면 258㎥/h예요.</li>
+          <li><strong>권장 CADR = 표준 CADR × 1.3~1.5배</strong> · 1.3배는 한국소비자원 권장(사용 공간의 130%), 1.5배는 공기청정기협회·업계에서 쓰는 여유값이에요. 계산기 대표값은 1.4배예요.</li>
+          <li><strong>권장 표준사용면적 = 우리 집 면적 × 1.3~1.5배</strong> · 10평이면 43.0~49.6㎡예요. 판매 페이지의 표기 면적(2ACPH 최대)은 기준이 달라서 그대로 믿지 말고 표준사용면적·CADR을 확인하세요.</li>
+          <li>환경 보정: 일반 ×1.00 · 햇빛 강함 ×1.00 · 결로 많음 ×1.10(습한 공기·곰팡이 포자 부하).</li>
+        </ul>
+      </div>
+
+      <div class="calc-tips">
+        <h3>2) 제습기 — 적정 일일 제습량(L)</h3>
+        <ul class="tick-list">
+          <li><strong>기본 제습량(L/일) = 방 면적(㎡) × (천장 높이 ÷ 2.4) × 단위면적당 제습량</strong> · 한국공기청정협회 실내용 제습기 단체표준(서울 기준) 아파트 0.232L/㎡·일, 주택·빌라 0.309L/㎡·일을 써요.</li>
+          <li><strong>적정 일일 제습량 = 기본 제습량 × 결로 보정 × 빨래 건조 보정</strong> · 결로 많음(지하·저층·습기 유입) ×1.3, 빨래 건조 겸용 ×1.25예요.</li>
+          <li>10평(33.1㎡) 아파트 일반 조건이면 약 7.7L/일, 결로가 많으면 약 10.0L/일, 결로와 빨래 건조가 겹치면 약 12.5L/일이에요.</li>
+          <li>제품 라벨의 1일 제습량은 27℃·상대습도 60% 시험 조건 기준이에요. 실제 실내에서는 더 적게 나올 수 있어 계산값보다 한 단계 여유 있는 용량을 권장해요.</li>
+        </ul>
+      </div>
+
+      <div class="calc-tips">
+        <h3>3) 에어컨 — 적정 냉방능력(kW·BTU·평형)</h3>
+        <ul class="tick-list">
+          <li><strong>표준 냉방부하(W) = 평수 × 400W</strong> · 국내 평형 환산 관행(121W/㎡)이에요. 4,000W를 10평형이라고 불러요.</li>
+          <li><strong>적정 냉방능력(W) = 평수 × 400W × 천장 계수 × 환경 계수 × 층수 계수</strong> · 천장 계수는 2.4m보다 높을 때만 (천장 높이 ÷ 2.4)를 곱하고, 낮아도 줄이지 않아요.</li>
+          <li>환경 계수: 일반 ×1.00 · 햇빛 강함 ×1.15 · 결로 많음 ×1.05(습도에 따른 잠열 부하). 층수 계수: 일반층 ×1.00 · 최상층·옥탑 ×1.15(지붕 복사열).</li>
+          <li><strong>단위 환산</strong> · 1kW = 약 3,412BTU/h, 평형 = 냉방능력(W) ÷ 400. 10평에서 햇빛이 강한 최상층이면 5.3kW(18,050BTU/h)로 14평형급이에요.</li>
+        </ul>
+      </div>
+
+      <h3 class="rs-subhead">환경 조건별 보정 계수 한눈에 보기</h3>
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption class="sr-only">공기청정기·제습기·에어컨의 환경 조건별 보정 계수</caption>
+          <thead>
+            <tr>
+              <th scope="col">조건</th>
+              <th scope="col">공기청정기</th>
+              <th scope="col">제습기</th>
+              <th scope="col">에어컨</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">일반</th><td>×1.00</td><td>×1.00</td><td>×1.00</td></tr>
+            <tr><th scope="row">햇빛 강함</th><td>×1.00</td><td>×1.00</td><td><strong>×1.15</strong></td></tr>
+            <tr><th scope="row">결로 많음</th><td><strong>×1.10</strong></td><td><strong>×1.30</strong></td><td><strong>×1.05</strong></td></tr>
+            <tr><th scope="row">추가 조건</th><td>—</td><td>빨래 건조 겸용 ×1.25 · 주택·빌라 0.309L/㎡·일</td><td>최상층·옥탑 ×1.15</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="rs-subhead">평수별 한눈에 보기 (천장 2.4m · 일반 조건 기준)</h3>
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption class="sr-only">5~40평의 공기청정기 권장 CADR, 제습기 적정 제습량, 에어컨 적정 냉방능력 요약 (천장 2.4m·일반 조건·아파트·일반층 기준)</caption>
+          <thead>
+            <tr>
+              <th scope="col">평수 (면적)</th>
+              <th scope="col">공기청정기 권장 CADR (1.3~1.5배)</th>
+              <th scope="col">제습기 적정 제습량 (아파트)</th>
+              <th scope="col">에어컨 적정 냉방능력</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">5평 <small>16.5㎡</small></th><td><strong>167~193㎥/h</strong></td><td>3.8L/일</td><td>2.0kW · 6,820BTU/h · 5평형</td></tr>
+            <tr><th scope="row">10평 <small>33.1㎡</small></th><td><strong>335~386㎥/h</strong></td><td>7.7L/일</td><td>4.0kW · 13,650BTU/h · 10평형</td></tr>
+            <tr><th scope="row">15평 <small>49.6㎡</small></th><td><strong>502~580㎥/h</strong></td><td>11.5L/일</td><td>6.0kW · 20,470BTU/h · 15평형</td></tr>
+            <tr><th scope="row">20평 <small>66.1㎡</small></th><td><strong>670~773㎥/h</strong></td><td>15.3L/일</td><td>8.0kW · 27,300BTU/h · 20평형</td></tr>
+            <tr><th scope="row">30평 <small>99.2㎡</small></th><td><strong>1,005~1,159㎥/h</strong></td><td>23.0L/일</td><td>12.0kW · 40,950BTU/h · 30평형</td></tr>
+            <tr><th scope="row">40평 <small>132.2㎡</small></th><td><strong>1,340~1,546㎥/h</strong></td><td>30.7L/일</td><td>16.0kW · 54,590BTU/h · 40평형</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="calc__note">위 표는 천장 2.4m·일반 조건·아파트·일반층·빨래 건조 안 함 기준이에요. 천장이 높거나 햇빛·결로·층수 조건이 다르면 위 계산기에서 보정된 값을 확인하세요.</p>
+    </section>
+
+    <!-- ============ 03 관련 비교 가이드 ============ -->
+    <section id="guides" class="section" aria-labelledby="h-guides">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">03</span>
+        <div>
+          <h2 id="h-guides">4탄 공기청정기 비교 가이드 · 함께 보면 좋은 글</h2>
+          <p class="sec-desc">계산 결과를 실제 제품으로 옮길 때 참고할 발행 가이드예요. 제습기·에어컨 비교 가이드는 준비 중(곧 발행)이에요.</p>
+        </div>
+      </div>
+
+      <div class="related-list">
+        <article class="related-card">
+          <div class="related-card__head">
+            <span class="link-card__tag">4탄 · 겨울 공기청정기</span>
+            <h3><a href="../../airpurifier/">겨울 공기청정기 비교 — 샤오미 4 컴팩트 vs 삼성 블루스카이 3100</a></h3>
+            <p>샤오미 스마트 공기청정기4 컴팩트 AC-M18-SC(117,800원·CADR 230㎥/h·표기 48㎡·적정 청정 16~27㎡)와 삼성 블루스카이 3100 AP70F03102RTD(199,000원·표기 33.1㎡·권장 22.1㎡). 표기 면적의 기준이 달라 실제 방 크기와 3년 총비용은 4탄 비교 가이드에서 확인하세요.</p>
+            <a class="inline-link related-card__more" href="../../airpurifier/">4탄 비교 가이드 보기 →</a>
+          </div>
+          <div class="related-card__ctas">
+            <a class="btn btn--a btn--sm" href="https://link.coupang.com/a/jDLGBqLnt6" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AC-M18-SC" data-slot="AC-M18-SC">AC-M18-SC 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+            <a class="btn btn--b btn--sm" href="https://link.coupang.com/a/jDLJg3dJxk" target="_blank" rel="sponsored nofollow noopener noreferrer" data-model="AP70F03102RTD" data-slot="AP70F03102RTD">AP70F03102RTD 쿠팡 최저가 확인 <span aria-hidden="true">→</span></a>
+            <p class="slot-note">쿠팡 최저가 · 가격은 실시간으로 바뀔 수 있어요</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-grid">
+        <a class="more-card" href="../filter-cost/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>공기청정기 필터 교체·연간 유지비 계산기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../../humidifier/">
+          <span class="more-card__kicker">2탄 · 가습기</span>
+          <strong>가습기 비교 — 홈플래닛 RD210 vs 듀플렉스 DP-XB40SH</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../../heater/">
+          <span class="more-card__kicker">3탄 · 보조난방 히터</span>
+          <strong>보조난방 히터 비교 — 홈플래닛 DQ2133R vs NDFKB2401</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../">
+          <span class="more-card__kicker">계산기 모음</span>
+          <strong>가전 용량·유지비·전기요금 계산기 5종 한눈에 보기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <p class="disclosure" role="note">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9v4.5M10 6.2v.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>이 페이지의 쿠팡 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> <span class="disclosure__note">가격은 결제 직전 판매 페이지에서 다시 확인하세요.</span></span>
+      </p>
+    </section>
+
+    <!-- ============ 04 FAQ ============ -->
+    <section id="faq" class="section" aria-labelledby="h-faq">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">04</span>
+        <div>
+          <h2 id="h-faq">평수별 가전 용량 자주 묻는 것</h2>
+          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 다섯 가지예요.</p>
+        </div>
+      </div>
+
+      <div class="faq">
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>평수별 공기청정기 적정 CADR은 어떻게 계산하나요?</summary>
+          <div class="qa__body"><p>표준사용면적(㎡) = 청정화능력(㎥/min) × 7.7(KS C 9314, 천장 2.4m·시간당 1회 환기 기준)을 뒤집어, 권장 CADR(㎥/h) = 방 면적(㎡) × (천장 높이 ÷ 2.4) × (60 ÷ 7.7) × 환경 보정 × 여유 배수로 계산해요. 여유 배수는 한국소비자원 권장 1.3배~공기청정기협회·업계 여유 1.5배를 씁니다. 예를 들어 10평(33.1㎡)·천장 2.4m·일반 조건이면 표준 CADR 258㎥/h, 권장 CADR 335~386㎥/h예요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>상품명의 표기 사용면적 48㎡와 실제 권장 면적은 왜 다른가요?</summary>
+          <div class="qa__body"><p>샤오미 4 컴팩트(AC-M18-SC)의 48㎡는 시간당 공기를 두 번 바꾸는 조건(2ACPH)의 최대치이고, 미세먼지 CADR 230㎥/h를 표준사용면적 식으로 바꾸면 약 29.5㎡(8.9평)예요. 여기에 1.3~1.5배 여유를 두면 실제 권장 면적은 약 19.7~22.7㎡(6.0~6.9평)예요. 삼성 블루스카이 3100(AP70F03102RTD)은 표기 33.1㎡, 노써치 권장 사용면적 22.1㎡(6.7평)예요. 둘 다 20평 이상 거실 메인기로는 부족해요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>제습기 용량은 평수로 어떻게 고르나요?</summary>
+          <div class="qa__body"><p>한국공기청정협회 실내용 제습기 단체표준(서울 기준)의 단위면적당 제습량은 아파트 0.232L/㎡·일, 주택·빌라 0.309L/㎡·일이에요. 10평(33.1㎡) 아파트 일반 조건이면 약 7.7L/일, 결로가 많으면 1.3배(약 10.0L/일), 빨래 건조를 겸하면 1.25배(약 12.5L/일)로 잡아요. 천장이 2.4m보다 높으면 그 비율만큼 늘려요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>에어컨 평형과 kW·BTU는 어떻게 환산하나요?</summary>
+          <div class="qa__body"><p>국내 관행인 평당 400W(121W/㎡)를 기준으로 하고, 1kW는 약 3,412BTU/h예요. 예를 들어 10평·천장 2.4m·일반 조건·일반층이면 4.0kW(13,650BTU/h)로 10평형이에요. 햇빛이 강하면 1.15배, 최상층·옥탑이면 1.15배, 결로가 많으면 1.05배를 곱하고 천장이 2.4m보다 높으면 그 비율을 곱해요. 10평에서 햇빛이 강한 최상층이면 5.3kW(18,050BTU/h)로 14평형급이에요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>입력한 면적과 조건은 서버로 보내지 않나요?</summary>
+          <div class="qa__body"><p>아니요. 면적·천장 높이·환경 조건은 모두 내 브라우저 안에서만 계산하고 서버로 보내거나 저장하지 않아요. 페이지 방문 통계와 쿠팡 링크 클릭 수만 구글 애널리틱스로 집계합니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ 05 다른 무료 계산기 ============ -->
+    <section id="more" class="section" aria-labelledby="h-more">
+      <div class="sec-head">
+        <div>
+          <h2 id="h-more">다른 무료 계산기</h2>
+        </div>
+      </div>
+      <div class="more-grid">
+        <a class="more-card" href="../electricity-bill/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>가전 전기요금·누진세 계산기 (한전 주택용 저압)</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../heater-cost/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>겨울 난방기구 전기세 계산기 — 온풍기·전기히터·탄소매트</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../humidifier-runtime/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>가습기 물탱크 가동시간·물보충 횟수 계산기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../filter-cost/">
+          <span class="more-card__kicker">무료 계산기</span>
+          <strong>공기청정기 필터 교체·연간 유지비 계산기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="more-card" href="../">
+          <span class="more-card__kicker">계산기 모음</span>
+          <strong>가전 용량·유지비·전기요금 계산기 5종 한눈에 보기</strong>
+          <span class="more-card__arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <p class="site-footer__brand"><a href="https://gyeoljejeon.com/">결제 <em>전에</em></a></p>
+      <p class="site-footer__tag">사기 전에 꼭 확인해야 할 것만 정리합니다.</p>
+    </div>
+    <nav class="site-footer__links" aria-label="사이트 안내">
+      <a href="../../about/">소개</a>
+      <a href="../../privacy/">개인정보처리방침</a>
+      <a href="../../contact/">문의</a>
+    </nav>
+    <p class="site-footer__disc">이 페이지는 무료 정보성 계산기예요. 쿠팡 파트너스 링크는 활동의 일환으로 일정액의 수수료를 제공받을 수 있으며, 가격은 실시간으로 바뀔 수 있습니다.</p>
+    <p class="site-footer__copy">© 2026 결제 전에 · 용량 계산 결과는 공개 기준(KS C 9314·한국공기청정협회 단체표준·평당 400W 관행)에 따른 참고용이며 실제 필요 용량은 단열·환기·사용 습관에 따라 달라질 수 있습니다.</p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

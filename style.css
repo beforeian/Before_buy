@@ -1242,6 +1242,14 @@ body.tools-page .toc-chips { display: flex; }
 .calc-tips h3 { font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
 .calc-tips .tick-list li { font-size: 13.5px; }
 
+/* Room sizing calculator (/tools/room-sizing/) */
+.rs-label { font-size: 15px; font-weight: 750; color: var(--ink); }
+.rs-label small { font-size: 12px; font-weight: 600; color: var(--ink-3); }
+.rs-reco { margin-top: 16px; }
+.rs-reco__label { margin-bottom: 8px; font-size: 12.5px; font-weight: 800; color: var(--brand); letter-spacing: .01em; }
+.rs-reco .related-list { margin-top: 0; }
+.rs-subhead { margin-top: 26px; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
+
 @media (max-width: 760px) {
   .link-cards { grid-template-columns: 1fr; }
   .tool-grid { grid-template-columns: 1fr; }
