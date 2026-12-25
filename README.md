@@ -11,9 +11,9 @@
 
 | 파일 | 역할 |
 |---|---|
-| `index.html` | 루트 허브: 비교 글 11편·무료 계산기 5종 목록 + JSON-LD(CollectionPage·ItemList·Breadcrumb) |
+| `index.html` | 루트 허브: 비교 글 12편·무료 계산기 5종 목록 + JSON-LD(CollectionPage·ItemList·Breadcrumb) |
 | `bidet/index.html` | 1탄 비데 기사 본문 + 접근성 마크업 + JSON-LD(Article·Product·FAQPage·Breadcrumb) |
-| `{slug}/index.html` | 2~11탄 비교 글(`humidifier`, `heater`, `airpurifier`, `vacuum`, `foodwaste`, `minidryer`, `carbonmat`, `dishwasher`, `capsule`, `toothbrush`) |
+| `{slug}/index.html` | 2~12탄 비교 글(`humidifier`, `heater`, `airpurifier`, `vacuum`, `foodwaste`, `minidryer`, `carbonmat`, `dishwasher`, `capsule`, `toothbrush`, `steamer`) |
 | `tools/` | 계산기 모음(허브)과 개별 계산기 5종 페이지(`electricity-bill`, `heater-cost`, `humidifier-runtime`, `filter-cost`, `room-sizing`) |
 | `style.css` | 디자인 토큰(라이트/다크 모드), 반응형 레이아웃, 애니메이션 |
 | `bidet/app.js` | 비데 글 전기요금 계산기, 스티키 최저가 바, 읽기 진행률, 목차 스크롤스파이, 후기 바 차트 |
