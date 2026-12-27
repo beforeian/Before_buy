@@ -235,16 +235,18 @@
     setText('#rv-breakeven', breakEvenText(be));
     var beSub;
     if (be === null) {
-      beSub = '10년(120개월)까지 봐도 일시불이 렌탈보다 싸지는 달이 없어요.';
+      beSub = '10년(120개월)까지 봐도 일시불이 렌탈보다 싸지는 달이 없어요';
     } else if (be === 1) {
-      beSub = '처음부터 일시불이 더 저렴해요.';
+      beSub = '처음부터 일시불이 더 저렴해요';
     } else if (be <= M) {
-      beSub = '비교 기간(' + monthsLabel(M) + ') 안 ' + be + '개월째부터 일시불이 더 싸져요.';
+      beSub = '비교 기간(' + monthsLabel(M) + ') 안 ' + be + '개월째부터 일시불이 더 싸져요';
     } else {
-      beSub = '비교 기간(' + monthsLabel(M) + ')보다 뒤인 ' + monthsLabel(be) + '(' + be + '개월째)부터 일시불이 더 싸져요.';
+      beSub = '비교 기간(' + monthsLabel(M) + ')보다 뒤인 ' + monthsLabel(be) + '(' + be + '개월째)부터 일시불이 더 싸져요';
     }
     if (s.card > 0) {
-      beSub += ' · 카드 할인 제외 시 ' + (beGross === null ? '10년 안 없음' : breakEvenText(beGross).replace('일시불이 ', ''));
+      beSub += ' · 카드 할인 제외 시 ' + (beGross === null ? '10년 안에는 없음' : breakEvenText(beGross).replace('일시불이 ', ''));
+    } else {
+      beSub += '.';
     }
     setText('#rv-breakevenSub', beSub);
 
@@ -306,7 +308,8 @@
       insight += '렌탈이 ' + fmtWon(-diff) + ' 더 저렴해요.';
     }
     if (s.card > 0) {
-      insight += ' 제휴카드 할인 ' + fmtWon(cardSave) + '을 반영했고, 할인을 빼면 ' + winnerText(rentalGross, buy) + '예요.';
+      var grossWin = Math.abs(diffGross) < 1 ? '두 방법의 비용이 같아요' : winnerText(rentalGross, buy) + '해요';
+      insight += ' 제휴카드 할인 ' + fmtWon(cardSave) + '을 반영했고, 할인을 빼면 ' + grossWin + '.';
     }
     if (be === null) {
       insight += ' 손익분기점은 10년(120개월) 안에 없어요.';
