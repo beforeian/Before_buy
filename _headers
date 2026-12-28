@@ -14,3 +14,5 @@
   Cache-Control: public, max-age=3600
 /bidet/app.js
   Cache-Control: public, max-age=3600
+/compare/app.js
+  Cache-Control: public, max-age=3600
