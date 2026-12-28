@@ -5,8 +5,8 @@
 <meta name="google-site-verification" content="ESsbl0OMPM0ucMj01Uzg4GHp5vgPAs1sWut1u8MKWFg" />
 <meta name="naver-site-verification" content="cb19039d5043e343bb5720a546cba7be336f91a4" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>전기요금 계산기·누진세 계산 (한전 주택용 저압) | 결제 전에</title>
-<meta name="description" content="가전제품 소비전력(W)과 하루 사용시간, 기존 월 사용량을 넣으면 한전 주택용 저압 누진제 기준 월 추가 전기요금과 연간 예상 요금, 제품 A·B 비교를 무료로 계산해 보세요.">
+<title>가정용 전기요금 계산기(누진제) — 한전 주택용 저압 누진구간·가전 사용료 | 결제 전에</title>
+<meta name="description" content="가정용 전기요금 계산기(누진제) — 소비전력·사용시간·기존 월 사용량만 넣으면 한전 주택용 저압 1·2·3구간 누진제 기준 월 추가 요금과 연간 요금을 계산해요. 에어컨·전기히터·제습기 예시 포함 무료.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="결제 전에">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="전기요금 계산기·누진세 계산 (한전 주택용 저압) | 결제 전에">
-<meta property="og:description" content="가전 소비전력과 사용 시간만 넣으면 한전 주택용 저압 누진제 기준 월 추가 전기요금·연간 예상 요금과 제품 A·B 차이를 바로 계산해요.">
+<meta property="og:title" content="가정용 전기요금 계산기(누진제) — 한전 주택용 저압 누진구간·가전 사용료 | 결제 전에">
+<meta property="og:description" content="가전 소비전력과 사용 시간만 넣으면 한전 주택용 저압 1·2·3구간 누진제 기준 월 추가 전기요금·연간 예상 요금을 계산해요. 에어컨·전기히터·제습기 예시와 FAQ 포함.">
 <meta property="og:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
 <meta property="og:url" content="https://gyeoljejeon.com/tools/electricity-bill/">
 <link rel="canonical" href="https://gyeoljejeon.com/tools/electricity-bill/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="전기요금 계산기·누진세 계산 (한전 주택용 저압) | 결제 전에">
-<meta name="twitter:description" content="소비전력(W)·하루 사용시간·기존 월 사용량으로 한전 주택용 저압 누진제 월 추가 전기요금과 연간 예상 요금을 계산해 보세요.">
+<meta name="twitter:title" content="가정용 전기요금 계산기(누진제) — 한전 주택용 저압 누진구간·가전 사용료 | 결제 전에">
+<meta name="twitter:description" content="가전 소비전력과 사용 시간만 넣으면 한전 주택용 저압 1·2·3구간 누진제 기준 월 추가 전기요금·연간 예상 요금을 계산해요. 에어컨·전기히터·제습기 예시와 FAQ 포함.">
 <meta name="twitter:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">
@@ -38,9 +38,9 @@
     {
       "@type": "WebApplication",
       "@id": "https://gyeoljejeon.com/tools/electricity-bill/#app",
-      "name": "가전 전기요금·누진세 계산기",
+      "name": "가정용 전기요금 계산기(누진제)",
       "url": "https://gyeoljejeon.com/tools/electricity-bill/",
-      "description": "가전제품의 소비전력(W)과 하루 사용시간, 월 사용일수, 기존 월 사용량(kWh)으로 한전 주택용 저압 누진제 기준 월 추가 전기요금과 연간 예상 요금을 계산하고 제품 A와 B를 비교하는 무료 계산기.",
+      "description": "가정용 전기요금 계산기(누진제) — 가전제품의 소비전력(W)과 하루 사용시간, 월 사용일수, 기존 월 사용량(kWh)으로 한전 주택용 저압 1·2·3구간 누진제 기준 월 추가 전기요금과 연간 예상 요금을 계산하고 제품 A와 B를 비교하는 무료 계산기.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "모든 최신 웹브라우저",
       "browserRequirements": "JavaScript 필요",
@@ -50,7 +50,8 @@
       "featureList": [
         "가전 전기요금 계산 (한전 주택용 저압 누진제)",
         "월 추가 전기요금·월 총요금·연간 예상 요금",
-        "제품 A vs 제품 B 전기요금 비교"
+        "제품 A vs 제품 B 전기요금 비교",
+        "누진구간(1·2·3구간) 사용법과 에어컨·전기히터·제습기 대표 가전 계산 예시"
       ],
       "isPartOf": {"@id": "https://gyeoljejeon.com/#website"},
       "publisher": {"@type": "Organization", "name": "결제 전에", "url": "https://gyeoljejeon.com/"}
@@ -61,7 +62,7 @@
         {"@type": "ListItem", "position": 1, "name": "결제 전에", "item": "https://gyeoljejeon.com/"},
         {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://gyeoljejeon.com/"},
         {"@type": "ListItem", "position": 3, "name": "계산기 모음", "item": "https://gyeoljejeon.com/tools/"},
-        {"@type": "ListItem", "position": 4, "name": "가전 전기요금·누진세 계산기", "item": "https://gyeoljejeon.com/tools/electricity-bill/"}
+        {"@type": "ListItem", "position": 4, "name": "가정용 전기요금 계산기(누진제)", "item": "https://gyeoljejeon.com/tools/electricity-bill/"}
       ]
     },
     {
@@ -92,6 +93,26 @@
           "@type": "Question",
           "name": "계산 결과가 실제 전기요금 고지서와 다른 이유는?",
           "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 한전 주택용 저압 누진제 요금표에서 부가세와 전력기금을 뺀 값으로 계산하고, 기존 월 사용량은 매달 같다고 가정합니다. 실제 청구액에는 부가세·전력기금, 계절별 사용량 변화, 계약 종별(주택용 고압 등) 차이가 있어 달라질 수 있어요. 가전의 실제 소비전력도 사용 모드에 따라 표기 정격보다 적을 수 있습니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "에어컨 전기요금은 한 달에 얼마나 나오나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "기존 월 사용량 250kWh인 집에서 스탠드 에어컨 1,800W를 하루 6시간씩 30일 쓰면 324kWh가 더해져 574kWh(3구간)가 되고, 월 추가 전기요금은 약 91,400원(연간 약 1,096,300원)이에요. 벽걸이 에어컨 800W를 하루 8시간씩 30일 쓰면 192kWh가 더해져 442kWh(3구간), 월 약 50,800원이에요. 인버터 에어컨은 설정 온도에 도달하면 소비전력이 크게 낮아지므로 실제 요금은 정격 기준 계산보다 적을 수 있어요."}
+        },
+        {
+          "@type": "Question",
+          "name": "전기히터·제습기 전기요금은 얼마인가요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "기존 월 사용량 250kWh인 집에서 PTC 전기히터(온풍기) 2,000W를 하루 4시간씩 30일 쓰면 240kWh가 더해져 490kWh(3구간), 월 추가 전기요금은 약 65,500원이에요. 제습기 300W를 하루 12시간씩 30일 쓰면 108kWh가 더해져 358kWh(2구간), 월 약 23,200원이에요. 가열식 가습기 300W를 하루 8시간씩 30일 쓰면 72kWh가 더해져 322kWh(2구간), 월 약 15,500원이에요."}
+        },
+        {
+          "@type": "Question",
+          "name": "누진제를 피하려면 어떻게 해야 하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "누진제는 사용량이 많을수록 구간 단가(120.0원 → 214.6원 → 307.3원/kWh)가 올라가는 구조라 400kWh 경계를 넘기면 요금이 크게 늘어요. 가장 쉬운 방법은 고소비전력 가전의 사용 시간을 줄이거나 2,000W 제품 대신 1,000W 제품을 쓰는 식으로 소비전력을 낮추는 거예요. 예를 들어 250kWh인 집에서 2,000W를 하루 4시간씩 쓰면 월 약 65,500원, 1,000W면 약 25,800원으로 한 달에 약 39,800원 차이가 나요. 계산기에서 소비전력과 사용 시간을 바꿔 미리 확인해 보세요."}
+        },
+        {
+          "@type": "Question",
+          "name": "아파트처럼 주택용 고압 요금제인 집도 쓸 수 있나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 한국전력 주택용 저압 누진제 요금표 기준이에요. 아파트 등 주택용 고압 계약 가구는 구간별 단가와 기본요금이 달라 실제 청구액과 차이가 날 수 있어요. 다만 가전을 바꿨을 때 전기요금이 얼마나 늘고 주는지 상대 비교에는 참고로 쓸 수 있고, 정확한 청구액은 한전 고객센터나 한전 ON 앱에서 확인하세요."}
         }
       ]
     }
@@ -134,8 +155,8 @@
     <a class="nav-hub" href="../" aria-label="계산기 모음으로 돌아가기">← 계산기 모음</a>
     <a class="nav-hub nav-hub--ghost" href="https://gyeoljejeon.com/" aria-label="결제 전에 전체 목록으로">← 전체 목록</a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="#calculator">전기요금 계산기</a>
-      <a href="#rates">누진구간 요금표</a>
+      <a href="#calculator">가정용 전기요금 계산기</a>
+      <a href="#rates">누진구간 요금표·사용법</a>
       <a href="#guides">비교 가이드</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -146,9 +167,9 @@
   <main id="main" class="article">
 
     <header class="hero">
-      <p class="hero__eyebrow"><span>무료 계산기</span><span>가전 전기요금 · 누진세</span></p>
-      <h1>전기요금 계산기 <span class="h1-sub">한전 주택용 저압 누진제·누진구간 반영</span></h1>
-      <p class="hero__lead">가전제품 소비전력(W)만 넣으면 한국전력 주택용 저압 누진제를 반영한 한 달 추가 전기요금과 연간 예상 요금을 바로 계산해요. 평소 한 달 사용량(kWh)에 제품 사용량을 더해 누진구간이 바뀌는 부분까지 계산하고, &lsquo;제품 B와 비교하기&rsquo;를 켜면 두 제품의 전기요금 차이도 나란히 볼 수 있어요.</p>
+      <p class="hero__eyebrow"><span>무료 계산기</span><span>가정용 전기요금 · 누진제</span></p>
+      <h1>가정용 전기요금 계산기(누진제) <span class="h1-sub">한전 주택용 저압 1·2·3구간 누진구간 반영</span></h1>
+      <p class="hero__lead">가정용 전기요금 계산기(누진제)로 가전을 바꿨을 때 한 달에 얼마가 더 나오는지 미리 확인하세요. 가전제품 소비전력(W)과 하루 사용시간, 평소 한 달 사용량(kWh)을 넣으면 한국전력 주택용 저압 누진제를 반영한 월 추가 전기요금과 연간 예상 요금을 바로 계산해요. 평소 사용량에 제품 사용량을 더해 1·2·3구간이 바뀌는 부분까지 계산하고, &lsquo;제품 B와 비교하기&rsquo;를 켜면 두 제품의 전기요금 차이도 나란히 볼 수 있어요.</p>
       <p class="hero__meta">
         <span>2026년 12월 21일 기준</span>
         <span>무료 · 회원가입 없음</span>
@@ -157,8 +178,8 @@
     </header>
 
     <nav class="toc-chips" aria-label="페이지 바로가기">
-      <a href="#calculator">1. 전기요금 계산기</a>
-      <a href="#rates">2. 누진구간 요금표</a>
+      <a href="#calculator">1. 가정용 전기요금 계산기</a>
+      <a href="#rates">2. 누진구간 요금표·사용법</a>
       <a href="#guides">3. 비교 가이드·쿠팡 최저가</a>
       <a href="#faq">4. FAQ</a>
     </nav>
@@ -168,7 +189,7 @@
       <div class="sec-head">
         <span class="sec-num" aria-hidden="true">01</span>
         <div>
-          <h2 id="h-calc">가전 전기요금·누진세 계산기</h2>
+          <h2 id="h-calc">가정용 전기요금 계산기(누진제) — 가전 전기요금·누진세</h2>
           <p class="sec-desc">소비전력과 사용 시간을 넣으면 한전 주택용 저압 누진제로 한 달 추가 전기요금과 연간 예상 요금을 바로 계산해요. &lsquo;제품 B와 비교하기&rsquo;를 켜면 두 제품을 나란히 비교할 수 있어요.</p>
         </div>
       </div>
@@ -263,8 +284,8 @@
       <div class="sec-head">
         <span class="sec-num" aria-hidden="true">02</span>
         <div>
-          <h2 id="h-rates">한전 주택용 저압 누진구간 요금표</h2>
-          <p class="sec-desc">계산기에 쓰는 요금표예요. 기본요금과 구간별 전력량요금만 반영했고 부가세와 전력기금은 뺀 값입니다.</p>
+          <h2 id="h-rates">한전 주택용 저압 누진구간 요금표와 사용법</h2>
+          <p class="sec-desc">계산기에 쓰는 1·2·3구간 요금표와 누진구간 사용법, 에어컨·전기히터·제습기 등 대표 가전 계산 예시예요. 기본요금과 구간별 전력량요금만 반영했고 부가세와 전력기금은 뺀 값입니다.</p>
         </div>
       </div>
 
@@ -289,6 +310,17 @@
       </div>
 
       <div class="calc-tips">
+        <h3>누진 구간(1·2·3구간) 사용법 — 이렇게 계산해요</h3>
+        <ul class="tick-list">
+          <li><strong>① 기존 월 사용량 확인</strong> — 전기요금 청구서나 한전 ON 앱에서 평소 한 달 사용량(kWh)을 확인해 ‘기존 가구 월 사용량’에 넣어요. 기본값 250kWh는 2구간(201~400kWh)이고 전기요금은 약 36,330원이에요.</li>
+          <li><strong>② 가전 소비전력 입력</strong> — 제품 스펙의 정격 소비전력(W)을 넣거나 프리셋 버튼(온풍기 2,000W·비데 1,670W·가열 가습기 300W·공기청정기 27W)을 눌러요.</li>
+          <li><strong>③ 하루 사용 시간·월 사용 일수 입력</strong> — 하루에 몇 시간 쓰는지, 한 달에 며칠 쓰는지 넣으면 월 추가 사용량(kWh)이 자동으로 계산돼요.</li>
+          <li><strong>④ 결과에서 구간 확인</strong> — 사용량은 200kWh와 400kWh 경계에서 잘려 1구간(120.0원)·2구간(214.6원)·3구간(307.3원/kWh) 단가가 각각 적용돼요. 결과 카드 아래 ‘기존 → 사용 후’ 구간을 보고 400kWh를 넘으면 3구간 단가가 붙는 부분까지 반영된 금액이에요.</li>
+          <li><strong>⑤ 제품 A·B 비교</strong> — ‘제품 B와 비교하기’를 켜고 두 번째 제품의 소비전력을 넣으면 월 차이와 연간 차이를 나란히 보여 줘요.</li>
+        </ul>
+      </div>
+
+      <div class="calc-tips">
         <h3>누진세 계산 예시 — 250kWh를 쓰는 집</h3>
         <ul class="tick-list">
           <li>기본요금 1,600원 + 200kWh × 120.0원 + 50kWh × 214.6원 = <strong>약 36,330원</strong></li>
@@ -296,7 +328,32 @@
           <li>같은 사용량에서 1,000W 제품은 120kWh가 더해져 370kWh(2구간)가 되고, 추가 요금은 <strong>약 25,800원</strong>이에요.</li>
         </ul>
       </div>
-      <p class="calc__note">한전 주택용 저압 요금표 기준입니다. 실제 청구액에는 부가세·전력기금, 계절별 사용량, 계약 종별(주택용 고압 등) 차이가 반영돼 위 금액과 달라질 수 있어요.</p>
+
+      <h3 class="rs-subhead">대표 가전 계산 예시 (기존 월 250kWh·주택용 저압 기준, 하루 사용·30일)</h3>
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption class="sr-only">대표 가전별 월 추가 전기요금 계산 예시 — 기존 월 사용량 250kWh, 한전 주택용 저압 누진제, 부가세·전력기금 제외</caption>
+          <thead>
+            <tr>
+              <th scope="col">대표 가전</th>
+              <th scope="col">소비전력</th>
+              <th scope="col">하루 사용</th>
+              <th scope="col">월 사용량</th>
+              <th scope="col">합산 사용량 (구간)</th>
+              <th scope="col">월 추가 전기요금</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">스탠드 에어컨</th><td>1,800W</td><td>6시간</td><td>324.0kWh</td><td>574.0kWh (3구간)</td><td><strong>약 91,400원</strong></td></tr>
+            <tr><th scope="row">벽걸이 에어컨</th><td>800W</td><td>8시간</td><td>192.0kWh</td><td>442.0kWh (3구간)</td><td><strong>약 50,800원</strong></td></tr>
+            <tr><th scope="row">PTC 전기히터·온풍기</th><td>2,000W</td><td>4시간</td><td>240.0kWh</td><td>490.0kWh (3구간)</td><td><strong>약 65,500원</strong></td></tr>
+            <tr><th scope="row">제습기</th><td>300W</td><td>12시간</td><td>108.0kWh</td><td>358.0kWh (2구간)</td><td><strong>약 23,200원</strong></td></tr>
+            <tr><th scope="row">가열식 가습기</th><td>300W</td><td>8시간</td><td>72.0kWh</td><td>322.0kWh (2구간)</td><td><strong>약 15,500원</strong></td></tr>
+            <tr><th scope="row">공기청정기</th><td>27W</td><td>24시간</td><td>19.4kWh</td><td>269.4kWh (2구간)</td><td><strong>약 4,200원</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="calc__note">예시는 기존 월 사용량 250kWh·한전 주택용 저압 요금표(부가세·전력기금 제외) 기준이고, 정격 소비전력에 하루 사용 시간과 30일을 곱해 계산했어요. 인버터 에어컨처럼 온도 조절이 되는 가전은 실제 평균 소비전력이 정격보다 낮을 수 있으니 <a class="inline-link" href="#calculator">위 계산기</a>에 직접 값을 넣어 바꿔 보세요. 겨울 난방기구(온풍기·전기히터·탄소매트)는 <a class="inline-link" href="../heater-cost/">겨울 난방기구 전기세 계산기</a>, 정수기 렌탈과 일시불 구매 비교는 <a class="inline-link" href="../rental-vs-buy/">정수기 렌탈 vs 일시불 총비용 계산기</a>, 공기청정기 평수별 적정 용량은 <a class="inline-link" href="../room-sizing/">공기청정기 평수 계산기</a>에서 확인하세요.</p>
     </section>
 
     <!-- ============ 03 관련 비교 가이드 · 쿠팡 최저가 ============ -->
@@ -420,8 +477,8 @@
       <div class="sec-head">
         <span class="sec-num" aria-hidden="true">04</span>
         <div>
-          <h2 id="h-faq">전기요금·누진세 자주 묻는 것</h2>
-          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 다섯 가지예요.</p>
+          <h2 id="h-faq">가정용 전기요금·누진제 자주 묻는 것</h2>
+          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 아홉 가지예요.</p>
         </div>
       </div>
 
@@ -445,6 +502,22 @@
         <details class="qa">
           <summary><span class="q-mark" aria-hidden="true">Q</span>계산 결과가 실제 전기요금 고지서와 다른 이유는?</summary>
           <div class="qa__body"><p>이 계산기는 한전 주택용 저압 누진제 요금표에서 부가세와 전력기금을 뺀 값으로 계산하고, 기존 월 사용량은 매달 같다고 가정합니다. 실제 청구액에는 부가세·전력기금, 계절별 사용량 변화, 계약 종별(주택용 고압 등) 차이가 있어 달라질 수 있어요. 가전의 실제 소비전력도 사용 모드에 따라 표기 정격보다 적을 수 있습니다.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>에어컨 전기요금은 한 달에 얼마나 나오나요?</summary>
+          <div class="qa__body"><p>기존 월 사용량 250kWh인 집에서 스탠드 에어컨 1,800W를 하루 6시간씩 30일 쓰면 324kWh가 더해져 574kWh(3구간)가 되고, 월 추가 전기요금은 약 91,400원(연간 약 1,096,300원)이에요. 벽걸이 에어컨 800W를 하루 8시간씩 30일 쓰면 192kWh가 더해져 442kWh(3구간), 월 약 50,800원이에요. 인버터 에어컨은 설정 온도에 도달하면 소비전력이 크게 낮아지므로 실제 요금은 정격 기준 계산보다 적을 수 있어요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>전기히터·제습기 전기요금은 얼마인가요?</summary>
+          <div class="qa__body"><p>기존 월 사용량 250kWh인 집에서 PTC 전기히터(온풍기) 2,000W를 하루 4시간씩 30일 쓰면 240kWh가 더해져 490kWh(3구간), 월 추가 전기요금은 약 65,500원이에요. 제습기 300W를 하루 12시간씩 30일 쓰면 108kWh가 더해져 358kWh(2구간), 월 약 23,200원이에요. 가열식 가습기 300W를 하루 8시간씩 30일 쓰면 72kWh가 더해져 322kWh(2구간), 월 약 15,500원이에요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>누진제를 피하려면 어떻게 해야 하나요?</summary>
+          <div class="qa__body"><p>누진제는 사용량이 많을수록 구간 단가(120.0원 → 214.6원 → 307.3원/kWh)가 올라가는 구조라 400kWh 경계를 넘기면 요금이 크게 늘어요. 가장 쉬운 방법은 고소비전력 가전의 사용 시간을 줄이거나 2,000W 제품 대신 1,000W 제품을 쓰는 식으로 소비전력을 낮추는 거예요. 예를 들어 250kWh인 집에서 2,000W를 하루 4시간씩 쓰면 월 약 65,500원, 1,000W면 약 25,800원으로 한 달에 약 39,800원 차이가 나요. 계산기에서 소비전력과 사용 시간을 바꿔 미리 확인해 보세요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>아파트처럼 주택용 고압 요금제인 집도 쓸 수 있나요?</summary>
+          <div class="qa__body"><p>이 계산기는 한국전력 주택용 저압 누진제 요금표 기준이에요. 아파트 등 주택용 고압 계약 가구는 구간별 단가와 기본요금이 달라 실제 청구액과 차이가 날 수 있어요. 다만 가전을 바꿨을 때 전기요금이 얼마나 늘고 주는지 상대 비교에는 참고로 쓸 수 있고, 정확한 청구액은 한전 고객센터나 한전 ON 앱에서 확인하세요.</p></div>
         </details>
       </div>
     </section>
@@ -474,7 +547,7 @@
         </a>
         <a class="more-card" href="../room-sizing/">
           <span class="more-card__kicker">무료 계산기</span>
-          <strong>우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙</strong>
+          <strong>공기청정기 평수 계산기 — 평수별 적정 CADR·제습기·에어컨 용량</strong>
           <span class="more-card__arrow" aria-hidden="true">↗</span>
         </a>
         <a class="more-card" href="../rental-vs-buy/">

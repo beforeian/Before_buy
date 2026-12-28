@@ -5,8 +5,8 @@
 <meta name="google-site-verification" content="ESsbl0OMPM0ucMj01Uzg4GHp5vgPAs1sWut1u8MKWFg" />
 <meta name="naver-site-verification" content="cb19039d5043e343bb5720a546cba7be336f91a4" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에</title>
-<meta name="description" content="방·거실 면적과 천장 높이, 햇빛·결로 조건을 넣으면 공기청정기 적정 CADR, 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 바로 계산합니다. 5~40평 무료 계산기.">
+<title>공기청정기 평수 계산기 — 평수별 적정 CADR·표준사용면적 (제습기·에어컨 용량) | 결제 전에</title>
+<meta name="description" content="공기청정기 평수 계산기 — 방·거실 평수와 천장 높이로 적정 CADR(㎥/h)·표준사용면적(㎡)을 바로 계산해요. 10·15·20·25·30·34평 권장 용량 표, 제습기·에어컨 용량, FAQ 포함 무료.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="결제 전에">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에">
-<meta property="og:description" content="방 면적과 천장 높이, 햇빛·결로 조건만 넣으면 공기청정기 적정 CADR, 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 계산합니다.">
+<meta property="og:title" content="공기청정기 평수 계산기 — 평수별 적정 CADR·표준사용면적 (제습기·에어컨 용량) | 결제 전에">
+<meta property="og:description" content="방·거실 평수와 천장 높이만 넣으면 공기청정기 적정 CADR·표준사용면적(㎡)을 계산합니다. 10~34평 권장 용량 표와 제습기·에어컨 용량, FAQ 포함.">
 <meta property="og:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
 <meta property="og:url" content="https://gyeoljejeon.com/tools/room-sizing/">
 <link rel="canonical" href="https://gyeoljejeon.com/tools/room-sizing/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="우리 집 평수별 가전 용량 판정기 — 공기청정기·제습기·에어컨 적정 스펙 계산 | 결제 전에">
-<meta name="twitter:description" content="방 면적·천장 높이·햇빛/결로 조건으로 공기청정기 CADR, 제습기 L/일, 에어컨 kW·BTU·평형을 바로 계산합니다.">
+<meta name="twitter:title" content="공기청정기 평수 계산기 — 평수별 적정 CADR·표준사용면적 (제습기·에어컨 용량) | 결제 전에">
+<meta name="twitter:description" content="방·거실 평수와 천장 높이만 넣으면 공기청정기 적정 CADR·표준사용면적(㎡)을 계산합니다. 10~34평 권장 용량 표와 제습기·에어컨 용량, FAQ 포함.">
 <meta name="twitter:image" content="https://gyeoljejeon.com/bidet/bidet-ambiance.webp">
 <link rel="stylesheet" href="../../style.css">
 <script type="application/ld+json">
@@ -38,9 +38,9 @@
     {
       "@type": "WebApplication",
       "@id": "https://gyeoljejeon.com/tools/room-sizing/#app",
-      "name": "우리 집 평수별 가전 용량 판정기",
+      "name": "공기청정기 평수 계산기 (평수별 가전 용량 판정기)",
       "url": "https://gyeoljejeon.com/tools/room-sizing/",
-      "description": "방·거실 면적(5~40평), 천장 높이, 햇빛·결로 조건, 주 용도를 넣으면 공기청정기 적정 CADR(㎥/h), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 계산하는 무료 계산기.",
+      "description": "방·거실 평수(5~40평)와 천장 높이, 햇빛·결로 조건, 주 용도를 넣으면 공기청정기 평수별 적정 CADR(㎥/h)·표준사용면적(㎡), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 계산하는 무료 계산기.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "모든 최신 웹브라우저",
       "browserRequirements": "JavaScript 필요",
@@ -49,6 +49,7 @@
       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
       "featureList": [
         "평·㎡ 입력과 슬라이더로 방 면적 선택",
+        "평수별 공기청정기 권장 CADR·표준사용면적 비교표 (10·15·20·25·30·34평)",
         "천장 높이·햇빛·결로·층수·빨래 건조 보정",
         "공기청정기 적정 CADR·표준사용면적 계산",
         "제습기 적정 일일 제습량(L) 계산",
@@ -63,7 +64,7 @@
         {"@type": "ListItem", "position": 1, "name": "결제 전에", "item": "https://gyeoljejeon.com/"},
         {"@type": "ListItem", "position": 2, "name": "가이드", "item": "https://gyeoljejeon.com/"},
         {"@type": "ListItem", "position": 3, "name": "계산기 모음", "item": "https://gyeoljejeon.com/tools/"},
-        {"@type": "ListItem", "position": 4, "name": "우리 집 평수별 가전 용량 판정기", "item": "https://gyeoljejeon.com/tools/room-sizing/"}
+        {"@type": "ListItem", "position": 4, "name": "공기청정기 평수 계산기", "item": "https://gyeoljejeon.com/tools/room-sizing/"}
       ]
     },
     {
@@ -94,6 +95,26 @@
           "@type": "Question",
           "name": "입력한 면적과 조건은 서버로 보내지 않나요?",
           "acceptedAnswer": {"@type": "Answer", "text": "아니요. 면적·천장 높이·환경 조건은 모두 내 브라우저 안에서만 계산하고 서버로 보내거나 저장하지 않아요. 페이지 방문 통계와 쿠팡 링크 클릭 수만 구글 애널리틱스로 집계합니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "거실과 주방이 이어져 있으면 평수를 어떻게 넣나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "벽이나 문으로 막혀 있지 않고 공기가 통하는 거실과 주방은 두 공간의 바닥 면적을 합쳐서 넣어요. 예를 들어 거실 7평(23.1㎡)과 주방 3평(9.9㎡)이 트여 있으면 10평(33.1㎡)으로 계산해 공기청정기 권장 CADR 335~386㎥/h, 권장 표준사용면적 43.0~49.6㎡가 나와요. 문을 닫고 따로 쓰는 방은 방 하나의 면적으로 각각 계산하세요."}
+        },
+        {
+          "@type": "Question",
+          "name": "원룸에는 몇 평용 공기청정기가 맞나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "원룸 실사용 면적이 5~8평(16.5~26.4㎡)이라면 권장 CADR은 167~309㎥/h, 권장 표준사용면적은 21.5~39.7㎡(6.5~12.0평)예요. 샤오미 4 컴팩트(CADR 230㎥/h)는 표준사용면적이 29.5㎡라서 6.0~6.9평(19.7~22.7㎡) 방까지 1.5~1.3배 여유 기준에 들어가요. 주방이 붙은 오픈형 원룸은 주방 면적까지 합쳐서 계산하세요."}
+        },
+        {
+          "@type": "Question",
+          "name": "공기청정기 1.5배 법칙은 무엇인가요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "한국소비자원은 사용 공간 면적의 130%(1.3배), 한국공기청정협회와 업계는 150%(1.5배)에 해당하는 표준사용면적의 제품을 권장해요. 예를 들어 10평(33.1㎡) 방이면 표준사용면적 43.0~49.6㎡, 권장 CADR 335~386㎥/h 제품을 골라야 해요. 표준사용면적은 빈 공간·최대 풍량·천장 2.4m 시험 조건에서 잰 값이라 가구가 있는 실제 집에서는 정화 속도가 더 느려지고, 밤에는 저소음 모드로 쓰는 일이 많아 여유를 두는 거예요."}
+        },
+        {
+          "@type": "Question",
+          "name": "아파트 34평형이면 34평용 공기청정기를 사야 하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "아니요. 아파트 34평형은 공급면적 기준이고 전용면적은 보통 84㎡(약 25.4평)예요. 공기청정기는 집 전체 평수가 아니라 공기청정기를 둘 거실·주방의 실제 바닥 면적으로 계산해야 해요. 예를 들어 실사용 거실+주방이 10평(33.1㎡)이면 표준사용면적 43.0~49.6㎡(13.0~15.0평) 제품이 맞아요. 표의 34평(112.4㎡)은 거실·주방 전체가 실제로 34평일 때 기준이에요."}
         }
       ]
     }
@@ -136,7 +157,8 @@
     <a class="nav-hub" href="../" aria-label="계산기 모음으로 돌아가기">← 계산기 모음</a>
     <a class="nav-hub nav-hub--ghost" href="https://gyeoljejeon.com/" aria-label="결제 전에 전체 목록으로">← 전체 목록</a>
     <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="#calculator">평수별 용량 판정기</a>
+      <a href="#calculator">공기청정기 평수 계산기</a>
+      <a href="#pyeong">평수별 권장 용량</a>
       <a href="#formula">계산 공식</a>
       <a href="#guides">제품 비교</a>
       <a href="#faq">FAQ</a>
@@ -148,9 +170,9 @@
   <main id="main" class="article">
 
     <header class="hero">
-      <p class="hero__eyebrow"><span>무료 계산기</span><span>평수별 가전 용량</span></p>
-      <h1>우리 집 평수별 가전 용량 판정기 <span class="h1-sub">공기청정기·제습기·에어컨 적정 스펙을 방 면적으로 계산</span></h1>
-      <p class="hero__lead">어떤 공기청정기·제습기·에어컨을 사야 할지 모르겠다면, 상품명의 면적 숫자보다 우리 집 방의 실제 면적부터 넣어 보세요. 방·거실 면적과 천장 높이, 햇빛·결로 조건, 주 용도만 고르면 공기청정기 적정 CADR(㎥/h), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 바로 계산해 드려요.</p>
+      <p class="hero__eyebrow"><span>무료 계산기</span><span>공기청정기 평수 계산기</span></p>
+      <h1>공기청정기 평수 계산기 <span class="h1-sub">평수별 적정 CADR·표준사용면적 — 제습기·에어컨 용량까지</span></h1>
+      <p class="hero__lead">공기청정기 평수 계산기로 우리 집 방·거실에 맞는 용량부터 확인해 보세요. 상품명의 면적 숫자보다 실제 방 면적이 먼저예요. 방·거실 면적과 천장 높이, 햇빛·결로 조건, 주 용도만 고르면 공기청정기 적정 CADR(㎥/h)와 표준사용면적(㎡), 제습기 일일 제습량(L), 에어컨 냉방능력(kW·BTU·평형)을 바로 계산해 드려요. 10·15·20·25·30·34평 권장 용량 표와 4탄 공기청정기 비교 가이드도 함께 있어요.</p>
       <p class="hero__meta">
         <span>2026년 12월 24일 기준</span>
         <span>무료 · 회원가입 없음</span>
@@ -159,10 +181,11 @@
     </header>
 
     <nav class="toc-chips" aria-label="페이지 바로가기">
-      <a href="#calculator">1. 평수별 가전 용량 판정기</a>
-      <a href="#formula">2. 계산 공식과 기준</a>
-      <a href="#guides">3. 4탄 공기청정기 비교·쿠팡 최저가</a>
-      <a href="#faq">4. FAQ</a>
+      <a href="#calculator">1. 공기청정기 평수 계산기</a>
+      <a href="#pyeong">2. 평수별 권장 용량표</a>
+      <a href="#formula">3. 계산 공식과 기준</a>
+      <a href="#guides">4. 4탄 공기청정기 비교·쿠팡 최저가</a>
+      <a href="#faq">5. FAQ</a>
     </nav>
 
     <!-- ============ 01 평수별 가전 용량 판정기 ============ -->
@@ -170,7 +193,7 @@
       <div class="sec-head">
         <span class="sec-num" aria-hidden="true">01</span>
         <div>
-          <h2 id="h-calc">우리 집 평수별 가전 용량 판정기</h2>
+          <h2 id="h-calc">공기청정기 평수 계산기 — 우리 집 평수별 가전 용량 판정기</h2>
           <p class="sec-desc">방·거실 면적(5~40평)과 천장 높이, 환경 조건, 주 용도를 고르면 적정 용량을 실시간으로 계산해요. 공기청정기는 적정 CADR과 표준사용면적, 제습기는 일일 제습량(L), 에어컨은 냉방능력(kW·BTU·평형)으로 알려 드려요.</p>
         </div>
       </div>
@@ -436,10 +459,60 @@
       </div>
     </section>
 
-    <!-- ============ 02 계산 공식과 기준 ============ -->
-    <section id="formula" class="section" aria-labelledby="h-formula">
+    <!-- ============ 02 평수별 공기청정기 권장 용량 ============ -->
+    <section id="pyeong" class="section" aria-labelledby="h-pyeong">
       <div class="sec-head">
         <span class="sec-num" aria-hidden="true">02</span>
+        <div>
+          <h2 id="h-pyeong">공기청정기 평수별 권장 용량 한눈에 보기 (10·15·20·25·30·34평)</h2>
+          <p class="sec-desc">천장 2.4m·일반 조건 기준으로 평수별 표준 CADR, 권장 CADR(1.3~1.5배), 제품에 표기되는 표준사용면적(㎡)과 환산 평수를 정리했어요. CA 인증·KS 표준사용면적이 아래 권장 ㎡ 이상이면 우리 집 평수에 맞는 제품이에요.</p>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="rate-table">
+          <caption class="sr-only">평수별 공기청정기 권장 용량 비교표 — 천장 2.4m·일반 조건 기준 표준 CADR, 권장 CADR(1.3~1.5배), 권장 표준사용면적(㎡·평)</caption>
+          <thead>
+            <tr>
+              <th scope="col">사용 공간 평수 (면적)</th>
+              <th scope="col">표준 CADR</th>
+              <th scope="col">권장 CADR (1.3~1.5배)</th>
+              <th scope="col">권장 표준사용면적 (CA·KS 기준)</th>
+              <th scope="col">표준사용면적 환산 평수</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">10평 <small>33.1㎡</small></th><td>258㎥/h</td><td><strong>335~386㎥/h</strong></td><td><strong>43.0~49.6㎡</strong></td><td>13.0~15.0평</td></tr>
+            <tr><th scope="row">15평 <small>49.6㎡</small></th><td>386㎥/h</td><td><strong>502~580㎥/h</strong></td><td><strong>64.5~74.4㎡</strong></td><td>19.5~22.5평</td></tr>
+            <tr><th scope="row">20평 <small>66.1㎡</small></th><td>515㎥/h</td><td><strong>670~773㎥/h</strong></td><td><strong>86.0~99.2㎡</strong></td><td>26.0~30.0평</td></tr>
+            <tr><th scope="row">25평 <small>82.6㎡</small></th><td>644㎥/h</td><td><strong>837~966㎥/h</strong></td><td><strong>107.4~124.0㎡</strong></td><td>32.5~37.5평</td></tr>
+            <tr><th scope="row">30평 <small>99.2㎡</small></th><td>773㎥/h</td><td><strong>1,005~1,159㎥/h</strong></td><td><strong>128.9~148.8㎡</strong></td><td>39.0~45.0평</td></tr>
+            <tr><th scope="row">34평 <small>112.4㎡</small></th><td>876㎥/h</td><td><strong>1,139~1,314㎥/h</strong></td><td><strong>146.1~168.6㎡</strong></td><td>44.2~51.0평</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="calc__note">표준사용면적(㎡) = 청정화능력(㎥/min) × 7.7(KS C 9314:2019, 천장 2.4m·시간당 1회 환기 기준)을 권장 여유 1.3~1.5배로 환산한 값이에요. CA 인증은 한국공기청정협회가 청정화능력·적용면적(표준사용면적)·소음·오존 발생량을 심사해 부여하는 인증이니, 판매 페이지의 표준사용면적·적용면적이 위 권장 ㎡ 이상인지 확인하세요. 34평(112.4㎡)은 거실·주방을 합친 실제 바닥 면적이 34평일 때 기준이고, 아파트 34평형(공급면적, 전용 84㎡)은 실제 거실·주방 바닥 면적을 계산기에 넣어야 해요.</p>
+
+      <div class="related-list">
+        <article class="related-card">
+          <div class="related-card__head">
+            <span class="link-card__tag">4탄 · 겨울 공기청정기</span>
+            <h3><a href="../../airpurifier/">겨울 공기청정기 비교 — 샤오미 4 컴팩트 vs 삼성 블루스카이 3100</a></h3>
+            <p>10평 안팎 방에는 삼성 블루스카이 3100(표기 33.1㎡·권장 22.1㎡), 6평 안팎 침실에는 샤오미 4 컴팩트(230㎥/h·표준사용면적 29.5㎡)가 1.3~1.5배 기준에 들어요. 표기 면적과 실제 권장 면적이 다른 이유, 전기요금·3년 총비용 비교는 4탄 가이드에서 확인하세요.</p>
+            <a class="inline-link related-card__more" href="../../airpurifier/">4탄 공기청정기 비교 가이드 보기 →</a>
+          </div>
+          <div class="related-card__ctas">
+            <a class="btn btn--brand btn--sm" href="../../airpurifier/">4탄 공기청정기 비교 보기 <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost btn--sm" href="#calculator">위 계산기로 내 평수 계산 <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 03 계산 공식과 기준 ============ -->
+    <section id="formula" class="section" aria-labelledby="h-formula">
+      <div class="sec-head">
+        <span class="sec-num" aria-hidden="true">03</span>
         <div>
           <h2 id="h-formula">계산 공식과 기준</h2>
           <p class="sec-desc">계산기에 쓰는 공식과 보정 계수를 그대로 공개해요. 모든 값은 천장 2.4m·일반 조건을 기본으로 하고, 천장 높이와 환경 조건에 따라 보정합니다.</p>
@@ -498,7 +571,7 @@
         </table>
       </div>
 
-      <h3 class="rs-subhead">평수별 한눈에 보기 (천장 2.4m · 일반 조건 기준)</h3>
+      <h3 class="rs-subhead">평수별 가전 용량 한눈에 보기 — 공기청정기·제습기·에어컨 (천장 2.4m · 일반 조건 기준)</h3>
       <div class="table-scroll">
         <table class="rate-table">
           <caption class="sr-only">5~40평의 공기청정기 권장 CADR, 제습기 적정 제습량, 에어컨 적정 냉방능력 요약 (천장 2.4m·일반 조건·아파트·일반층 기준)</caption>
@@ -515,18 +588,20 @@
             <tr><th scope="row">10평 <small>33.1㎡</small></th><td><strong>335~386㎥/h</strong></td><td>7.7L/일</td><td>4.0kW · 13,650BTU/h · 10평형</td></tr>
             <tr><th scope="row">15평 <small>49.6㎡</small></th><td><strong>502~580㎥/h</strong></td><td>11.5L/일</td><td>6.0kW · 20,470BTU/h · 15평형</td></tr>
             <tr><th scope="row">20평 <small>66.1㎡</small></th><td><strong>670~773㎥/h</strong></td><td>15.3L/일</td><td>8.0kW · 27,300BTU/h · 20평형</td></tr>
+            <tr><th scope="row">25평 <small>82.6㎡</small></th><td><strong>837~966㎥/h</strong></td><td>19.2L/일</td><td>10.0kW · 34,120BTU/h · 25평형</td></tr>
             <tr><th scope="row">30평 <small>99.2㎡</small></th><td><strong>1,005~1,159㎥/h</strong></td><td>23.0L/일</td><td>12.0kW · 40,950BTU/h · 30평형</td></tr>
-            <tr><th scope="row">40평 <small>132.2㎡</small></th><td><strong>1,340~1,546㎥/h</strong></td><td>30.7L/일</td><td>16.0kW · 54,590BTU/h · 40평형</td></tr>
+            <tr><th scope="row">34평 <small>112.4㎡</small></th><td><strong>1,139~1,314㎥/h</strong></td><td>26.1L/일</td><td>13.6kW · 46,410BTU/h · 34평형</td></tr>
+            <tr><th scope="row">40평 <small>132.2㎡</small></th><td><strong>1,339~1,546㎥/h</strong></td><td>30.7L/일</td><td>16.0kW · 54,590BTU/h · 40평형</td></tr>
           </tbody>
         </table>
       </div>
       <p class="calc__note">위 표는 천장 2.4m·일반 조건·아파트·일반층·빨래 건조 안 함 기준이에요. 천장이 높거나 햇빛·결로·층수 조건이 다르면 위 계산기에서 보정된 값을 확인하세요.</p>
     </section>
 
-    <!-- ============ 03 관련 비교 가이드 ============ -->
+    <!-- ============ 04 관련 비교 가이드 ============ -->
     <section id="guides" class="section" aria-labelledby="h-guides">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">03</span>
+        <span class="sec-num" aria-hidden="true">04</span>
         <div>
           <h2 id="h-guides">4탄 공기청정기 비교 가이드 · 함께 보면 좋은 글</h2>
           <p class="sec-desc">계산 결과를 실제 제품으로 옮길 때 참고할 발행 가이드예요. 제습기·에어컨 비교 가이드는 준비 중(곧 발행)이에요.</p>
@@ -583,13 +658,13 @@
       </p>
     </section>
 
-    <!-- ============ 04 FAQ ============ -->
+    <!-- ============ 05 FAQ ============ -->
     <section id="faq" class="section" aria-labelledby="h-faq">
       <div class="sec-head">
-        <span class="sec-num" aria-hidden="true">04</span>
+        <span class="sec-num" aria-hidden="true">05</span>
         <div>
-          <h2 id="h-faq">평수별 가전 용량 자주 묻는 것</h2>
-          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 다섯 가지예요.</p>
+          <h2 id="h-faq">공기청정기 평수·가전 용량 자주 묻는 것</h2>
+          <p class="sec-desc">계산기를 쓰기 전에 가장 많이 묻는 아홉 가지예요.</p>
         </div>
       </div>
 
@@ -614,10 +689,26 @@
           <summary><span class="q-mark" aria-hidden="true">Q</span>입력한 면적과 조건은 서버로 보내지 않나요?</summary>
           <div class="qa__body"><p>아니요. 면적·천장 높이·환경 조건은 모두 내 브라우저 안에서만 계산하고 서버로 보내거나 저장하지 않아요. 페이지 방문 통계와 쿠팡 링크 클릭 수만 구글 애널리틱스로 집계합니다.</p></div>
         </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>거실과 주방이 이어져 있으면 평수를 어떻게 넣나요?</summary>
+          <div class="qa__body"><p>벽이나 문으로 막혀 있지 않고 공기가 통하는 거실과 주방은 두 공간의 바닥 면적을 합쳐서 넣어요. 예를 들어 거실 7평(23.1㎡)과 주방 3평(9.9㎡)이 트여 있으면 10평(33.1㎡)으로 계산해 공기청정기 권장 CADR 335~386㎥/h, 권장 표준사용면적 43.0~49.6㎡가 나와요. 문을 닫고 따로 쓰는 방은 방 하나의 면적으로 각각 계산하세요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>원룸에는 몇 평용 공기청정기가 맞나요?</summary>
+          <div class="qa__body"><p>원룸 실사용 면적이 5~8평(16.5~26.4㎡)이라면 권장 CADR은 167~309㎥/h, 권장 표준사용면적은 21.5~39.7㎡(6.5~12.0평)예요. 샤오미 4 컴팩트(CADR 230㎥/h)는 표준사용면적이 29.5㎡라서 6.0~6.9평(19.7~22.7㎡) 방까지 1.5~1.3배 여유 기준에 들어가요. 주방이 붙은 오픈형 원룸은 주방 면적까지 합쳐서 계산하세요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>공기청정기 1.5배 법칙은 무엇인가요?</summary>
+          <div class="qa__body"><p>한국소비자원은 사용 공간 면적의 130%(1.3배), 한국공기청정협회와 업계는 150%(1.5배)에 해당하는 표준사용면적의 제품을 권장해요. 예를 들어 10평(33.1㎡) 방이면 표준사용면적 43.0~49.6㎡, 권장 CADR 335~386㎥/h 제품을 골라야 해요. 표준사용면적은 빈 공간·최대 풍량·천장 2.4m 시험 조건에서 잰 값이라 가구가 있는 실제 집에서는 정화 속도가 더 느려지고, 밤에는 저소음 모드로 쓰는 일이 많아 여유를 두는 거예요.</p></div>
+        </details>
+        <details class="qa">
+          <summary><span class="q-mark" aria-hidden="true">Q</span>아파트 34평형이면 34평용 공기청정기를 사야 하나요?</summary>
+          <div class="qa__body"><p>아니요. 아파트 34평형은 공급면적 기준이고 전용면적은 보통 84㎡(약 25.4평)예요. 공기청정기는 집 전체 평수가 아니라 공기청정기를 둘 거실·주방의 실제 바닥 면적으로 계산해야 해요. 예를 들어 실사용 거실+주방이 10평(33.1㎡)이면 표준사용면적 43.0~49.6㎡(13.0~15.0평) 제품이 맞아요. 표의 34평(112.4㎡)은 거실·주방 전체가 실제로 34평일 때 기준이에요.</p></div>
+        </details>
       </div>
     </section>
 
-    <!-- ============ 05 다른 무료 계산기 ============ -->
+    <!-- ============ 06 다른 무료 계산기 ============ -->
     <section id="more" class="section" aria-labelledby="h-more">
       <div class="sec-head">
         <div>
@@ -627,7 +718,7 @@
       <div class="more-grid">
         <a class="more-card" href="../electricity-bill/">
           <span class="more-card__kicker">무료 계산기</span>
-          <strong>가전 전기요금·누진세 계산기 (한전 주택용 저압)</strong>
+          <strong>가정용 전기요금 계산기(누진제) — 한전 주택용 저압 누진구간</strong>
           <span class="more-card__arrow" aria-hidden="true">↗</span>
         </a>
         <a class="more-card" href="../heater-cost/">
