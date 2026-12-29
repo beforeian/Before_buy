@@ -834,6 +834,38 @@ s { color: var(--ink-3); }
 .insight h3 { margin-top: 8px; font-size: 15.5px; font-weight: 750; line-height: 1.45; letter-spacing: -0.015em; }
 .insight p:last-child { margin-top: 6px; font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
 
+/* 후기 분석 바로 아래: 쿠팡 구매자 별점·포토후기 보조 유도 */
+.rev-cta {
+  margin-top: 14px; padding: clamp(14px, 2.4vw, 18px);
+  border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2);
+  display: grid; gap: 10px;
+}
+.rev-cta__lead { font-size: 13px; color: var(--ink-2); line-height: 1.65; }
+.rev-cta__links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.rev-cta__link {
+  display: grid; gap: 2px; padding: 11px 14px 12px;
+  border: 1px solid var(--line); border-left-width: 3px; border-radius: 12px;
+  background: var(--surface); color: var(--ink); text-decoration: none;
+  transition: border-color .12s ease, background-color .12s ease;
+}
+.rev-cta__link--a { border-left-color: var(--a); }
+.rev-cta__link--b { border-left-color: var(--b); }
+.rev-cta__link:hover { border-color: var(--brand); background: var(--brand-soft); }
+.rev-cta__name { font-size: 14px; font-weight: 800; letter-spacing: -.015em; }
+.rev-cta__link--a .rev-cta__name { color: var(--a-ink); }
+.rev-cta__link--b .rev-cta__name { color: var(--b-ink); }
+.rev-cta__label {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  font-size: 12.5px; font-weight: 650; color: var(--ink-2); line-height: 1.45;
+}
+.rev-cta__label span[aria-hidden] { flex: none; color: var(--ink-3); }
+@media (max-width: 640px) {
+  .rev-cta__links { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .rev-cta { display: none !important; }
+}
+
 /* ---------- Products ---------- */
 .products { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
 .product {
