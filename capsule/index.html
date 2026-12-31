@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://gyeoljejeon.com/capsule/">
 <link rel="canonical" href="https://gyeoljejeon.com/capsule/">
 <meta property="article:published_time" content="2026-12-24T09:30:00+09:00">
-<meta property="article:modified_time" content="2026-12-29T16:50:00+09:00">
+<meta property="article:modified_time" content="2026-12-31T10:40:00+09:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="캡슐커피머신 비교 돌체구스토 지니오S vs 네스프레소 버츄오 팝 플러스 후기·가격·캡슐값 | 결제 전에">
 <meta name="twitter:description" content="돌체구스토 지니오S 베이직(65,410원) vs 네스프레소 버츄오 팝 플러스(89,000원). 3년 총비용 계산기와 후기 불만 분석까지.">
@@ -31,6 +31,42 @@
 /* 이 페이지 전용: 비교표 셀 색과 모바일 라벨 (style.css의 1탄 규칙과 같은 방식) */
 .cmp td[data-model="지니오S 9784"] { background: var(--a-col); }
 .cmp td[data-model="버츄오 GCV6"] { background: var(--b-col); }
+
+/* 소모품·필터·교체 부품 (선택 블록 — consumables 데이터가 있는 페이지에만 들어간다) */
+.consumables { margin-top: 18px; padding: clamp(16px, 3vw, 22px); border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.consumables__title { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; }
+.consumables__desc { margin-top: 4px; font-size: 13.5px; color: var(--ink-3); line-height: 1.6; }
+.consumables__grid { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+.consumables__grid--single { grid-template-columns: minmax(0, 1fr); }
+.consumable { padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--surface-2); display: grid; gap: 10px; }
+.consumable--a { border-top: 3px solid var(--a); }
+.consumable--b { border-top: 3px solid var(--b); }
+.consumable__head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.consumable__model { font-size: 15px; font-weight: 800; letter-spacing: -0.015em; }
+.consumable--a .consumable__model { color: var(--a-ink); }
+.consumable--b .consumable__model { color: var(--b-ink); }
+.consumable__total { margin-left: auto; padding: 4px 9px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 12px; font-weight: 750; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.consumable__items { display: grid; gap: 10px; }
+.consumable__item { padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); display: grid; gap: 8px; }
+.consumable__name { font-size: 14.5px; font-weight: 750; line-height: 1.45; color: var(--ink); }
+.consumable__kind { display: inline-flex; align-items: center; height: 22px; margin-left: 6px; padding: 0 8px; border-radius: 999px; background: var(--surface-3); font-size: 11.5px; font-weight: 700; color: var(--ink-2); vertical-align: 1px; }
+.consumable__meta { margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 6px; }
+.consumable__meta dt, .consumable__meta dd { margin: 0; }
+.consumable__meta > div { padding: 8px 10px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--line); }
+.consumable__meta dt { font-size: 11px; font-weight: 700; color: var(--ink-3); }
+.consumable__meta dd { margin-top: 1px; font-size: 13.5px; font-weight: 750; color: var(--ink); line-height: 1.4; font-variant-numeric: tabular-nums; }
+.consumable__btn { justify-content: center; }
+.consumable__note { margin: 0; font-size: 13px; color: var(--ink-3); line-height: 1.55; }
+.consumables__note { margin-top: 10px; }
+.consumable--common { border-top: 3px solid var(--brand); }
+.consumable--common .consumable__model { color: var(--brand); }
+.pill--common { background: var(--brand-soft); color: var(--brand); }
+@media (max-width: 640px) {
+  .consumables__grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .consumable__btn, .consumables .slot-note { display: none !important; }
+}
 </style>
 <script type="application/ld+json">
 {
@@ -52,7 +88,7 @@
         "https://gyeoljejeon.com/capsule/capsule-ambiance.webp"
       ],
       "datePublished": "2026-12-24T09:30:00+09:00",
-      "dateModified": "2026-12-29T16:50:00+09:00",
+      "dateModified": "2026-12-31T10:40:00+09:00",
       "inLanguage": "ko-KR",
       "author": {
         "@type": "Organization",
@@ -901,6 +937,54 @@
           <p class="slot-note"><span class="slot-note__dot" aria-hidden="true"></span>쿠팡 판매가 기준 · 가격은 실시간으로 바뀔 수 있어요</p>
         </article>
       </div>
+
+      <!-- 소모품·필터·교체 부품 링크 (선택 블록: consumables 데이터가 있을 때만 렌더) -->
+      <div class="consumables" id="consumables" aria-labelledby="h-consumables">
+        <h3 class="consumables__title" id="h-consumables">본체 말고 계속 사야 하는 소모품 — 캡슐</h3>
+        <p class="consumables__desc">캡슐커피머신은 본체값보다 캡슐값이 오래 나가요. 두 모델은 캡슐 규격이 달라 서로 바꿔 쓸 수 없어요.</p>
+        <div class="consumables__grid">
+          <article class="consumable consumable--a" aria-label="지니오S 9784 소모품">
+            <header class="consumable__head">
+              <span class="pill pill--a">모델 A</span>
+              <span class="consumable__model">지니오S 9784 소모품</span>
+            </header>
+            <ul class="consumable__items">
+            <li class="consumable__item">
+              <p class="consumable__name">킴보 돌체구스토 머신 호환 캡슐커피 인텐소, 7g, 30개입
+                <span class="consumable__kind">캡슐</span></p>
+              <dl class="consumable__meta">
+                <div><dt>구성</dt><dd>30개입</dd></div>
+                <div><dt>잔당</dt><dd>약 553원</dd></div>
+                <div><dt>쿠팡 판매가(12/30)</dt><dd>16,600원</dd></div>
+              </dl>
+              <p class="consumable__note">돌체구스토 머신 호환 캡슐이라 지니오S 9784에 그대로 쓸 수 있어요.</p>
+              <a class="btn btn--a btn--block btn--sm consumable__btn" href="https://link.coupang.com/a/jU1CHrRscK" role="button" data-model="지니오S 9784" data-slot="supply-A-1" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 오늘 가격·구성 보기 <span aria-hidden="true">→</span></a>
+            </li>
+            </ul>
+          </article>
+          <article class="consumable consumable--b" aria-label="버츄오 GCV6 소모품">
+            <header class="consumable__head">
+              <span class="pill pill--b">모델 B</span>
+              <span class="consumable__model">버츄오 GCV6 소모품</span>
+            </header>
+            <ul class="consumable__items">
+            <li class="consumable__item">
+              <p class="consumable__name">네스프레소 버츄오 캡슐커피 6종 세트, 60캡슐
+                <span class="consumable__kind">캡슐</span></p>
+              <dl class="consumable__meta">
+                <div><dt>구성</dt><dd>60캡슐 · 6종</dd></div>
+                <div><dt>전용 규격</dt><dd>버츄오</dd></div>
+              </dl>
+              <p class="consumable__note">버츄오 머신 전용 캡슐 세트라 버츄오 팝 플러스 GCV6에 그대로 쓸 수 있어요. 가격은 쿠팡에서 오늘 확인해 주세요.</p>
+              <a class="btn btn--b btn--block btn--sm consumable__btn" href="https://link.coupang.com/a/jU1EmdMV40" role="button" data-model="버츄오 GCV6" data-slot="supply-B-1" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 오늘 가격·구성 보기 <span aria-hidden="true">→</span></a>
+            </li>
+            </ul>
+          </article>
+        </div>
+        <p class="table-note consumables__note">가격은 2026-12-30 확인한 쿠팡 판매가 기준 · 판매처와 시점에 따라 바뀔 수 있어요.</p>
+        <p class="slot-note slot-note--sm"><span class="slot-note__dot" aria-hidden="true"></span>쿠팡 판매가 기준 · 가격은 실시간으로 바뀔 수 있어요</p>
+      </div>
+    
     </section>
 
     <!-- ============ 07 FAQ ============ -->
